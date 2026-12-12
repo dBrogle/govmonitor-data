@@ -23,7 +23,7 @@ Topic poles (from topics.py), so the expected signs are unambiguous:
   money_in_politics:        -1 tighter limits          ·  +1 fewer restrictions
 
 Run:  cd data && pytest tests/test_bill_scoring.py -v
-(Costs a few cents on gemini-2.5-flash; skipped automatically without OPENROUTER_API_KEY.)
+(Costs a few cents on grok-4.3; skipped automatically without OPENROUTER_API_KEY.)
 """
 
 import pytest
@@ -38,7 +38,12 @@ CASES = [
         "hr", "3838",
         {
             "military_defense": (0.6, 1.0),       # primary purpose: authorize defense
-            "budget_deficit": (-1.0, -0.3),       # authorizes hundreds of billions, unoffset
+            # No budget_deficit band, on purpose. The NDAA is an AUTHORIZATION: it sets policy
+            # and ceilings but appropriates nothing, and the appropriations bills that do spend
+            # are scored on the deficit separately. It is also scored from a ~1.7k-char CRS
+            # summary with no dollar figures (the full text overflows context), so the model
+            # has nothing to score the deficit on — and production never asks: the "Armed
+            # Forces and National Security" policy area maps to no deficit topic.
             "healthcare_affordability": (-0.3, 0.3),  # one buried clause must NOT dominate
         },
         id="ndaa-defense-bill",

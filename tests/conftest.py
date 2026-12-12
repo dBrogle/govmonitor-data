@@ -11,8 +11,9 @@ DATA_ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(DATA_ROOT))
 load_dotenv(DATA_ROOT / ".env")
 
-# Bulk scoring model for Phase 2 (cheap, 1M context, reliable structured output).
-SCORING_MODEL = "google/gemini-2.5-flash"
+# The model the shipped dataset is scored with (pipeline/config.json `llm_model`), so these
+# guardrails test what actually ships. Was gemini-2.5-flash until OpenRouter retired it.
+SCORING_MODEL = "x-ai/grok-4.3"
 
 
 def pytest_configure(config):
