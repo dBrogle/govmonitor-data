@@ -1,0 +1,1599 @@
+{
+  "executive": {
+    "slug": "trump-2024",
+    "name": "Donald J. Trump",
+    "jurisdiction": "US",
+    "election_date": "2024-11-05",
+    "term_start": "2025-01-20",
+    "term_end": "2029-01-20",
+    "adapter": "federal",
+    "adapter_config": {
+      "campaign_start": "2022-11-15",
+      "person_id": "200301",
+      "include_speeches": true,
+      "congress": 119,
+      "fr_president_slug": "donald-trump"
+    }
+  },
+  "framed_at": "2026-09-25T16:11:41.037480+00:00",
+  "llm_model": "google/gemini-2.5-flash-lite",
+  "temperature": 0.0,
+  "counts": {
+    "seeds": 79,
+    "commitments": 74,
+    "rejected": 5,
+    "with_quote": 73,
+    "with_deadline": 4,
+    "by_domain": {
+      "immigration": 6,
+      "taxation": 1,
+      "government_reform": 8,
+      "energy": 5,
+      "entitlements": 2,
+      "economy": 9,
+      "defense": 4,
+      "crime": 7,
+      "civil_liberties": 2,
+      "healthcare": 2,
+      "education": 7,
+      "social_policy": 2,
+      "elections": 1,
+      "housing": 4,
+      "trade": 5,
+      "foreign_policy": 6,
+      "other": 3
+    },
+    "by_instrument": {
+      "issue_order": 36,
+      "sign_legislation": 10,
+      "achieve_outcome": 8,
+      "deport": 2,
+      "fund": 4,
+      "prosecute": 1,
+      "build": 2,
+      "deregulate": 1,
+      "defund": 2,
+      "impose_tariff": 2,
+      "fire": 3,
+      "other": 1,
+      "negotiate": 2
+    }
+  },
+  "cost_usd": 0.0222,
+  "frames": [
+    {
+      "statement_id": "platform-01",
+      "frame": {
+        "domain": "immigration",
+        "instrument": "issue_order",
+        "object": "border security enforcement and barrier construction",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "SEAL THE BORDER, AND STOP THE MIGRANT INVASION",
+      "reject_reason": null,
+      "components": [
+        "Seal the border"
+      ]
+    },
+    {
+      "statement_id": "platform-06",
+      "frame": {
+        "domain": "taxation",
+        "instrument": "sign_legislation",
+        "object": "income tax rates for workers",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "LARGE TAX CUTS FOR WORKERS, AND NO TAX ON TIPS!",
+      "reject_reason": null,
+      "components": [
+        "reduce income tax rates for workers",
+        "eliminate federal income tax on tips"
+      ]
+    },
+    {
+      "statement_id": "platform-09",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "politically motivated federal investigations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "END THE WEAPONIZATION OF GOVERNMENT AGAINST THE AMERICAN PEOPLE",
+      "reject_reason": null,
+      "components": [
+        "End the weaponization of government against the American people"
+      ]
+    },
+    {
+      "statement_id": "platform-04",
+      "frame": {
+        "domain": "energy",
+        "instrument": "achieve_outcome",
+        "object": "domestic energy production",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.1
+      },
+      "quote": "MAKE AMERICA THE DOMINANT ENERGY PRODUCER IN THE WORLD, BY FAR!",
+      "reject_reason": null,
+      "components": [
+        "Make America the dominant energy producer in the world, by far!"
+      ]
+    },
+    {
+      "statement_id": "platform-14",
+      "frame": {
+        "domain": "entitlements",
+        "instrument": "achieve_outcome",
+        "object": "Social Security and Medicare benefits",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "FIGHT FOR AND PROTECT SOCIAL SECURITY AND MEDICARE WITH NO CUTS, INCLUDING NO CHANGES TO THE RETIREMENT AGE",
+      "reject_reason": null,
+      "components": [
+        "Protect Social Security with no cuts",
+        "Protect Medicare with no cuts",
+        "Do not change the retirement age for Social Security or Medicare"
+      ]
+    },
+    {
+      "statement_id": "platform-13",
+      "frame": {
+        "domain": "economy",
+        "instrument": "achieve_outcome",
+        "object": "status of the U.S. dollar as the world's reserve currency",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.5,
+        "specificity": 0.1
+      },
+      "quote": "KEEP THE U.S. DOLLAR AS THE WORLD'S RESERVE CURRENCY",
+      "reject_reason": null,
+      "components": [
+        "Keep the U.S. Dollar as the World's Reserve Currency"
+      ]
+    },
+    {
+      "statement_id": "platform-02",
+      "frame": {
+        "domain": "immigration",
+        "instrument": "deport",
+        "object": "unauthorized immigrants",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "CARRY OUT THE LARGEST DEPORTATION OPERATION IN AMERICAN HISTORY",
+      "reject_reason": null,
+      "components": [
+        "Carry out the largest deportation operation in American history"
+      ]
+    },
+    {
+      "statement_id": "platform-12",
+      "frame": {
+        "domain": "defense",
+        "instrument": "fund",
+        "object": "military modernization and strength",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "STRENGTHEN AND MODERNIZE OUR MILITARY, MAKING IT, WITHOUT QUESTION, THE STRONGEST AND MOST POWERFUL IN THE WORLD",
+      "reject_reason": null,
+      "components": [
+        "Strengthen and modernize our military, making it, without question, the strongest and most powerful in the world"
+      ]
+    },
+    {
+      "statement_id": "platform-10",
+      "frame": {
+        "domain": "crime",
+        "instrument": "prosecute",
+        "object": "violent crime and drug trafficking",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "STOP THE MIGRANT CRIME EPIDEMIC, DEMOLISH THE FOREIGN DRUG CARTELS, CRUSH GANG VIOLENCE, AND LOCK UP VIOLENT OFFENDERS",
+      "reject_reason": null,
+      "components": [
+        "Stop the migrant crime epidemic",
+        "Demolish the foreign drug cartels",
+        "Crush gang violence",
+        "Lock up violent offenders"
+      ]
+    },
+    {
+      "statement_id": "platform-08",
+      "frame": {
+        "domain": "defense",
+        "instrument": "build",
+        "object": "missile defense shield",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "PREVENT WORLD WAR THREE, RESTORE PEACE IN EUROPE AND IN THE MIDDLE EAST, AND BUILD A GREAT IRON DOME MISSILE DEFENSE SHIELD OVER OUR ENTIRE COUNTRY -- ALL MADE IN AMERICA",
+      "reject_reason": null,
+      "components": [
+        "Prevent World War Three",
+        "Restore Peace in Europe",
+        "Restore Peace in the Middle East",
+        "Build a Great Iron Dome Missile Defense Shield Over Our Entire Country"
+      ]
+    },
+    {
+      "statement_id": "platform-07",
+      "frame": {
+        "domain": "civil_liberties",
+        "instrument": "issue_order",
+        "object": "constitutional rights protections",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "DEFEND OUR CONSTITUTION, OUR BILL OF RIGHTS, AND OUR FUNDAMENTAL FREEDOMS, INCLUDING FREEDOM OF SPEECH, FREEDOM OF RELIGION, AND THE RIGHT TO KEEP AND BEAR ARMS",
+      "reject_reason": null,
+      "components": [
+        "Defend our Constitution",
+        "Defend our Bill of Rights",
+        "Defend our fundamental freedoms, including freedom of speech",
+        "Defend our fundamental freedoms, including freedom of religion",
+        "Defend our fundamental freedoms, including the right to keep and bear arms"
+      ]
+    },
+    {
+      "statement_id": "platform-11",
+      "frame": {
+        "domain": "crime",
+        "instrument": "fund",
+        "object": "urban infrastructure renewal and public safety initiatives",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "REBUILD OUR CITIES, INCLUDING WASHINGTON DC, MAKING THEM SAFE, CLEAN, AND BEAUTIFUL AGAIN.",
+      "reject_reason": null,
+      "components": [
+        "Rebuild our cities, including Washington DC, making them safe, clean, and beautiful again."
+      ]
+    },
+    {
+      "statement_id": "platform-03",
+      "frame": {
+        "domain": "economy",
+        "instrument": "achieve_outcome",
+        "object": "inflation",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.2
+      },
+      "quote": "END INFLATION, AND MAKE AMERICA AFFORDABLE AGAIN",
+      "reject_reason": null,
+      "components": [
+        "End inflation and make America affordable again"
+      ]
+    },
+    {
+      "statement_id": "platform-05",
+      "frame": {
+        "domain": "economy",
+        "instrument": "achieve_outcome",
+        "object": "domestic manufacturing capacity",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.5,
+        "specificity": 0.2
+      },
+      "quote": "STOP OUTSOURCING, AND TURN THE UNITED STATES INTO A MANUFACTURING SUPERPOWER",
+      "reject_reason": null,
+      "components": [
+        "Turn the United States into a manufacturing superpower"
+      ]
+    },
+    {
+      "statement_id": "agenda47-addressing-rise-of-chronic-childhood-illnesses",
+      "frame": {
+        "domain": "healthcare",
+        "instrument": "issue_order",
+        "object": "investigation into causes of chronic childhood illness",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I am back in the White House, I will establish a special Presidential Commission of independent minds who are not bought and paid for by Big Pharma, and I will charge them with investigating what is causing the decades-long increase in chronic illnesses.",
+      "reject_reason": null,
+      "components": [
+        "establish a special Presidential Commission charged with investigating what is causing the decades-long increase in chronic illnesses",
+        "order the commission to then publish recommendations for how every American child can have a safe and healthy childhood"
+      ]
+    },
+    {
+      "statement_id": "platform-20",
+      "frame": {
+        "domain": "economy",
+        "instrument": "achieve_outcome",
+        "object": "national success and prosperity",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 1.0,
+        "specificity": 0.0
+      },
+      "quote": "UNITE OUR COUNTRY BY BRINGING IT TO NEW AND RECORD LEVELS OF SUCCESS",
+      "reject_reason": null,
+      "components": [
+        "Bring the country to new and record levels of success"
+      ]
+    },
+    {
+      "statement_id": "agenda47-a-new-quantum-leap-to-revolutionize-the-american-standard-of-living",
+      "frame": {
+        "domain": "economy",
+        "instrument": "issue_order",
+        "object": "chartering of new cities on federal land",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": "up to 10",
+        "deadline": null,
+        "hedge": 0.2,
+        "specificity": 0.7
+      },
+      "quote": "We should hold a contest to charter up to 10 new cities and award them to the best proposals for development.",
+      "reject_reason": null,
+      "components": [
+        "President Trump will work to open up the American frontier, holding a contest to charter new cities where families and individuals can have a new shot at the American Dream.",
+        "President Trump proposes a national contest to charter up to 10 new cities on a very small portion of federal land and award these charters to the best ideas and proposals for development."
+      ]
+    },
+    {
+      "statement_id": "platform-15",
+      "frame": {
+        "domain": "energy",
+        "instrument": "deregulate",
+        "object": "electric vehicle mandates and related regulations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "CANCEL THE ELECTRIC VEHICLE MANDATE AND CUT COSTLY AND BURDENSOME REGULATIONS",
+      "reject_reason": null,
+      "components": [
+        "Cancel the electric vehicle mandate",
+        "Cut costly and burdensome regulations"
+      ]
+    },
+    {
+      "statement_id": "platform-18",
+      "frame": {
+        "domain": "immigration",
+        "instrument": "deport",
+        "object": "individuals associated with Hamas",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "DEPORT PRO-HAMAS RADICALS AND MAKE OUR COLLEGE CAMPUSES SAFE AND PATRIOTIC AGAIN",
+      "reject_reason": null,
+      "components": [
+        "Deport pro-Hamas radicals"
+      ]
+    },
+    {
+      "statement_id": "platform-16",
+      "frame": {
+        "domain": "education",
+        "instrument": "defund",
+        "object": "school curriculum content",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "CUT FEDERAL FUNDING FOR ANY SCHOOL PUSHING CRITICAL RACE THEORY, RADICAL GENDER IDEOLOGY, AND OTHER INAPPROPRIATE RACIAL, SEXUAL, OR POLITICAL CONTENT ON OUR CHILDREN",
+      "reject_reason": null,
+      "components": [
+        "Cut federal funding for any school pushing critical race theory, radical gender ideology, and other inappropriate racial, sexual, or political content on our children"
+      ]
+    },
+    {
+      "statement_id": "platform-17",
+      "frame": {
+        "domain": "social_policy",
+        "instrument": "issue_order",
+        "object": "transgender participation in women's athletics",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "KEEP MEN OUT OF WOMEN'S SPORTS",
+      "reject_reason": null,
+      "components": [
+        "Prevent transgender individuals from participating in women's sports."
+      ]
+    },
+    {
+      "statement_id": "platform-19",
+      "frame": {
+        "domain": "elections",
+        "instrument": "sign_legislation",
+        "object": "election security measures",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "SECURE OUR ELECTIONS, INCLUDING SAME DAY VOTING, VOTER IDENTIFICATION, PAPER BALLOTS, AND PROOF OF CITIZENSHIP",
+      "reject_reason": null,
+      "components": [
+        "implement same-day voter registration",
+        "implement voter identification requirements",
+        "implement paper ballots",
+        "implement proof of citizenship for voting"
+      ]
+    },
+    {
+      "statement_id": "agenda47-ending-bidens-war-on-the-suburbs-that-pushes-the-american-dream-further-from-reach",
+      "frame": {
+        "domain": "housing",
+        "instrument": "issue_order",
+        "object": "federal regulations on zoning and housing development",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "When I get back into the Oval Office, one of my first acts will be to repeal Joe Biden's radical left attack on the suburban lifestyle.",
+      "reject_reason": null,
+      "components": [
+        "repeal Joe Biden's radical left attack on the suburban lifestyle"
+      ]
+    },
+    {
+      "statement_id": "agenda47-ending-the-nightmare-of-the-homeless-drug-addicts-and-dangerously-deranged",
+      "frame": {
+        "domain": "housing",
+        "instrument": "issue_order",
+        "object": "homelessness",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I am back in the White House, we will use every tool, lever, and authority to get the homeless off our streets. We want to take care of them, but they have to be off our streets.",
+      "reject_reason": null,
+      "components": [
+        "get the homeless off our streets using every tool, lever, and authority",
+        "ban urban camping wherever possible, offering violators treatment or arrest",
+        "create tent cities on inexpensive land with doctors, psychiatrists, social workers, and drug rehab specialists for relocation and problem identification",
+        "bring back mental institutions to house and rehabilitate those who are severely mentally ill or dangerously deranged with the goal of reintegrating them back into society"
+      ]
+    },
+    {
+      "statement_id": "agenda47-ending-the-nightmare-of-the-homeless-drug-addicts-and-dangerously-deranged-on-american-streets",
+      "frame": {
+        "domain": "housing",
+        "instrument": "issue_order",
+        "object": "homelessness and public encampments",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I am back in the White House, we will use every tool, lever, and authority to get the homeless off our streets.",
+      "reject_reason": null,
+      "components": [
+        "use every tool, lever, and authority to get the homeless off our streets",
+        "ban urban camping wherever possible, offering violators the option to either receive treatment and rehabilitation or face arrest",
+        "open large parcels of inexpensive land, bring in doctors, psychiatrists, social workers, and drug rehab specialists, and create tent cities where the homeless can be relocated and their problems identified",
+        "bring back mental institutions to house and rehabilitate those who are severely mentally ill or dangerously deranged with the goal of reintegrating them back into society"
+      ]
+    },
+    {
+      "statement_id": "agenda47-day-one-executive-order-ending-citizenship-for-children-of-illegals-and-outlawing-birth-tourism",
+      "frame": {
+        "domain": "immigration",
+        "instrument": "issue_order",
+        "object": "birthright citizenship for children of undocumented immigrants",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": "Day One",
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "As part of my plan to secure the border on Day One of my new term in office, I will sign an executive order making clear to federal agencies that under the correct interpretation of the law, going forward, the future children of illegal aliens will not receive automatic U.S. citizenship.",
+      "reject_reason": null,
+      "components": [
+        "sign an executive order making clear to federal agencies that under the correct interpretation of the law, going forward, the future children of illegal aliens will not receive automatic U.S. citizenship",
+        "stop \"Birth Tourism\""
+      ]
+    },
+    {
+      "statement_id": "agenda47-cementing-fair-and-reciprocal-trade-with-the-trump-reciprocal-trade-act",
+      "frame": {
+        "domain": "trade",
+        "instrument": "sign_legislation",
+        "object": "reciprocal tariffs on foreign goods",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "But to that end, I will pass landmark legislation that will be known as the Trump Reciprocal Trade Act.",
+      "reject_reason": null,
+      "components": [
+        "pass the Trump Reciprocal Trade Act to stop the flow of American jobs overseas",
+        "empower the President to impose reciprocal tariffs on foreign goods if foreign countries impose higher tariffs on American goods",
+        "empower the President to negotiate the reduction of tariffs on foreign goods if foreign countries agree to reduce their tariffs on American goods"
+      ]
+    },
+    {
+      "statement_id": "agenda47-ending-veteran-homelessness-in-america",
+      "frame": {
+        "domain": "housing",
+        "instrument": "issue_order",
+        "object": "homeless veteran shelter and treatment funding",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "On Day One, I will sign an Executive Order to cut off Joe Biden's massive spigot of funding for shelter and transport of illegal aliens and redirect a portion of those savings, a very large portion I might add, to provide shelter and treatment for homeless American Veterans.",
+      "reject_reason": null,
+      "components": [
+        "sign an Executive Order to cut off funding for shelter and transport of illegal aliens",
+        "redirect savings to provide shelter and treatment for homeless American Veterans"
+      ]
+    },
+    {
+      "statement_id": "agenda47-joe-biden-has-been-a-disaster-for-the-economy",
+      "frame": {
+        "domain": "economy",
+        "instrument": "issue_order",
+        "object": "energy production",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I'm back in the White House, I will immediately unleash energy production, slash regulations, like I did just three years ago, and repeal Biden's tax hikes to get inflation down as fast as possible, and it will go quickly, so that interest rates can get back under control.",
+      "reject_reason": null,
+      "components": [
+        "immediately unleash energy production",
+        "slash regulations",
+        "repeal Biden's tax hikes to get inflation down as fast as possible",
+        "get interest rates back under control"
+      ]
+    },
+    {
+      "statement_id": "agenda47-liberating-america-from-bidens-regulatory-onslaught",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "federal regulatory agencies",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "President Trump vowed to restore his successful executive order requiring that for every one NEW regulation, two OLD regulations currently on the books must be eliminated.",
+      "reject_reason": null,
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-america-must-have-the-1-lowest-cost-energy-and-electricity-on-earth",
+      "frame": {
+        "domain": "energy",
+        "instrument": "issue_order",
+        "object": "domestic energy production",
+        "target_metric": "cost of energy",
+        "direction": "lowest",
+        "magnitude": "on earth",
+        "deadline": "day one",
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "As President, I will set a national goal of ensuring that America has the number one lowest cost of energy of any industrial country anywhere on Earth. I want to be number one.",
+      "reject_reason": null,
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-firing-the-radical-marxist-prosecutors-destroying-america",
+      "frame": {
+        "domain": "crime",
+        "instrument": "issue_order",
+        "object": "politically motivated federal investigations into local prosecutors",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "As President, it will be my personal mission to restore the scales of justice in America. We will have fairness and equality under the law.\nTo that end, I will appoint U.S. Attorneys who will be the polar opposite of the Soros District Attorneys and others that are being appointed throughout the United States. Very unfair to our population. Very unfair to our country.\nThey will be the 100 most ferocious legal warriors against crime and Communist corruption that this country has ever seen.\nAs we completely overhaul the federal Department of Justice and FBI, we will also launch sweeping civil rights investigations into Marxist local District Attorneys. And that\u2019s what we have\u2014they are Marxist in many cases.\nBy refusing to charge countless crimes, these Soros prosecutors appear to be engaging in selective enforcement based on illegal racial discrimination.\nIn Chicago, San Francisco, Los Angeles, and every other city where these maniacs have taken over, the DA\u2019s offices should face federal subpoenas of their staff, their emails, and their records to determine whether they have blatantly violated federal Civil Rights law.\nAs part of this effort, there should be a federal inquiry into the Soros prosecutor in Austin, Texas, who charged a veteran with murder for defending himself against a threat by a heavily armed member of a radical left mob. I will also order the Department of Justice to establish a task force on protecting the right to self-defense, which is under siege nationwide.",
+      "reject_reason": null,
+      "components": [
+        "launch sweeping civil rights investigations into Marxist local District Attorneys",
+        "order the Department of Justice to establish a task force on protecting the right to self-defense",
+        "appoint U.S. Attorneys who will be the polar opposite of the Soros District Attorneys",
+        "overhaul the federal Department of Justice and FBI"
+      ]
+    },
+    {
+      "statement_id": "agenda47-no-welfare-for-illegal-aliens",
+      "frame": {
+        "domain": "immigration",
+        "instrument": "issue_order",
+        "object": "welfare benefits for undocumented immigrants",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "On Day One of my new Administration, we will shut down this travesty and defend the wealth of hardworking Middle-Class families.",
+      "reject_reason": null,
+      "components": [
+        "shut down the abuse of parole authority to give governmental benefits to illegal aliens",
+        "reinstate action making illegals ineligible for public housing",
+        "terminate all work permits for illegal aliens",
+        "demand Congress send a bill blocking future Presidents from abusing power to distribute welfare benefits"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-calls-for-death-penalty-for-human-traffickers",
+      "frame": {
+        "domain": "crime",
+        "instrument": "sign_legislation",
+        "object": "death penalty for child trafficking",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "I will urge Congress to ensure that anyone caught trafficking children across our border receives the death penalty immediately",
+      "reject_reason": null,
+      "components": [
+        "urge Congress to ensure that anyone caught trafficking children across our border receives the death penalty immediately"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-announces-plan-to-end-crime-and-restore-law-and-order",
+      "frame": {
+        "domain": "crime",
+        "instrument": "sign_legislation",
+        "object": "police officer hiring, retention, and training",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "President Trump will sign a record investment in hiring, retention, and training for police officers.",
+      "reject_reason": null,
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-trump-on-making-america-energy-independent-again",
+      "frame": {
+        "domain": "energy",
+        "instrument": "issue_order",
+        "object": "domestic oil, gas, and coal production",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I'm back in the White House, I will bring back a pro-American energy policy at long last.",
+      "reject_reason": null,
+      "components": [
+        "When I am back in the White House, I will bring back a pro-American energy policy at long last.",
+        "I will deploy a team of warrior lawyers to hunt down every unnecessary regulation in the federal registry that hampers domestic production. And we will wipe them off the books.",
+        "We will again get out of Paris.",
+        "We will rapidly issue approvals for all worthy energy infrastructure projects with a focus on maximum speed to bring prices down rapidly."
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trumps-new-trade-plan-to-protect-american-workers",
+      "frame": {
+        "domain": "trade",
+        "instrument": "impose_tariff",
+        "object": "foreign goods",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "To achieve this goal, we will phase in a system of universal, baseline tariffs on most foreign products.",
+      "reject_reason": null,
+      "components": [
+        "phase in a system of universal, baseline tariffs on most foreign products",
+        "increase tariffs incrementally depending on how much individual foreign countries devalue their currency",
+        "revoke China's Most Favored Nation trade status",
+        "adopt a 4-year plan to phase out all Chinese imports of essential goods",
+        "ban federal contracts for any company that outsources to China"
+      ]
+    },
+    {
+      "statement_id": "agenda47-ending-the-scourge-of-drug-addiction-in-america",
+      "frame": {
+        "domain": "crime",
+        "instrument": "issue_order",
+        "object": "drug cartels and associated criminal organizations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "President Trump will:\n- Impose a full naval embargo on the drug cartels and deploy military assets to inflict maximum damage on cartel operations.\n- Insist on the full cooperation of neighboring governments to dismantle the trafficking and smuggling networks in our region.\n- Ask Congress to ensure that drug dealers and human traffickers receive the death penalty.\n- Direct U.S. federal law enforcement to take down the gangs and organized street crime that distribute these deadly narcotics on a local level.\n- Permanently designate fentanyl as a federally controlled substance.\n- Tell China that if they do not clamp down on the export of fentanyl\u2019s chemical precursors, they will pay a steep price.\n- Strengthen the pillars of work, faith, and family which give life meaning and hope for those struggling with addiction.\n- Make it easier for those suffering from addiction to seek treatment without losing their jobs.\n- Forge new public-private partnerships for companies willing to provide job opportunities and skills training to former addicts.\n- Expand federal support for faith-based counseling, treatment, and recovery programs.\n- Ensure that if a parent, child, spouse, or relative needs to take time to care for a family member fighting to overcome addiction, they can take advantage of a family leave program.",
+      "reject_reason": null,
+      "components": [
+        "Impose a full naval embargo on the drug cartels and deploy military assets to inflict maximum damage on cartel operations.",
+        "Direct U.S. federal law enforcement to take down the gangs and organized street crime that distribute these deadly narcotics on a local level.",
+        "Permanently designate fentanyl as a federally controlled substance.",
+        "Tell China that if they do not clamp down on the export of fentanyl\u2019s chemical precursors, they will pay a steep price.",
+        "Ask Congress to ensure that drug dealers and human traffickers receive the death penalty."
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-continues-to-lead-on-protecting-americans-from-radical-leftist-esg-investments",
+      "frame": {
+        "domain": "economy",
+        "instrument": "issue_order",
+        "object": "ESG investments in retirement accounts",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I'm back in the White House, I will sign an executive order and, with Congress\u2019 support, a law to keep politics away from America's retirement accounts forever.",
+      "reject_reason": null,
+      "components": [
+        "Immediately ban ESG investments through executive order",
+        "Work with Congress to enact a permanent ban on ESG investments"
+      ]
+    },
+    {
+      "statement_id": "agenda47-protecting-americans-by-taking-on-big-pharma-and-ending-global-freeloading",
+      "frame": {
+        "domain": "healthcare",
+        "instrument": "issue_order",
+        "object": "prescription drug pricing",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "On Day One of my new term, I will sign an Executive Order to end this global freeloading on American consumers for once and for all.",
+      "reject_reason": null,
+      "components": [
+        "On Day One, President Trump will sign an Executive Order to end global freeloading on American consumers once and for all.",
+        "Under my policy, the United States government will tell Big Pharma that we will only pay the best price they offer to foreign nations"
+      ]
+    },
+    {
+      "statement_id": "agenda47-preventing-world-war-iii",
+      "frame": {
+        "domain": "foreign_policy",
+        "instrument": "issue_order",
+        "object": "cessation of hostilities in Ukraine",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "We must be absolutely clear that our objective is to IMMEDIATELY have a total cessation of hostilities. All shooting has to stop. This is the central issue. We need PEACE without delay.",
+      "reject_reason": null,
+      "components": [
+        "IMMEDIATELY have a total cessation of hostilities",
+        "dismantling the entire globalist neo-con establishment that is perpetually dragging us into endless wars",
+        "overhauling and reconstituting the State Department, the defense bureaucracy, and the intelligence services",
+        "fundamentally reevaluating NATO's purpose and NATO's mission"
+      ]
+    },
+    {
+      "statement_id": "agenda47-protecting-students-from-the-radical-left-and-marxist-maniacs",
+      "frame": {
+        "domain": "education",
+        "instrument": "fire",
+        "object": "college accreditors",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I return to the White House, I will fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics.",
+      "reject_reason": null,
+      "components": [
+        "fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics",
+        "direct the Department of Justice to pursue federal civil rights cases against schools that continue to engage in racial discrimination",
+        "advance a measure to have schools that continue illegal and unjust policies fined up to the entire amount of their endowment"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-announces-plan-to-stop-the-america-last-warmongers-and-globalists",
+      "frame": {
+        "domain": "foreign_policy",
+        "instrument": "fire",
+        "object": "politically motivated federal investigations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.7,
+        "specificity": 0.7
+      },
+      "quote": "We need to clean house of all of the warmongers and America-Last globalists in the Deep State, the Pentagon, the State Department, and the national security industrial complex.",
+      "reject_reason": null,
+      "components": [
+        "clean house of all of the warmongers and America-Last globalists in the Deep State, the Pentagon, the State Department, and the national security industrial complex",
+        "stop the lobbyists and the big defense contractors from going in and pushing our senior military and national security officials toward conflict",
+        "replace them with people who support American interests",
+        "get rid of the corrupt globalist establishment that has botched every major foreign policy decision for decades"
+      ]
+    },
+    {
+      "statement_id": "agenda47-rescuing-americas-auto-industry-from-joe-bidens-disastrous-job-killing-policies",
+      "frame": {
+        "domain": "economy",
+        "instrument": "issue_order",
+        "object": "environmental regulations on vehicles",
+        "target_metric": null,
+        "direction": "reverse",
+        "magnitude": null,
+        "deadline": "Day One",
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "That\u2019s why I am going to terminate these Green New Deal atrocities on Day One.",
+      "reject_reason": null,
+      "components": [
+        "terminate Green New Deal atrocities on Day One",
+        "cancel April 2023 emission regulations for light, medium, and heavy-duty vehicles",
+        "end CAFE fuel economy standards"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trumps-pledge-to-homeschool-families",
+      "frame": {
+        "domain": "education",
+        "instrument": "sign_legislation",
+        "object": "tax-advantaged education savings accounts for homeschool expenses",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "So to support the growing homeschool movement, in my next term, I will immediately fight to allow homeschool parents the same incredible benefit--$10,000 a year per child, completely tax free to spend on costs associated with homeschool education.",
+      "reject_reason": null,
+      "components": [
+        "allow homeschool parents to use 529 education savings accounts to spend up to $10,000 a year per child, completely tax-free to spend on costs associated with homeschool education",
+        "ensure that every homeschool family is entitled to full access to the benefits available to non-homeschooled students\u2014including participating in athletic programs, clubs, after school activities, educational trips, and more"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trumps-ten-principles-for-great-schools-leading-to-great-jobs",
+      "frame": {
+        "domain": "education",
+        "instrument": "issue_order",
+        "object": "Department of Education operations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "And one other thing I'll be doing very early in the administration is closing up the Department of Education in Washington D.C. and sending all education and education work and needs back to the States.",
+      "reject_reason": null,
+      "components": [
+        "close the Department of Education in Washington, D.C. and send all education work and needs back to the States"
+      ]
+    },
+    {
+      "statement_id": "agenda47-reversing-bidens-eo-embedding-marxism-in-the-federal-government",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "federal diversity, equity, and inclusion initiatives",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "On day one, President Trump will revoke Biden\u2019s Marxist DEI executive order, and reinstate the Trump 2020 executive order banning stereotyping based on race and sex in the federal government.",
+      "reject_reason": null,
+      "components": [
+        "revoke Biden\u2019s executive order on diversity, equity, and inclusion",
+        "reinstate the Trump 2020 executive order banning stereotyping based on race and sex in the federal government",
+        "instruct the Department of Justice to make clear that any such discrimination is completely and totally illegal",
+        "investigate the unlawful discrimination and civil rights abuses carried out by the Biden administration",
+        "terminate all staffers hired to implement Biden\u2019s policy and eliminate all related offices and initiatives"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trumps-plan-to-dismantle-the-deep-state-and-return-power-to-the-american-people",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "authority to remove federal bureaucrats",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": "Day One",
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "First, I will immediately re-issue my 2020 Executive Order restoring the President's authority to remove rogue bureaucrats. And I will wield that power very aggressively.",
+      "reject_reason": null,
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-the-american-academy",
+      "frame": {
+        "domain": "education",
+        "instrument": "fund",
+        "object": "endowed higher education institution",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "Under the plan I\u2019m announcing today, we will take the billions and billions of dollars that we will collect by taxing, fining, and suing excessively large private university endowments, and we will then use that money to endow a new institution called the American Academy.",
+      "reject_reason": null,
+      "components": [
+        "tax private university endowments to collect billions of dollars",
+        "use collected funds to endow a new institution called the American Academy",
+        "make world-class education available to every American, free of charge",
+        "ensure the American Academy is strictly non-political, with no wokeness or jihadism",
+        "grant students degree credentials recognized by the U.S. government and federal contractors"
+      ]
+    },
+    {
+      "statement_id": "agenda47-rebuilding-americas-depleted-military",
+      "frame": {
+        "domain": "defense",
+        "instrument": "fund",
+        "object": "military readiness and procurement",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I'm back in the White House, on Day One, we are returning to a foreign policy that puts America's interests first. America's chief interest in Eastern Europe is peace and stability. We want people to stop dying. This war should never have happened, but it is long past time to end the senseless death and destruction. The numbers are much worse than you're reading about or hearing about or than they're telling you. Many more people are dying than you have any idea and certainly many more than they're willing to say. Then, as I work to again rebuild America's military strength and deterrence that Joe Biden so foolishly squandered, we need to take a long, hard look at defense procurement and our defense industrial base, because it's been withered down to nothing. Given all the money we spend on the Pentagon, it's unacceptable that we would ever run out of ammunition or be unable to quickly produce the weapons needed. I will provide record funding for our military just as I did four great years, if you think about what we were able to do, four great years of rebuilding our military, and we rebuilt it bigger and better and stronger than ever before. And now look at what's happened. And we have no ammunition as told stupidly by our president to the world so that everybody could know it. But I will also insist that we get more for every dollar spent, because we're spending too much money foolishly and our prices are too high. In addition, I will ask Europe to reimburse us for the cost of rebuilding the stockpiles sent to Ukraine, which they should be doing now but Joe Biden is too weak and too disrespected to even ask. The fact is that we've spent almost $200 billion in helping Ukraine and Europe has spent just a tiny fraction of that amount. As Biden's call up of reserve troops show, we also clearly need to address the embarrassing recruitment situation in the USA. Joe Biden's woke policies and political purges have repulsed many great patriots from serving. They don't want to serve in our military, frankly, they disrespect our president. That's a big factor. I will restore the proud culture and honor traditions of America's armed forces. And there will be no Marxism allowed, no communism allowed, and we'll get rid of the fascists.",
+      "reject_reason": null,
+      "components": [
+        "provide record funding for our military",
+        "insist that we get more for every dollar spent on defense",
+        "ask Europe to reimburse us for the cost of rebuilding the stockpiles sent to Ukraine",
+        "restore the proud culture and honor traditions of America's armed forces"
+      ]
+    },
+    {
+      "statement_id": "agenda47-protecting-students-from-the-radical-left-and-marxist-maniacs-infecting-educational-institutions",
+      "frame": {
+        "domain": "education",
+        "instrument": "fire",
+        "object": "college accreditors",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "When I return to the White House, I will fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics.",
+      "reject_reason": null,
+      "components": [
+        "fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics",
+        "direct the Department of Justice to pursue federal civil rights cases against schools that continue to engage in racial discrimination",
+        "advance a measure to have schools that continue illegal and unjust policies fined up to the entire amount of their endowment"
+      ]
+    },
+    {
+      "statement_id": "agenda47-celebration-of-250-years-of-american-independence-at-the-iowa-state-fairgrounds",
+      "frame": {
+        "domain": "other",
+        "instrument": "issue_order",
+        "object": "national historical commemoration and statuary park",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "On Day One, I will convene a White House task force called \u201cSalute to America 250\u201d. It will be responsible for coordinating with state and local governments to ensure not just one day of celebration, but an entire year of festivities across the nation starting on Memorial Day 2025 and continuing through July 4th, 2026.",
+      "reject_reason": null,
+      "components": [
+        "convene a White House task force called \u201cSalute to America 250\u201d to coordinate a year-long celebration of American Independence from Memorial Day 2025 to July 4th, 2026",
+        "work with all 50 governors to create the Great American State Fair, a one-year exhibition featuring pavilions from all fifty states",
+        "host major sporting contests for high school athletes",
+        "sign an Executive Order on Day One to bring back the National Garden of American Heroes and commission artists for the first 100 statues"
+      ]
+    },
+    {
+      "statement_id": "agenda47-donald-j-trump-to-russia-hoaxer-charles-mcgonigal-may-he-rot-in-hell",
+      "frame": {
+        "domain": "other",
+        "instrument": "other",
+        "object": "politically motivated federal investigations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "The FBI official investigating President Trump for the Russiagate Hoax was just arrested for taking money from Russia. President Trump shares his parting thoughts.",
+      "reject_reason": null,
+      "components": [
+        "end the weaponization of government against the American people"
+      ]
+    },
+    {
+      "statement_id": "agenda47-desantis-childish-foreign-policy-cliches-betray-dangerous-lack-of-historical-intellectual-and-diplomatic-sophistication",
+      "frame": {
+        "domain": "foreign_policy",
+        "instrument": "achieve_outcome",
+        "object": "prevention of World War III",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "In 2024, I am the only candidate who can prevent World War III. I will prevent World War III \u2014 there\u2019s nobody else that\u2019s going to do that.",
+      "reject_reason": null,
+      "components": [
+        "I will prevent World War III"
+      ]
+    },
+    {
+      "statement_id": "agenda47-returning-production-of-essential-medicines-back-to-america-and-ending-bidens-pharmaceutical-shortages",
+      "frame": {
+        "domain": "trade",
+        "instrument": "issue_order",
+        "object": "domestic production of essential medicines",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "As part of my plan to obtain total independence from China, we will phase in tariffs and import restrictions to bring back production of all essential medicines to the United States of America where they belong.",
+      "reject_reason": null,
+      "components": [
+        "Restore Executive Order 13944 on Ensuring Essential Medicines, Medical Countermeasures, and Critical Inputs Are Made in the United States.",
+        "Phase in tariffs and import restrictions to bring back production of all essential medicines to the United States."
+      ]
+    },
+    {
+      "statement_id": "agenda47-using-impoundment-to-cut-waste-stop-inflation-and-crush-the-deep-state",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "federal agency spending",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "To prepare for this eventuality, on Day One, I will order every federal agency to begin identifying large chunks of their budgets that can be saved through efficiencies and waste reduction using Impoundment.",
+      "reject_reason": null,
+      "components": [
+        "On Day One, President Trump will direct federal agencies to identify portions of their budgets where massive savings are possible through the Impoundment Power, while maintaining the same level of funding for defense, Social Security, and Medicare.",
+        "President Trump will take action to challenge the constitutionality of limits placed on the Impoundment Power by the Congressional Budget and Impoundment Control Act of 1974 (CBA), the source of Congress\u2019s usurpation of Executive Branch powers.",
+        "President Trump will also work with Congress to overturn the limits of the CBA."
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-declares-war-on-cartels",
+      "frame": {
+        "domain": "crime",
+        "instrument": "issue_order",
+        "object": "drug cartels",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "Every day, drug traffickers are using the waters of our region to ship their lethal poisons to America killing so many of our people and ruining families. In addition to restoring strong border security, I will deploy all necessary military assets, including the U.S. Navy, to impose the full naval embargo on the cartels. I did that before and it worked \u2014 what we did was incredible. We will guarantee that the waters of the western hemisphere are not used to traffic illicit drugs to our country.",
+      "reject_reason": null,
+      "components": [
+        "deploy all necessary military assets, including the U.S. Navy, to impose a full naval embargo on the cartels",
+        "order the Department of Defense to make appropriate use of special forces, cyber warfare, and other covert and overt actions to inflict maximum damage on cartel leadership, infrastructure, and operations",
+        "designate the major drug cartels as Foreign Terrorist Organizations",
+        "sever their access to global financial systems",
+        "forge an unprecedented partnership with neighboring governments in our region to dismantle the cartels, or else fully expose the bribes and corruption that protect these criminal networks"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-blasts-dojs-cover-up-of-biden-document-scandal",
+      "frame": null,
+      "quote": null,
+      "reject_reason": "The document discusses a 'document coverup' and states that 'Americans cannot have free or fair elections when the truth is hidden from them.' However, it does not contain a concrete commitment to a future act by the candidate. It is a statement about a problem and a general principle, not a promise to do something specific.",
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-trump-calls-for-immediate-de-escalation-and-peace",
+      "frame": {
+        "domain": "foreign_policy",
+        "instrument": "negotiate",
+        "object": "peace in Ukraine",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "But even now, if I were president, I\u2019d be able to negotiate an end to this horrible and rapidly escalating war in 24 hours.",
+      "reject_reason": null,
+      "components": [
+        "negotiate an end to the Russia-Ukraine War in 24 hours"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-bidens-border-crisis",
+      "frame": {
+        "domain": "immigration",
+        "instrument": "issue_order",
+        "object": "use of taxpayer dollars for release of undocumented immigrants",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "The most important reform needed right now is a total ban on Biden using taxpayer dollars to free illegal aliens \u2014 and criminal penalties for administrative noncompliance, which happens every single minute of every single day.",
+      "reject_reason": null,
+      "components": [
+        "total ban on taxpayer dollars used to free illegal aliens",
+        "criminal penalties for administrative noncompliance"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-calls-on-house-republicans-to-use-debt-ceiling",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "sign_legislation",
+        "object": "debt ceiling negotiations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "President Trump Calls on House Republicans to Use Debt Ceiling & Get it Back!",
+      "reject_reason": null,
+      "components": [
+        "President Trump calls on House Republicans to use the debt ceiling to get it back"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-the-future-of-the-fake-news-looks-bleak-and-thats-a-positive-thing",
+      "frame": null,
+      "quote": null,
+      "reject_reason": "The document expresses a negative sentiment towards certain media outlets and predicts a bleak future for them, but it does not contain a commitment to a future act by the candidate. It is an observation and an opinion, not a promise of action.",
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-trump-our-country-has-become-the-investigation-capitol-of-the-world",
+      "frame": null,
+      "quote": null,
+      "reject_reason": "The document describes a problem (America investigating itself) and expresses a desire to return to a past state ('making America great again') but does not contain a concrete commitment to a future act.",
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-the-fake-news-media-is-stupid-and-corrupt",
+      "frame": {
+        "domain": "other",
+        "instrument": "achieve_outcome",
+        "object": "national restoration and greatness",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.8,
+        "specificity": 0.1
+      },
+      "quote": "We're going to bring our country back. We'll save our country from doom and Make America Great Again",
+      "reject_reason": null,
+      "components": [
+        "bring our country back",
+        "save our country from doom",
+        "Make America Great Again"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-calls-for-probe-into-intelligence-communitys-role-in-online-censorship",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "politically motivated federal investigations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.5
+      },
+      "quote": "The \u201cTwitter Files\u201d prove that we urgently need my plan to dismantle the illegal censorship regime \u2014 a regime like nobody\u2019s ever seen in the history of our country or most other countries for that matter. To prosecute the perpetrators for their crimes, and to restore free speech for all Americans \u2014 so important. We need a free press, we need free speech, we need fair elections, and we need borders.",
+      "reject_reason": null,
+      "components": [
+        "investigate the role of the FBI and other federal agencies in censoring lawful speech",
+        "prosecute the perpetrators for their crimes",
+        "restore free speech for all Americans",
+        "end the revolving door between the Deep State and tech companies by implementing a 7-year cooling off period for employees of powerful agencies before they can take jobs at major platforms"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-slams-peter-bakers-coverage-of-the-biden-document-scandal",
+      "frame": null,
+      "quote": null,
+      "reject_reason": "The document is a refutation of a news report and does not contain a commitment to a future act by the candidate.",
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-free-speech-policy-initiative",
+      "frame": {
+        "domain": "civil_liberties",
+        "instrument": "issue_order",
+        "object": "collusion between federal agencies and private entities to censor lawful speech",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "FIRST, within hours of my inauguration, I will sign an executive order banning any federal department or agency from colluding with any organization, business, or person, to censor, limit, categorize, or impede the lawful speech of American citizens.",
+      "reject_reason": null,
+      "components": [
+        "I will sign an executive order banning any federal department or agency from colluding with any organization, business, or person, to censor, limit, categorize, or impede the lawful speech of American citizens.",
+        "I will ban federal money from being used to label domestic speech as \u201cmis-\u201d or \u201cdis-information\u201d.",
+        "I will begin the process of identifying and firing every federal bureaucrat who has engaged in domestic censorship\u2014directly or indirectly\u2014whether they are the Department of Homeland Security, the Department of Health and Human Services, the FBI, the DOJ, no matter who they are.",
+        "I will order the Department of Justice to investigate all parties involved in the new online censorship regime, and to aggressively prosecute any and all crimes identified.",
+        "I will ask Congress to send a bill to my desk revising Section 230 to get big online platforms out of censorship business."
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-donald-j-trump-the-washington-post-layoffs-prove-nobody-is-buying-fake-news",
+      "frame": null,
+      "quote": null,
+      "reject_reason": "The document describes a hypothetical situation and expresses an opinion about news coverage, but it does not contain a commitment to a future act by the candidate.",
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-trump-will-stop-china-from-owning-america",
+      "frame": {
+        "domain": "trade",
+        "instrument": "issue_order",
+        "object": "chinese ownership of vital infrastructure and strategic national assets",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "To protect our country, we need to enact aggressive new restrictions on Chinese ownership of any vital infrastructure in the United States, including energy, technology, telecommunications, farmland, natural resources, medical supplies, and other strategic national assets.",
+      "reject_reason": null,
+      "components": [
+        "enact aggressive new restrictions on Chinese ownership of any vital infrastructure in the United States, including energy, technology, telecommunications, farmland, natural resources, medical supplies, and other strategic national assets",
+        "stop all future Chinese purchases in these essential industries",
+        "begin the process of forcing the Chinese to sell any current holdings that put our national security at risk"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-dismantle-the-deep-state",
+      "frame": {
+        "domain": "government_reform",
+        "instrument": "issue_order",
+        "object": "politically motivated federal investigations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "One of the very same FBI officials who was centrally involved in the launch of the Russia hoax has been charged with colluding with a Russian oligarch. This latest example of Washington's corruption and hypocrisy is one more reason we need to elect a president to restore a government that is honest, transparent, and accountable to the American people.",
+      "reject_reason": null,
+      "components": [
+        "Dismantle the Deep State"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trump-will-build-a-new-missile-defense-shield",
+      "frame": {
+        "domain": "defense",
+        "instrument": "build",
+        "object": "next-generation missile defense shield",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "Just as I rebuilt our military, especially our nuclear capabilities, I will build the shield to defend America from missile attack.",
+      "reject_reason": null,
+      "components": [
+        "build a state-of-the-art next-generation missile defense shield to defend America from missile attack"
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trumps-plan-to-save-american-education-and-give-power-back-to-parents",
+      "frame": {
+        "domain": "education",
+        "instrument": "defund",
+        "object": "school curriculum content",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "First, we will cut federal funding for any school or program pushing Critical Race Theory, gender ideology, or other inappropriate racial, sexual, or political content onto our children.",
+      "reject_reason": null,
+      "components": [
+        "Cut federal funding for any school or program pushing Critical Race Theory, gender ideology, or other inappropriate racial, sexual, or political content onto our children."
+      ]
+    },
+    {
+      "statement_id": "agenda47-reclaiming-americas-independence-by-slashing-bidens-disastrous-trade-deficits",
+      "frame": {
+        "domain": "trade",
+        "instrument": "impose_tariff",
+        "object": "foreign imports",
+        "target_metric": "trade deficits",
+        "direction": "reduce",
+        "magnitude": "gigantic",
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "Under my leadership, we will end his gigantic job-killing trade deficits, reclaim our independence, and launch a great economic boom.",
+      "reject_reason": null,
+      "components": [
+        "end his gigantic job-killing trade deficits"
+      ]
+    },
+    {
+      "statement_id": "agenda47-the-biden-banking-crisis-is-a-disaster-of-historic-proportions",
+      "frame": {
+        "domain": "economy",
+        "instrument": "sign_legislation",
+        "object": "taxation and regulation policy",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "I will reverse the Biden tax hikes and regulation hikes and return to a pro-jobs, pro-growth, pro-worker policy that puts America First.",
+      "reject_reason": null,
+      "components": [
+        "I will reverse the Biden tax hikes and regulation hikes and return to a pro-jobs, pro-growth, pro-worker policy that puts America First."
+      ]
+    },
+    {
+      "statement_id": "agenda47-stopping-chinese-espionage",
+      "frame": {
+        "domain": "foreign_policy",
+        "instrument": "issue_order",
+        "object": "Chinese espionage operations",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "As President, I took the most dramatic action of any administration to curtail China\u2019s ability to conduct espionage in the United States\u2014and when I\u2019m back in the White House, those efforts will be expanded in a very, very big way.",
+      "reject_reason": null,
+      "components": [
+        "expand efforts to curtail China's ability to conduct espionage in the United States",
+        "hunt down Chinese spies",
+        "create new partnerships with businesses and universities to protect them from insider threats",
+        "impose visa sanctions and travel restrictions to shut off Chinese access to American secrets",
+        "shut down Chinese secret police forces on American soil"
+      ]
+    },
+    {
+      "statement_id": "agenda47-the-russia-ukraine-war-would-have-never-happened-under-president-trump",
+      "frame": {
+        "domain": "foreign_policy",
+        "instrument": "negotiate",
+        "object": "peace in Ukraine",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "But even now, if I were president, I\u2019d be able to negotiate an end to this horrible and rapidly escalating war in 24 hours.",
+      "reject_reason": null,
+      "components": [
+        "negotiate an end to the Russia-Ukraine War in 24 hours"
+      ]
+    },
+    {
+      "statement_id": "agenda47-we-must-protect-medicare-and-social-security",
+      "frame": {
+        "domain": "entitlements",
+        "instrument": "sign_legislation",
+        "object": "Medicare and Social Security benefits",
+        "target_metric": null,
+        "direction": "protect",
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "Under no circumstances should Republicans vote to cut a single penny from Medicare or Social Security to help pay for Joe Biden\u2019s reckless spending spree, which is more reckless than anybody has ever done or had in the history of our country.",
+      "reject_reason": null,
+      "components": [
+        "Republicans should not vote to cut any money from Medicare or Social Security.",
+        "Do not cut the benefits our seniors worked for and paid for their entire lives.",
+        "Save Social Security."
+      ]
+    },
+    {
+      "statement_id": "agenda47-president-trumps-plan-to-protect-children-from-left-wing-gender-insanity",
+      "frame": {
+        "domain": "social_policy",
+        "instrument": "sign_legislation",
+        "object": "gender transition procedures for minors",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": "On Day One, I will revoke Joe Biden\u2019s cruel policies on so-called \u201cgender affirming care\u201d\u2014ridiculous\u2014a process that includes giving kids puberty blockers, mutating their physical appearance, and ultimately performing surgery on minor children. Can you believe this?",
+      "reject_reason": null,
+      "components": []
+    },
+    {
+      "statement_id": "agenda47-president-trumps-message-to-americas-auto-workers",
+      "frame": {
+        "domain": "energy",
+        "instrument": "issue_order",
+        "object": "electric vehicle mandates",
+        "target_metric": null,
+        "direction": null,
+        "magnitude": null,
+        "deadline": null,
+        "hedge": 0.0,
+        "specificity": 0.8
+      },
+      "quote": null,
+      "reject_reason": null,
+      "components": [
+        "I will end Joe Biden's catastrophic electric vehicle mandate."
+      ]
+    }
+  ]
+}

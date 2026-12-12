@@ -1,0 +1,1042 @@
+{
+  "executive": {
+    "slug": "trump-2024",
+    "name": "Donald J. Trump",
+    "jurisdiction": "US",
+    "election_date": "2024-11-05",
+    "term_start": "2025-01-20",
+    "term_end": "2029-01-20",
+    "adapter": "federal",
+    "adapter_config": {
+      "campaign_start": "2022-11-15",
+      "person_id": "200301",
+      "include_speeches": true,
+      "congress": 119,
+      "fr_president_slug": "donald-trump"
+    }
+  },
+  "adjudicated_at": "2026-09-25T16:55:41.671173+00:00",
+  "as_of": "2026-09-25",
+  "llm_model": "x-ai/grok-4.3",
+  "temperature": 0.0,
+  "confidence_floor": 0.5,
+  "counts": {
+    "promises": 30,
+    "by_status": {
+      "kept": 9,
+      "partially_kept": 12,
+      "no_action_found": 8,
+      "in_progress": 1
+    },
+    "negative_promises": 1
+  },
+  "cost_usd": 0.2528,
+  "verdicts": [
+    {
+      "promise_id": "platform-14",
+      "title": "Fight for and Protect Social Security and Medicare with No Cuts, including No Changes to the Retirement Age",
+      "is_negative_promise": true,
+      "candidates_considered": 2,
+      "status": "kept",
+      "reasoning": "This is a negative promise to make no cuts to Social Security or Medicare benefits and make no changes to the retirement age. Neither candidate action cuts benefits or alters retirement age: law-119-hr1 delays certain Medicare/Medicaid enrollment rules without reducing entitlements; fr-2025-06837 addresses drug pricing under Medicare without cutting benefits. Absence of contrary action keeps all three components.",
+      "components_met": [
+        "Protect Social Security with no cuts",
+        "Protect Medicare with no cuts",
+        "Do not change the retirement age for Social Security or Medicare"
+      ],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "law-119-hr1",
+        "fr-2025-06837"
+      ],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-02",
+      "title": "Carry Out the Largest Deportation Operation in American History",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "partially_kept",
+      "reasoning": "EO 14287 and EO 14252 direct deportation of criminal/illegal aliens (including in DC metro area); EO 14159 aligns enforcement policies. These address the subject of deportation but provide no evidence of a nationwide operation at historic largest scale using military resources.",
+      "components_met": [],
+      "components_unmet": [
+        "Carry out the largest deportation operation in American history"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-07789",
+        "fr-2025-05837",
+        "fr-2025-02006"
+      ],
+      "supporting_action_ids": [],
+      "confidence": 0.8,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-17",
+      "title": "Keep Men Out of Women's Sports",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "kept",
+      "reasoning": "EO 14201 (fr-2025-02513) of Feb 5 2025 is titled 'Keeping Men Out of Women's Sports' and orders federal policy to rescind funds from programs allowing male participation in female athletics and to oppose it more broadly.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02513"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02513"
+      ],
+      "confidence": 1.0,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02513",
+          "identifier": "EO 14201",
+          "title": "Keeping Men Out of Women's Sports",
+          "date": "2025-02-05",
+          "url": "https://www.federalregister.gov/documents/2025/02/11/2025-02513/keeping-men-out-of-womens-sports"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-06",
+      "title": "Large Tax Cuts for Workers, and No Tax on Tips!",
+      "is_negative_promise": false,
+      "candidates_considered": 3,
+      "status": "partially_kept",
+      "reasoning": "Component 1 (reduce income tax rates for workers) kept by law-119-hr1, which makes permanent the 10-37% individual rates and increases the standard deduction. Component 2 (eliminate federal income tax on tips) has no supporting action; law-119-hjres142 addresses only DC conformity and a tips deduction under DC law.",
+      "components_met": [
+        "reduce income tax rates for workers"
+      ],
+      "components_unmet": [
+        "eliminate federal income tax on tips"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "law-119-hr1"
+      ],
+      "supporting_action_ids": [
+        "law-119-hr1"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "law-119-hr1",
+          "identifier": "Public Law 119-21",
+          "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+          "date": "2025-07-04",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-16",
+      "title": "Cut Federal Funding for Any School Pushing Critical Race Theory, Radical Gender Ideology, and Other Inappropriate Racial, Sexual, or Political Content on Our Children",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "kept",
+      "reasoning": "EO 14190 (fr-2025-02232, Jan 29 2025) directly targets K-12 curricula pushing CRT, gender ideology, and related content, ordering enforcement of Title VI/IX/FERPA/PPRA against recipients of federal funds and directing agencies to ensure compliance (including loss of funding for violations). No deadline was missed and no contradicting action appears.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02232"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02232"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02232",
+          "identifier": "EO 14190",
+          "title": "Ending Radical Indoctrination in K-12 Schooling",
+          "date": "2025-01-29",
+          "url": "https://www.federalregister.gov/documents/2025/02/03/2025-02232/ending-radical-indoctrination-in-k-12-schooling"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-01",
+      "title": "Seal the Border, and Stop the Migrant Invasion",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "kept",
+      "reasoning": "EOs 14159 and 14165 (both 2025-01-20) plus the southern border emergency declaration directly order physical barriers, increased agents, detention/removal of illegal entrants, and full operational control to seal the border and halt unlawful migration\u2014the exact subject and method promised. Later funding law (PL 119-21) and related orders continue the same policy.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02006",
+        "fr-2025-02015",
+        "fr-2025-01948",
+        "fr-2025-02479",
+        "law-119-hr1"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02006",
+        "fr-2025-02015",
+        "fr-2025-01948"
+      ],
+      "confidence": 0.9,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02006",
+          "identifier": "EO 14159",
+          "title": "Protecting the American People Against Invasion",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-02006/protecting-the-american-people-against-invasion"
+        },
+        {
+          "id": "fr-2025-02015",
+          "identifier": "EO 14165",
+          "title": "Securing Our Borders",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/30/2025-02015/securing-our-borders"
+        },
+        {
+          "id": "fr-2025-01948",
+          "identifier": null,
+          "title": "Declaring a National Emergency at the Southern Border of the United States",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01948/declaring-a-national-emergency-at-the-southern-border-of-the-united-states"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-joe-biden-has-been-a-disaster-for-the-economy",
+      "title": "Joe Biden Has Been a Disaster for the Economy",
+      "is_negative_promise": false,
+      "candidates_considered": 10,
+      "status": "partially_kept",
+      "reasoning": "Components 1 and 2 met by EOs 14153 (Unleashing Alaska resources), 14154 (Unleashing American Energy), 14260 (protecting energy from state overreach), and 14213 (Energy Dominance Council). Component 3 unmet: law-119-hr1 addresses farm program taxation but does not repeal Biden tax hikes. Component 4 unmet: no actions on interest rates.",
+      "components_met": [
+        "1. immediately unleash energy production",
+        "2. slash regulations"
+      ],
+      "components_unmet": [
+        "3. repeal Biden's tax hikes to get inflation down as fast as possible",
+        "4. get interest rates back under control"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2026-08013",
+        "fr-2025-01955",
+        "fr-2025-01956",
+        "fr-2025-06379",
+        "fr-2025-02928",
+        "law-119-hr1",
+        "fr-2026-10400"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-01955",
+        "fr-2025-01956",
+        "fr-2025-06379",
+        "fr-2025-02928"
+      ],
+      "confidence": 0.8,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-01955",
+          "identifier": "EO 14153",
+          "title": "Unleashing Alaska's Extraordinary Resource Potential",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01955/unleashing-alaskas-extraordinary-resource-potential"
+        },
+        {
+          "id": "fr-2025-01956",
+          "identifier": "EO 14154",
+          "title": "Unleashing American Energy",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01956/unleashing-american-energy"
+        },
+        {
+          "id": "fr-2025-06379",
+          "identifier": "EO 14260",
+          "title": "Protecting American Energy From State Overreach",
+          "date": "2025-04-08",
+          "url": "https://www.federalregister.gov/documents/2025/04/14/2025-06379/protecting-american-energy-from-state-overreach"
+        },
+        {
+          "id": "fr-2025-02928",
+          "identifier": "EO 14213",
+          "title": "Establishing the National Energy Dominance Council",
+          "date": "2025-02-14",
+          "url": "https://www.federalregister.gov/documents/2025/02/20/2025-02928/establishing-the-national-energy-dominance-council"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-19",
+      "title": "Secure Our Elections, including Same Day Voting, Voter Identification, Paper Ballots, and Proof of Citizenship",
+      "is_negative_promise": false,
+      "candidates_considered": 4,
+      "status": "partially_kept",
+      "reasoning": "EO 14248 (fr-2025-05523) and EO 14399 (fr-2026-06601) directly implement proof of citizenship via documentary requirements on federal voter forms and citizenship verification systems; EO 14248 also requires voter-verifiable paper records. No actions address same-day voter registration, mandate voter ID at polls, or require paper ballots nationwide. The other two candidates are off-subject.",
+      "components_met": [
+        "4. implement proof of citizenship for voting"
+      ],
+      "components_unmet": [
+        "1. implement same-day voter registration",
+        "2. implement voter identification requirements",
+        "3. implement paper ballots"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-05523",
+        "fr-2026-06601"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-05523",
+        "fr-2026-06601"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-05523",
+          "identifier": "EO 14248",
+          "title": "Preserving and Protecting the Integrity of American Elections",
+          "date": "2025-03-25",
+          "url": "https://www.federalregister.gov/documents/2025/03/28/2025-05523/preserving-and-protecting-the-integrity-of-american-elections"
+        },
+        {
+          "id": "fr-2026-06601",
+          "identifier": "EO 14399",
+          "title": "Ensuring Citizenship Verification and Integrity in Federal Elections",
+          "date": "2026-03-31",
+          "url": "https://www.federalregister.gov/documents/2026/04/03/2026-06601/ensuring-citizenship-verification-and-integrity-in-federal-elections"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-07",
+      "title": "Defend Our Constitution, Our Bill of Rights, and Our Fundamental Freedoms, including Freedom of Speech, Freedom of Religion, and the Right to Keep and Bear Arms",
+      "is_negative_promise": false,
+      "candidates_considered": 6,
+      "status": "partially_kept",
+      "reasoning": "EO 14291 and EO 14202 address component 4 (religion) via new Religious Liberty Commission and anti-Christian bias measures; EO 14206 addresses component 5 (arms) by directing review of infringements. No actions address component 3 (speech) or the general defense of Constitution/Bill of Rights in components 1-2.",
+      "components_met": [
+        "4. Defend our fundamental freedoms, including freedom of religion",
+        "5. Defend our fundamental freedoms, including the right to keep and bear arms"
+      ],
+      "components_unmet": [
+        "1. Defend our Constitution",
+        "2. Defend our Bill of Rights",
+        "3. Defend our fundamental freedoms, including freedom of speech"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-08134",
+        "fr-2025-02636",
+        "fr-2025-02611"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-08134",
+        "fr-2025-02636",
+        "fr-2025-02611"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-08134",
+          "identifier": "EO 14291",
+          "title": "Establishment of the Religious Liberty Commission",
+          "date": "2025-05-01",
+          "url": "https://www.federalregister.gov/documents/2025/05/07/2025-08134/establishment-of-the-religious-liberty-commission"
+        },
+        {
+          "id": "fr-2025-02636",
+          "identifier": "EO 14206",
+          "title": "Protecting Second Amendment Rights",
+          "date": "2025-02-07",
+          "url": "https://www.federalregister.gov/documents/2025/02/12/2025-02636/protecting-second-amendment-rights"
+        },
+        {
+          "id": "fr-2025-02611",
+          "identifier": "EO 14202",
+          "title": "Eradicating Anti-Christian Bias",
+          "date": "2025-02-06",
+          "url": "https://www.federalregister.gov/documents/2025/02/12/2025-02611/eradicating-anti-christian-bias"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trumps-message-to-americas-auto-workers",
+      "title": "President Trump\u2019s Message to America\u2019s Auto Workers",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "kept",
+      "reasoning": "EO 14154 (fr-2025-01956), issued 2025-01-20, states the policy to eliminate the EV mandate and directs removal of regulatory barriers, termination of state emissions waivers that limit gas vehicles, and ending subsidies that effectively mandate EVs. fr-2025-01904 mentions the mandate but does not terminate it.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-01956",
+        "fr-2025-01904"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-01956"
+      ],
+      "confidence": 0.9,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-01956",
+          "identifier": "EO 14154",
+          "title": "Unleashing American Energy",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01956/unleashing-american-energy"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-rescuing-americas-auto-industry-from-joe-bidens-disastrous-job-killing-policies",
+      "title": "Rescuing America\u2019s Auto Industry from Joe Biden\u2019s Disastrous Job-Killing Policies",
+      "is_negative_promise": false,
+      "candidates_considered": 5,
+      "status": "partially_kept",
+      "reasoning": "Component 1 met by EO 14154 (fr-2025-01956) issued Day One (2025-01-20), which directs elimination of the EV mandate and related regulatory barriers. Components 2 and 3 unmet: no action cancels the April 2023 emission regulations or ends CAFE standards (law-119-hr1 rescinds some related IRA funding but does not address the regulations themselves).",
+      "components_met": [
+        "terminate Green New Deal atrocities on Day One"
+      ],
+      "components_unmet": [
+        "cancel April 2023 emission regulations for light, medium, and heavy-duty vehicles",
+        "end CAFE fuel economy standards"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-01956",
+        "law-119-hr1"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-01956"
+      ],
+      "confidence": 0.8,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-01956",
+          "identifier": "EO 14154",
+          "title": "Unleashing American Energy",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01956/unleashing-american-energy"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trumps-new-trade-plan-to-protect-american-workers",
+      "title": "President Trump\u2019s New Trade Plan to Protect American Workers",
+      "is_negative_promise": false,
+      "candidates_considered": 10,
+      "status": "partially_kept",
+      "reasoning": "Component 1 partially met: fr-2025-02872 and fr-2025-02032 direct reciprocal/baseline tariff investigations and plans; multiple 232 actions (fr-2026-06960, fr-2025-14893, fr-2026-01052, fr-2026-03824) impose new tariffs on specific imports. Components 2-5 unmet: no actions on currency devaluation adjustments, revoking China's MFN status, a 4-year Chinese essential-goods phase-out, or outsourcing contract bans. No contradicting actions found.",
+      "components_met": [
+        "1. phase in a system of universal, baseline tariffs on most foreign products"
+      ],
+      "components_unmet": [
+        "2. increase tariffs incrementally depending on how much individual foreign countries devalue their currency",
+        "3. revoke China's Most Favored Nation trade status",
+        "4. adopt a 4-year plan to phase out all Chinese imports of essential goods",
+        "5. ban federal contracts for any company that outsources to China"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02872",
+        "fr-2025-02032",
+        "fr-2026-06960",
+        "fr-2025-14893",
+        "fr-2026-01052",
+        "fr-2026-03824",
+        "fr-2026-00327",
+        "fr-2026-14334"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02872",
+        "fr-2025-02032",
+        "fr-2026-06960",
+        "fr-2025-14893",
+        "fr-2026-01052"
+      ],
+      "confidence": 0.8,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02872",
+          "identifier": null,
+          "title": "Reciprocal Trade and Tariffs",
+          "date": "2025-02-13",
+          "url": "https://www.federalregister.gov/documents/2025/02/19/2025-02872/reciprocal-trade-and-tariffs"
+        },
+        {
+          "id": "fr-2025-02032",
+          "identifier": null,
+          "title": "America First Trade Policy",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/30/2025-02032/america-first-trade-policy"
+        },
+        {
+          "id": "fr-2026-06960",
+          "identifier": null,
+          "title": "Strengthening Actions Taken To Adjust Imports of Aluminum, Steel, and Copper Into the United States",
+          "date": "2026-04-02",
+          "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06960/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states"
+        },
+        {
+          "id": "fr-2025-14893",
+          "identifier": null,
+          "title": "Adjusting Imports of Copper Into the United States",
+          "date": "2025-07-30",
+          "url": "https://www.federalregister.gov/documents/2025/08/05/2025-14893/adjusting-imports-of-copper-into-the-united-states"
+        },
+        {
+          "id": "fr-2026-01052",
+          "identifier": null,
+          "title": "Adjusting Imports of Semiconductors, Semiconductor Manufacturing Equipment, and Their Derivative Products Into the United States",
+          "date": "2026-01-14",
+          "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-firing-the-radical-marxist-prosecutors-destroying-america",
+      "title": "Firing the Radical Marxist Prosecutors Destroying America",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "no_action_found",
+      "reasoning": "None of the eight candidate actions address any of the four bundled commitments (civil rights investigations into local DAs, self-defense task force at DOJ, appointment of U.S. Attorneys opposite Soros DAs, or overhaul of DOJ/FBI). All are on unrelated subjects such as Epstein records, Social Security eligibility, immigration enforcement, capital punishment, or regulatory overcriminalization.",
+      "components_met": [],
+      "components_unmet": [
+        "launch sweeping civil rights investigations into Marxist local District Attorneys",
+        "order the Department of Justice to establish a task force on protecting the right to self-defense",
+        "appoint U.S. Attorneys who will be the polar opposite of the Soros District Attorneys",
+        "overhaul the federal Department of Justice and FBI"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-08",
+      "title": "Prevent World War Three, Restore Peace in Europe and in the Middle East, and Build a Great Iron Dome Missile Defense Shield Over Our Entire Country -- All Made in America",
+      "is_negative_promise": false,
+      "candidates_considered": 7,
+      "status": "partially_kept",
+      "reasoning": "Component 4 (Iron Dome shield, all made in America): EO 14186 (fr-2025-02182) of Jan 27 2025 orders deployment of a next-generation homeland missile defense shield and is on-subject. Components 1-3 (prevent WW3; restore peace in Europe; restore peace in Middle East) are outcomes no executive act can settle; no candidate actions address them.",
+      "components_met": [
+        "Build a Great Iron Dome Missile Defense Shield Over Our Entire Country"
+      ],
+      "components_unmet": [
+        "Prevent World War Three",
+        "Restore Peace in Europe",
+        "Restore Peace in the Middle East"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02182"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02182"
+      ],
+      "confidence": 0.8,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02182",
+          "identifier": "EO 14186",
+          "title": "The Iron Dome for America",
+          "date": "2025-01-27",
+          "url": "https://www.federalregister.gov/documents/2025/02/03/2025-02182/the-iron-dome-for-america"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trump-announces-plan-to-end-crime-and-restore-law-and-order",
+      "title": "President Trump Announces Plan to End Crime and Restore Law and Order",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "no_action_found",
+      "reasoning": "No signed legislation provides a record investment in hiring, retention, and training for police officers. Candidate actions are executive orders on DC/public safety or unrelated appropriations and do not address the promised legislation.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trump-will-build-a-new-missile-defense-shield",
+      "title": "President Trump Will Build a New Missile Defense Shield",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "kept",
+      "reasoning": "EO 14186 (The Iron Dome for America) of Jan 27 2025 sets policy that the US will deploy and maintain a next-generation missile defense shield and orders implementation steps within 60 days; EO 14369 and the FY2025 reconciliation law (sec 20003) also fund and direct related missile-defense development.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02182",
+        "fr-2025-23845",
+        "law-119-hr1"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02182"
+      ],
+      "confidence": 0.9,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02182",
+          "identifier": "EO 14186",
+          "title": "The Iron Dome for America",
+          "date": "2025-01-27",
+          "url": "https://www.federalregister.gov/documents/2025/02/03/2025-02182/the-iron-dome-for-america"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-cementing-fair-and-reciprocal-trade-with-the-trump-reciprocal-trade-act",
+      "title": "Cementing Fair and Reciprocal Trade with the Trump Reciprocal Trade Act",
+      "is_negative_promise": false,
+      "candidates_considered": 7,
+      "status": "in_progress",
+      "reasoning": "On-subject actions were found (4) but judged short of the promise, so this is not recorded as 'no action found'. No candidate action addresses passage of the Trump Reciprocal Trade Act or any legislation; all are executive orders or memoranda implementing reciprocal tariffs or related trade policy via executive authority.",
+      "components_met": [],
+      "components_unmet": [
+        "pass the Trump Reciprocal Trade Act to stop the flow of American jobs overseas",
+        "empower the President to impose reciprocal tariffs on foreign goods if foreign countries impose higher tariffs on American goods",
+        "empower the President to negotiate the reduction of tariffs on foreign goods if foreign countries agree to reduce their tariffs on American goods"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02872",
+        "fr-2025-12962",
+        "fr-2025-02032",
+        "fr-2025-11473"
+      ],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trumps-plan-to-dismantle-the-deep-state-and-return-power-to-the-american-people",
+      "title": "President Trump\u2019s Plan to Dismantle the Deep State and Return Power to the American People",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "kept",
+      "reasoning": "The January 20, 2025 memorandum 'Restoring Accountability for Career Senior Executives' (fr-2025-02042) directly re-issues the substance of the 2020 order by restoring the President's removal authority over career SES officials and stating that they serve at the pleasure of the President. No other candidate action addresses this specific commitment.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02042"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02042"
+      ],
+      "confidence": 0.95,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02042",
+          "identifier": null,
+          "title": "Restoring Accountability for Career Senior Executives",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/30/2025-02042/restoring-accountability-for-career-senior-executives"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-15",
+      "title": "Cancel the Electric Vehicle Mandate and Cut Costly and Burdensome Regulations",
+      "is_negative_promise": false,
+      "candidates_considered": 3,
+      "status": "kept",
+      "reasoning": "EO 14154 (fr-2025-01956) directly orders elimination of the EV mandate and removal of regulatory barriers favoring EVs, plus broad review and elimination of energy-related regulations; the other two actions address related energy regulation cuts but are secondary.",
+      "components_met": [
+        "Cancel the electric vehicle mandate",
+        "Cut costly and burdensome regulations"
+      ],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-01956",
+        "fr-2025-01904",
+        "fr-2025-02928"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-01956"
+      ],
+      "confidence": 0.9,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-01956",
+          "identifier": "EO 14154",
+          "title": "Unleashing American Energy",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01956/unleashing-american-energy"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trump-on-making-america-energy-independent-again",
+      "title": "President Trump on Making America Energy Independent Again",
+      "is_negative_promise": false,
+      "candidates_considered": 10,
+      "status": "partially_kept",
+      "reasoning": "Component 1 (pro-American energy policy) and component 2 (hunt/wipe unnecessary regs on domestic production) are met by EO 14154 (fr-2025-01956), which orders immediate agency review and rescission of burdensome rules on oil/gas/coal production. Component 3 (exit Paris) and component 4 (rapid infrastructure approvals) have no supporting actions in the shortlist.",
+      "components_met": [
+        "1. pro-American energy policy",
+        "2. hunt and wipe unnecessary regulations"
+      ],
+      "components_unmet": [
+        "3. get out of Paris",
+        "4. rapid approvals for energy infrastructure"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-01956",
+        "fr-2025-02003",
+        "fr-2025-06379",
+        "fr-2025-02928"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-01956"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-01956",
+          "identifier": "EO 14154",
+          "title": "Unleashing American Energy",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01956/unleashing-american-energy"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trump-announces-plan-to-stop-the-america-last-warmongers-and-globalists",
+      "title": "President Trump Announces Plan to Stop the America Last Warmongers and Globalists",
+      "is_negative_promise": false,
+      "candidates_considered": 9,
+      "status": "no_action_found",
+      "reasoning": "None of the nine candidate actions address personnel changes, firings, or replacements in the Deep State, Pentagon, State Department, or national security apparatus to remove warmongers or globalists. EO 14150 and EO 14211 touch foreign-policy alignment at State but do not implement the promised clean-out or replacements.",
+      "components_met": [],
+      "components_unmet": [
+        "clean house of all of the warmongers and America-Last globalists in the Deep State, the Pentagon, the State Department, and the national security industrial complex",
+        "stop the lobbyists and the big defense contractors from going in and pushing our senior military and national security officials toward conflict",
+        "replace them with people who support American interests",
+        "get rid of the corrupt globalist establishment that has botched every major foreign policy decision for decades"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-day-one-executive-order-ending-citizenship-for-children-of-illegals-and-outlawing-birth-tourism",
+      "title": "Day One Executive Order Ending Citizenship for Children of Illegals and Outlawing Birth Tourism",
+      "is_negative_promise": false,
+      "candidates_considered": 4,
+      "status": "partially_kept",
+      "reasoning": "Component 1 unmet: no EO was issued reinterpreting the Citizenship Clause to deny automatic citizenship to future children of illegal aliens (EO 14418 is narrower, limited to specific post-SCOTUS categories such as alien enemies). Component 2 kept by EO 14419 (Aug 6 2026), which directly targets and ends birth tourism.",
+      "components_met": [
+        "stop Birth Tourism"
+      ],
+      "components_unmet": [
+        "sign EO denying automatic citizenship to children of illegal aliens"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2026-16404",
+        "fr-2026-16403"
+      ],
+      "supporting_action_ids": [
+        "fr-2026-16404"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2026-16404",
+          "identifier": "EO 14419",
+          "title": "Ending Birth Tourism",
+          "date": "2026-08-06",
+          "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16404/ending-birth-tourism"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-using-impoundment-to-cut-waste-stop-inflation-and-crush-the-deep-state",
+      "title": "Using Impoundment to Cut Waste, Stop Inflation, and Crush the Deep State",
+      "is_negative_promise": false,
+      "candidates_considered": 6,
+      "status": "no_action_found",
+      "reasoning": "None of the six candidate actions address impoundment, the 1974 CBA, or directing agencies on Day One to identify savings via the impoundment power (while protecting defense/SS/Medicare funding). The DOGE efficiency and hiring-freeze orders concern waste reduction but operate through different mechanisms and do not invoke impoundment.",
+      "components_met": [],
+      "components_unmet": [
+        "Day One directive to agencies to identify impoundment savings (protecting defense/SS/Medicare)",
+        "Challenge constitutionality of CBA limits on impoundment",
+        "Work with Congress to overturn CBA limits"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "platform-18",
+      "title": "Deport Pro-Hamas Radicals and Make Our College Campuses Safe and Patriotic Again",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "no_action_found",
+      "reasoning": "None of the eight candidate actions address deportation of pro-Hamas radicals, cancellation of student visas for Hamas sympathizers, or campus safety measures tied to that group; all concern unrelated topics such as Cuba policy, general border funding, DC crime, or broad immigration enforcement.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-reversing-bidens-eo-embedding-marxism-in-the-federal-government",
+      "title": "Reversing Biden\u2019s EO Embedding Marxism in the Federal Government",
+      "is_negative_promise": false,
+      "candidates_considered": 10,
+      "status": "partially_kept",
+      "reasoning": "EO 14151 (fr-2025-01953) revoked Biden EO 13985 on equity/DEI and directed termination of all DEI/DEIA offices, positions, plans, and programs (components 1 and 5). EO 14173 (fr-2025-02097) directed termination of illegal DEI preferences and discrimination (component 3). No cited action reinstated the 2020 Trump EO (component 2) or initiated investigations of Biden-era abuses (component 4).",
+      "components_met": [
+        "1. revoke Biden\u2019s executive order on diversity, equity, and inclusion",
+        "3. instruct the Department of Justice to make clear that any such discrimination is completely and totally illegal",
+        "5. terminate all staffers hired to implement Biden\u2019s policy and eliminate all related offices and initiatives"
+      ],
+      "components_unmet": [
+        "2. reinstate the Trump 2020 executive order banning stereotyping based on race and sex in the federal government",
+        "4. investigate the unlawful discrimination and civil rights abuses carried out by the Biden administration"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-01953",
+        "fr-2025-01901",
+        "fr-2025-02097",
+        "fr-2025-02094",
+        "fr-2026-06286"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-01953",
+        "fr-2025-02097"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-01953",
+          "identifier": "EO 14151",
+          "title": "Ending Radical and Wasteful Government DEI Programs and Preferencing",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01953/ending-radical-and-wasteful-government-dei-programs-and-preferencing"
+        },
+        {
+          "id": "fr-2025-02097",
+          "identifier": "EO 14173",
+          "title": "Ending Illegal Discrimination and Restoring Merit-Based Opportunity",
+          "date": "2025-01-21",
+          "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02097/ending-illegal-discrimination-and-restoring-merit-based-opportunity"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-addressing-rise-of-chronic-childhood-illnesses",
+      "title": "Addressing Rise of Chronic Childhood Illnesses",
+      "is_negative_promise": false,
+      "candidates_considered": 2,
+      "status": "kept",
+      "reasoning": "EO 14212 (fr-2025-02871) establishes the Make America Healthy Again Commission and charges it with investigating causes of the decades-long rise in chronic childhood illnesses (allergies, asthma, autism, obesity, etc.) and redirecting policy toward ending childhood chronic disease, fulfilling both components. The second action is narrower (pediatric cancer only) and not required.",
+      "components_met": [
+        "establish a special Presidential Commission charged with investigating what is causing the decades-long increase in chronic illnesses",
+        "order the commission to then publish recommendations for how every American child can have a safe and healthy childhood"
+      ],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02871"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02871"
+      ],
+      "confidence": 0.85,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02871",
+          "identifier": "EO 14212",
+          "title": "Establishing the President's Make America Healthy Again Commission",
+          "date": "2025-02-13",
+          "url": "https://www.federalregister.gov/documents/2025/02/19/2025-02871/establishing-the-presidents-make-america-healthy-again-commission"
+        }
+      ],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-president-trumps-ten-principles-for-great-schools-leading-to-great-jobs",
+      "title": "President Trump\u2019s Ten Principles For Great Schools Leading To Great Jobs",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "no_action_found",
+      "reasoning": "No candidate action addresses closing the Department of Education or transferring its functions to the states. EO 14190 promotes patriotic education but leaves the department intact and operational.",
+      "components_met": [],
+      "components_unmet": [
+        "close the Department of Education",
+        "return all education functions to the states"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-ending-veteran-homelessness-in-america",
+      "title": "Ending Veteran Homelessness in America",
+      "is_negative_promise": false,
+      "candidates_considered": 3,
+      "status": "no_action_found",
+      "reasoning": "No candidate action addresses the promised Executive Order, the cutoff of funding for illegal alien shelter/transport, or any redirection of those savings. The three signed laws extend or modify existing VA/housing programs but contain nothing on the subject of alien funding or the required redirect.",
+      "components_met": [],
+      "components_unmet": [
+        "sign an Executive Order to cut off funding for shelter and transport of illegal aliens",
+        "redirect savings to provide shelter and treatment for homeless American Veterans"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-liberating-america-from-bidens-regulatory-onslaught",
+      "title": "Liberating America from Biden\u2019s Regulatory Onslaught",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "no_action_found",
+      "reasoning": "No candidate action restores or implements the specific 2-for-1 regulation elimination executive order referenced in the promise. The regulatory freeze (fr-2025-01906) addresses federal regulations but does not enact the promised mechanism.",
+      "components_met": [],
+      "components_unmet": [],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [],
+      "supporting_action_ids": [],
+      "confidence": 0.9,
+      "supporting_actions": [],
+      "contradicting": []
+    },
+    {
+      "promise_id": "agenda47-no-welfare-for-illegal-aliens",
+      "title": "No Welfare for Illegal Aliens",
+      "is_negative_promise": false,
+      "candidates_considered": 8,
+      "status": "partially_kept",
+      "reasoning": "Component 1 addressed by EO 14159 (fr-2025-02006) limiting parole to case-by-case only. Component 2 partially addressed by EO 14218 (fr-2025-03137) and memo fr-2025-06840 enforcing PRWORA ineligibility for benefits including Social Security. Components 3 and 4 have no supporting actions (no termination of work permits; no demand to Congress for legislation).",
+      "components_met": [
+        "1",
+        "2"
+      ],
+      "components_unmet": [
+        "3",
+        "4"
+      ],
+      "contradicting_actions": [],
+      "contradiction_note": null,
+      "on_subject_action_ids": [
+        "fr-2025-02006",
+        "fr-2025-03137",
+        "fr-2025-06840"
+      ],
+      "supporting_action_ids": [
+        "fr-2025-02006",
+        "fr-2025-03137",
+        "fr-2025-06840"
+      ],
+      "confidence": 0.8,
+      "supporting_actions": [
+        {
+          "id": "fr-2025-02006",
+          "identifier": "EO 14159",
+          "title": "Protecting the American People Against Invasion",
+          "date": "2025-01-20",
+          "url": "https://www.federalregister.gov/documents/2025/01/29/2025-02006/protecting-the-american-people-against-invasion"
+        },
+        {
+          "id": "fr-2025-03137",
+          "identifier": "EO 14218",
+          "title": "Ending Taxpayer Subsidization of Open Borders",
+          "date": "2025-02-19",
+          "url": "https://www.federalregister.gov/documents/2025/02/25/2025-03137/ending-taxpayer-subsidization-of-open-borders"
+        },
+        {
+          "id": "fr-2025-06840",
+          "identifier": null,
+          "title": "Preventing Illegal Aliens From Obtaining Social Security Act Benefits",
+          "date": "2025-04-15",
+          "url": "https://www.federalregister.gov/documents/2025/04/18/2025-06840/preventing-illegal-aliens-from-obtaining-social-security-act-benefits"
+        }
+      ],
+      "contradicting": []
+    }
+  ]
+}

@@ -1,0 +1,2783 @@
+{
+  "executive": {
+    "slug": "trump-2024",
+    "name": "Donald J. Trump",
+    "jurisdiction": "US",
+    "election_date": "2024-11-05",
+    "term_start": "2025-01-20",
+    "term_end": "2029-01-20",
+    "adapter": "federal",
+    "adapter_config": {
+      "campaign_start": "2022-11-15",
+      "person_id": "200301",
+      "include_speeches": true,
+      "congress": 119,
+      "fr_president_slug": "donald-trump"
+    }
+  },
+  "selected_at": "2026-09-25T16:12:43.445462+00:00",
+  "gate_model": "x-ai/grok-4.3",
+  "corroboration_model": "google/gemini-2.5-flash-lite",
+  "temperature": 0.0,
+  "cap": 30,
+  "counts": {
+    "framed": 74,
+    "checkable": 54,
+    "after_merge": 51,
+    "ledger": 30,
+    "orphans": 21,
+    "by_domain": {
+      "immigration": 5,
+      "government_reform": 4,
+      "energy": 3,
+      "education": 2,
+      "economy": 2,
+      "trade": 2,
+      "crime": 2,
+      "defense": 2,
+      "entitlements": 1,
+      "social_policy": 1,
+      "taxation": 1,
+      "elections": 1,
+      "civil_liberties": 1,
+      "foreign_policy": 1,
+      "healthcare": 1,
+      "housing": 1
+    },
+    "by_instrument": {
+      "issue_order": 17,
+      "sign_legislation": 4,
+      "deport": 2,
+      "build": 2,
+      "achieve_outcome": 1,
+      "defund": 1,
+      "impose_tariff": 1,
+      "deregulate": 1,
+      "fire": 1
+    },
+    "by_source": {
+      "agenda47": 19,
+      "platform": 11
+    },
+    "merged_rows": 1,
+    "with_speech_corroboration": 30
+  },
+  "cost_usd": {
+    "gate": 0.1528,
+    "corroboration": 0.0039
+  },
+  "ledger": [
+    {
+      "id": "platform-14",
+      "source": "platform",
+      "title": "Fight for and Protect Social Security and Medicare with No Cuts, including No Changes to the Retirement Age",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "FIGHT FOR AND PROTECT SOCIAL SECURITY AND MEDICARE WITH NO CUTS, INCLUDING NO CHANGES TO THE RETIREMENT AGE",
+      "object": "Social Security and Medicare benefits",
+      "domain": "entitlements",
+      "instrument": "achieve_outcome",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "Protect Social Security with no cuts",
+        "Protect Medicare with no cuts",
+        "Do not change the retirement age for Social Security or Medicare"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing a bill that cuts Social Security or Medicare benefits or raises the retirement age would refute it.",
+        "specificity": 0.9
+      },
+      "merged_from": [
+        {
+          "id": "agenda47-we-must-protect-medicare-and-social-security",
+          "source": "agenda47",
+          "title": "We Must Protect Medicare and Social Security",
+          "quote": "Under no circumstances should Republicans vote to cut a single penny from Medicare or Social Security to help pay for Joe Biden\u2019s reckless spending spree, which is more reckless than anybody has ever done or had in the history of our country."
+        }
+      ],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "[cheers and applause] I will fight for and protect social security and Medicare with no increases of age.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-scranton-pennsylvania",
+          "quote": "[cheers and applause] I will fight for and protect social security and Medicare.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-scranton-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-butler-pennsylvania",
+          "quote": "I will always protect Social Security and Medicare with no cuts.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-butler-pennsylvania",
+          "date": "2024-10-05"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "I will not cut one penny from Social Security or Medicare, which Joe Biden is destroying by letting millions of people come into our country.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "They're going to destroy your Social Security, but I will not cut one cent from Social Security or Medicare.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "But I will always protect Medicare and Social Security for our great seniors [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "I will always protect Medicare and Social Security for our great seniors.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-commit-caucus-rally-reno-nevada",
+          "quote": "And unlike Ron DeSanctimonious, we will always protect Social Security and Medicare for our great seniors.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-commit-caucus-rally-reno-nevada",
+          "date": "2023-12-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-rome-georgia",
+          "quote": "And as I said, for many years, I will always protect Medicare and Social Security, which others are not able to do, like Joe Biden.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-rome-georgia",
+          "date": "2024-03-09"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-butler-pennsylvania",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-rome-georgia",
+        "app-remarks-campaign-rally-scranton-pennsylvania",
+        "app-remarks-commit-caucus-rally-reno-nevada",
+        "app-remarks-the-north-carolina-republican-convention-greensboro",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 14.0,
+      "source_diversity": 3
+    },
+    {
+      "id": "platform-02",
+      "source": "platform",
+      "title": "Carry Out the Largest Deportation Operation in American History",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "CARRY OUT THE LARGEST DEPORTATION OPERATION IN AMERICAN HISTORY",
+      "object": "unauthorized immigrants",
+      "domain": "immigration",
+      "instrument": "deport",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "Carry out the largest deportation operation in American history"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Presidential directives to DHS/ICE expanding removal operations and the resulting annual deportation totals compared to historical records would confirm or refute it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "But we'll use all necessary state, local, federal, and military resources to carry out the largest domestic deportation operation in American history.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "We will use all necessary state, local, federal and military resources to carry out the largest domestic deportation operation in America in history [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "We will carry out the largest domestic deportation operation in American history.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-las-vegas-nevada-2",
+          "quote": "Within moments of my inauguration, we will begin the largest domestic deportation operation in American history.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-las-vegas-nevada-2",
+          "date": "2024-01-27"
+        },
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "We're going to be very strong and within moments of my inauguration, we will begin the largest deportation operation in American history.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "On day one of my administration, I will terminate every open border policy of the Biden administration and we will begin the largest, domestic deportation operation in American history because we have no choice, we have no choice [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "And on day one, we will begin the largest domestic deportation operation in American history.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "By contrast, if I am elected, on day one, we will begin the largest deportation operation in American history and we will immediately deport all of the criminals that Border Czar Harris has allowed to enter our country.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-howell-michigan",
+          "quote": "On day one, we'll begin the largest domestic deportation operation in the history of our country, bigger than Dwight Eisenhower.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-howell-michigan",
+          "date": "2024-08-20"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "quote": "We'll crush the cartels, and on day one, I will begin the largest deportation operation in the history of our country because we have to get the criminals from jails.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "date": "2024-08-26"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-erie-pennsylvania",
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-howell-michigan",
+        "app-remarks-campaign-rally-las-vegas-nevada-2",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+        "app-remarks-the-north-carolina-republican-convention-greensboro",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 13.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-17",
+      "source": "platform",
+      "title": "Keep Men Out of Women's Sports",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "KEEP MEN OUT OF WOMEN'S SPORTS",
+      "object": "transgender participation in women's athletics",
+      "domain": "social_policy",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "Prevent transgender individuals from participating in women's sports."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or federal regulation barring males from female sports categories would settle it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "And we're going to keep critical race theory and transgender insanity the hell out of our schools and we are going to keep men out of women's sports.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "[cheers and applause] We will get critical race theory and transgender insanity the hell out of our school, [cheers and applause] and we will keep men out of women's sports.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-scranton-pennsylvania",
+          "quote": "[cheers and applause] We will get critical race theory and transgender insanity the hell out of our schools immediately, and we will keep men out of women's sports.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-scranton-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-latrobe-pennsylvania",
+          "quote": "We will get critical race theory and transgender insanity the hell out of our schools, and we will immediately keep men out of women's sports.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-latrobe-pennsylvania",
+          "date": "2024-10-19"
+        },
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "And one of the easiest to me, is I will keep men out of women's sports, OK?",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "I will keep men out of women's sports [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "I will keep men out of women's sports and I will sign a law prohibiting child sexual mutilation in all 50 states.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-waterford-township-michigan",
+          "quote": "And maybe the easiest thing of all, it's embarrassing to have to say it because I don't think 10 years ago anybody ever heard of it, I will keep men out of women's sports [inaudible].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-waterford-township-michigan",
+          "date": "2024-02-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "I will keep men out of women's sport [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-rome-georgia",
+          "quote": "[cheers and applause] And I will keep men out of women's sports.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-rome-georgia",
+          "date": "2024-03-09"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-erie-pennsylvania",
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-latrobe-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-rome-georgia",
+        "app-remarks-campaign-rally-scranton-pennsylvania",
+        "app-remarks-campaign-rally-waterford-township-michigan",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+        "app-remarks-the-north-carolina-republican-convention-greensboro",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 13.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-06",
+      "source": "platform",
+      "title": "Large Tax Cuts for Workers, and No Tax on Tips!",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "LARGE TAX CUTS FOR WORKERS, AND NO TAX ON TIPS!",
+      "object": "income tax rates for workers",
+      "domain": "taxation",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "reduce income tax rates for workers",
+        "eliminate federal income tax on tips"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing (or vetoing) legislation that enacts large worker tax-rate cuts and exempts tips from income tax would confirm or refute it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "[cheers and applause] We will pass large tax cuts for workers, and we will have no tax on tips, no tax on overtime, and no tax on social security benefits for our great seniors.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "We will pass massive tax cuts for workers, and that includes no tax on tips.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "To get economic relief to workers and families, I will make the Trump tax cuts permanent, and we will have no tax on tips, which she copied.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-butler-pennsylvania",
+          "quote": "We will deliver massive tax cuts for workers, and we will have a policy that I think is so great, no tax on tips [cheers and applause], no tax on overtime [cheers and applause], and no tax on Social Security for our great seniors, no tax.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-butler-pennsylvania",
+          "date": "2024-10-05"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "I will massively cut taxes for workers and small business and we will also have no tax on tips, no tax on overtime, and no tax on social security benefits for our seniors.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina-0",
+          "quote": "By contrast, I will massively cut taxes for workers and small businesses and do just as you saw, no tax on tips.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina-0",
+          "date": "2024-10-22"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "We will cut taxes for working families as part of our tax cuts that I've announced, and there will be no taxes on tips.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "We will have big tax cuts for families and small businesses, and we will have no tax on social security and no tax on tips.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-atlanta-georgia",
+          "quote": "We will have large tax cuts for workers and we are going to have something very special.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-atlanta-georgia",
+          "date": "2024-10-15"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-atlanta-georgia",
+        "app-remarks-campaign-rally-butler-pennsylvania",
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-greensboro-north-carolina-0",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+        "app-remarks-campaign-rally-york-pennsylvania"
+      ],
+      "corroboration_score": 12.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-16",
+      "source": "platform",
+      "title": "Cut Federal Funding for Any School Pushing Critical Race Theory, Radical Gender Ideology, and Other Inappropriate Racial, Sexual, or Political Content on Our Children",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "CUT FEDERAL FUNDING FOR ANY SCHOOL PUSHING CRITICAL RACE THEORY, RADICAL GENDER IDEOLOGY, AND OTHER INAPPROPRIATE RACIAL, SEXUAL, OR POLITICAL CONTENT ON OUR CHILDREN",
+      "object": "school curriculum content",
+      "domain": "education",
+      "instrument": "defund",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "Cut federal funding for any school pushing critical race theory, radical gender ideology, and other inappropriate racial, sexual, or political content on our children"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed appropriations bill directing the Department of Education to withhold federal funds from schools teaching those topics would settle it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "On day one, I will immediately sign a new executive order to cut federal funding for any school pushing critical race theory, transgender insanity, and other inappropriate racial, sexual, or political content on our children [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "I will immediately sign a new executive order to cut federal funding for any school pushing critical race theory, transgender insanity, and other inappropriate racial, sexual, or political content on to the lives of our children [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "On day one, I will sign a new executive order to cut federal funding for any school pushing critical race theory, transgender insanity, and other inappropriate racial, sexual, or political content on our children.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-rome-georgia",
+          "quote": "[cheers and applause] On day one, I will sign a new executive order to cut federal funding for any school, any school, at all pushing critical race theory, transgender insanity, and other inappropriate racial, sexual, or political content onto the lives of our children.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-rome-georgia",
+          "date": "2024-03-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "And on day one, I will sign a new executive order to cut federal funding for any school pushing critical race theory, transgender insanity, and any other inappropriate racial, sexual or political content onto our children.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-waterford-township-michigan",
+          "quote": "On day one, I will sign a new executive order to cut federal funding for any school, remember this, any school pushing critical race theory [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-waterford-township-michigan",
+          "date": "2024-02-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "We will, remember this one, we will get critical race theory and transgender insanity the hell out of our schools.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        },
+        {
+          "speech_id": "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "quote": "On day one, I will sign an executive order banning schools from promoting critical race theory or transgender insanity.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "date": "2024-10-21"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina-0",
+          "quote": "We will get critical race theory and transgender insanity the hell out of our schools.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina-0",
+          "date": "2024-10-22"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-erie-pennsylvania",
+        "app-remarks-campaign-rally-greensboro-north-carolina-0",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-rome-georgia",
+        "app-remarks-campaign-rally-waterford-township-michigan",
+        "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+        "app-remarks-the-north-carolina-republican-convention-greensboro",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 12.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-01",
+      "source": "platform",
+      "title": "Seal the Border, and Stop the Migrant Invasion",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "SEAL THE BORDER, AND STOP THE MIGRANT INVASION",
+      "object": "border security enforcement and barrier construction",
+      "domain": "immigration",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "Seal the border"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Executive orders directing border enforcement or barrier construction would settle whether the promise was kept.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-butler-pennsylvania",
+          "quote": "Starting on day one, I will seal the border and stop the migrant invasion into our country.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-butler-pennsylvania",
+          "date": "2024-10-05"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "On day one, I will seal the border, stop the migrant invasion, and we will begin the largest deportation operation in the history of our country.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "On day one, we will seal the border and stop the invasion of America.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "On day one, I will seal the border, stop the invasion, and send Joe Biden's illegal aliens the hell back home.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "quote": "[cheers and applause] On day one, I will seal the border and I will stop the invasion of millions of people into our country.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "date": "2024-08-26"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-las-vegas-nevada-2",
+          "quote": "But we're going to seal the border, complete it, and we're going to repeal the invasion.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-las-vegas-nevada-2",
+          "date": "2024-01-27"
+        },
+        {
+          "speech_id": "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "quote": "On day one, I will stop the migrant invasion.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "date": "2024-10-21"
+        },
+        {
+          "speech_id": "app-remarks-commit-caucus-rally-reno-nevada",
+          "quote": "I will shift massive portions of federal law enforcement to immigration enforcement, including parts of the DEA, ATF, FBI and DHS, and I will make clear that we must use any and all resources needed to stop the invasion of our country, including moving thousands of troops currently stationed overseas in countries that don't like us.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-commit-caucus-rally-reno-nevada",
+          "date": "2023-12-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "[cheers and applause] And essentially, I will liberate Pennsylvania and our entire nation from this mass migrant invasion of murderers and child predators and gang members, terrorists, drug dealers, and thugs.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "quote": "The invasion at our southern border, we will stop it and we will stop it quickly.",
+          "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "date": "2024-07-18"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+        "app-remarks-campaign-rally-butler-pennsylvania",
+        "app-remarks-campaign-rally-las-vegas-nevada-2",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+        "app-remarks-commit-caucus-rally-reno-nevada",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+        "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina"
+      ],
+      "corroboration_score": 12.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-joe-biden-has-been-a-disaster-for-the-economy",
+      "source": "agenda47",
+      "title": "Joe Biden Has Been a Disaster for the Economy",
+      "date": "2023-03-17",
+      "url": "https://web.archive.org/web/20230520132728/https://www.donaldjtrump.com/agenda47/agenda47-joe-biden-has-been-a-disaster-for-the-economy",
+      "quote": "When I'm back in the White House, I will immediately unleash energy production, slash regulations, like I did just three years ago, and repeal Biden's tax hikes to get inflation down as fast as possible, and it will go quickly, so that interest rates can get back under control.",
+      "object": "energy production",
+      "domain": "economy",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.75,
+      "components": [
+        "immediately unleash energy production",
+        "slash regulations",
+        "repeal Biden's tax hikes to get inflation down as fast as possible",
+        "get interest rates back under control"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Executive orders expanding energy leases/permits or legislation repealing specific tax hikes would confirm the commitment.",
+        "specificity": 0.75
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-scranton-pennsylvania",
+          "quote": "I will deliver lower taxes, lower regulations, low energy costs, low interest rates, low inflation and the greatest economy in the history of the world, which we had four years ago.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-scranton-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "To save our economy from Joe Biden's inflation catastrophe and total economic disaster, I will deliver tax cuts, energy price cuts, and interest rate cuts, the likes of which you have never seen before [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "I will deliver low taxes, low regulations, low energy costs, low interest rates, low inflation and the greatest economy in the history of the world, which is what we gave you before.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "We will deliver regulation cuts, energy price cuts, interest rate cuts, and we will drive prices down, and we'll drive them down very fast.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-butler-pennsylvania",
+          "quote": "Together, we will deliver low taxes, low regulations, low energy costs, low interest rates, and low inflation, so that everyone can afford groceries, a beautiful car, and a home.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-butler-pennsylvania",
+          "date": "2024-10-05"
+        },
+        {
+          "speech_id": "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "quote": "I will end the devastating inflation crisis immediately, bring down interest rates and lower the cost of energy .",
+          "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "date": "2024-07-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-atlanta-georgia",
+          "quote": "But starting on day one, I will quickly defeat inflation and we're going to bring down the energy prices fast.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-atlanta-georgia",
+          "date": "2024-10-15"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "[cheers and applause] Together we will deliver low taxes, low regulations, low energy costs, low interest rates, low inflation.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "I will immediately end Joe Biden's war on American energy, and we will quickly end his inflation nightmare.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-howell-michigan",
+          "quote": "I'm going to make it, along with the economy, inflation, strong borders and energy dominance, my top priority.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-howell-michigan",
+          "date": "2024-08-20"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+        "app-remarks-campaign-rally-atlanta-georgia",
+        "app-remarks-campaign-rally-butler-pennsylvania",
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-howell-michigan",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-scranton-pennsylvania",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 12.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-19",
+      "source": "platform",
+      "title": "Secure Our Elections, including Same Day Voting, Voter Identification, Paper Ballots, and Proof of Citizenship",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "SECURE OUR ELECTIONS, INCLUDING SAME DAY VOTING, VOTER IDENTIFICATION, PAPER BALLOTS, AND PROOF OF CITIZENSHIP",
+      "object": "election security measures",
+      "domain": "elections",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "implement same-day voter registration",
+        "implement voter identification requirements",
+        "implement paper ballots",
+        "implement proof of citizenship for voting"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation that mandates same-day voting, voter ID, paper ballots, and proof of citizenship would confirm the promise.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-waterford-township-michigan",
+          "quote": "We will protect innocent life and we will restore free speech and I will secure our elections where the goal will be one-day voting with paper ballots and voter ID [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-waterford-township-michigan",
+          "date": "2024-02-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "I will fully secure our elections very importantly, and our goal will be one day voting with only paper ballots.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        },
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "And we will\u2014will secure our elections with one day voting voter ID.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "We are going to have paper ballots and we are going to have great secure elections.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-commit-caucus-rally-reno-nevada",
+          "quote": "We have to have strong borders, but we have to have secure elections and we will secure our elections, but we have to get going.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-commit-caucus-rally-reno-nevada",
+          "date": "2023-12-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-las-vegas-nevada-2",
+          "quote": "We will protect innocent life and we will restore free speech and I will secure the elections like never have been secured before.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-las-vegas-nevada-2",
+          "date": "2024-01-27"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "We will protect innocent life and we will restore free speech and I will secure our elections.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-rome-georgia",
+          "quote": "[cheers and applause] We will protect innocent life, and we will restore free speech, and I will secure our elections.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-rome-georgia",
+          "date": "2024-03-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "[cheers and applause] And I will secure our elections like never before.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-erie-pennsylvania",
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-las-vegas-nevada-2",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-rome-georgia",
+        "app-remarks-campaign-rally-waterford-township-michigan",
+        "app-remarks-commit-caucus-rally-reno-nevada",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania"
+      ],
+      "corroboration_score": 11.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-07",
+      "source": "platform",
+      "title": "Defend Our Constitution, Our Bill of Rights, and Our Fundamental Freedoms, including Freedom of Speech, Freedom of Religion, and the Right to Keep and Bear Arms",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "DEFEND OUR CONSTITUTION, OUR BILL OF RIGHTS, AND OUR FUNDAMENTAL FREEDOMS, INCLUDING FREEDOM OF SPEECH, FREEDOM OF RELIGION, AND THE RIGHT TO KEEP AND BEAR ARMS",
+      "object": "constitutional rights protections",
+      "domain": "civil_liberties",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "Defend our Constitution",
+        "Defend our Bill of Rights",
+        "Defend our fundamental freedoms, including freedom of speech",
+        "Defend our fundamental freedoms, including freedom of religion",
+        "Defend our fundamental freedoms, including the right to keep and bear arms"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing a bill or issuing an executive order that restricts or expands gun rights, speech, or religion would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-atlanta-georgia",
+          "quote": "[cheers and applause] I will defend religious liberty, your right to free speech, and the right to keep and bear arms.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-atlanta-georgia",
+          "date": "2024-10-15"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "I will defend religious liberty, your right to free speech and the right to keep and bear arms.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-latrobe-pennsylvania",
+          "quote": "[cheers and applause] I will defend religious liberty, I will restore free speech, and I will defend the right to keep and bear arms, our second amendment.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-latrobe-pennsylvania",
+          "date": "2024-10-19"
+        },
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "And we're going to replace him with an ATF director who respects the sacred right to keep and bear arms.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "quote": "And under my leadership, we'll bring back the values that you enlisted your lives to defend: sovereignty, liberty, free speech, and fair, equal and impartial justice under the constitutional rule of law.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "date": "2024-08-26"
+        },
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "I will restore free speech in America and I will require every federal employee to pass a new civil service test demonstrating an understanding of our Constitution [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-atlanta-georgia",
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-latrobe-pennsylvania",
+        "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+        "app-remarks-the-north-carolina-republican-convention-greensboro"
+      ],
+      "corroboration_score": 9.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trumps-message-to-americas-auto-workers",
+      "source": "agenda47",
+      "title": "President Trump\u2019s Message to America\u2019s Auto Workers",
+      "date": "2023-10-23",
+      "url": "https://web.archive.org/web/20231024021833/https://www.donaldjtrump.com/agenda47/president-trumps-message-to-americas-auto-workers",
+      "quote": null,
+      "object": "electric vehicle mandates",
+      "domain": "energy",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "I will end Joe Biden's catastrophic electric vehicle mandate."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order rescinding or altering EV mandates would confirm or refute the promise.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "I will also terminate the Biden-Harris electric vehicle mandate on day one and save the US auto industry from destruction.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-auto-workers-clinton-township-michigan",
+          "quote": "On day one, I will terminate Joe Biden's electric vehicle mandate [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-auto-workers-clinton-township-michigan",
+          "date": "2023-09-27"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-las-vegas-nevada-2",
+          "quote": "On day one, I will end crooked Joe Biden's insane electric vehicle mandate.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-las-vegas-nevada-2",
+          "date": "2024-01-27"
+        },
+        {
+          "speech_id": "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "quote": "And I will end the electric vehicle mandate on day one.",
+          "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "date": "2024-07-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "[cheers and applause] To make both new and used cars more affordable, I will end the Biden-Harris electric vehicle mandate on day one, one of the most ridiculous things.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "We will terminate Kamala's insane electric vehicle mandate so you're allowed to drive to Washington without four stops, okay?",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-scranton-pennsylvania",
+          "quote": "We will terminate Kamala's insane electric vehicle mandate.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-scranton-pennsylvania",
+          "date": "2024-10-09"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+        "app-remarks-auto-workers-clinton-township-michigan",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-las-vegas-nevada-2",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-scranton-pennsylvania",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania"
+      ],
+      "corroboration_score": 9.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-rescuing-americas-auto-industry-from-joe-bidens-disastrous-job-killing-policies",
+      "source": "agenda47",
+      "title": "Rescuing America\u2019s Auto Industry from Joe Biden\u2019s Disastrous Job-Killing Policies",
+      "date": "2023-07-20",
+      "url": "https://web.archive.org/web/20230721100012/https://www.donaldjtrump.com/agenda47/agenda47-rescuing-americas-auto-industry-from-joe-bidens-disastrous-job-killing-policies",
+      "quote": "That\u2019s why I am going to terminate these Green New Deal atrocities on Day One.",
+      "object": "environmental regulations on vehicles",
+      "domain": "economy",
+      "instrument": "issue_order",
+      "deadline": "Day One",
+      "specificity": 0.85,
+      "components": [
+        "terminate Green New Deal atrocities on Day One",
+        "cancel April 2023 emission regulations for light, medium, and heavy-duty vehicles",
+        "end CAFE fuel economy standards"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order terminating the cited environmental regulations on vehicles would confirm or refute the commitment.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "[booing] On day one of the Trump administration, I will terminate Kamala's insane electric vehicle mandate and we will end the green news scam once and for all.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina-0",
+          "quote": "On day one of the Trump administration, I will terminate Kamala's insane electric vehicle mandate and we will end the Green New Scam once and for all.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina-0",
+          "date": "2024-10-22"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "To stop Bidenflation, I will end Crooked Joe's wasteful spending and rapidly terminate the Green New Scam.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "To further combat inflation, I will terminate Kamala Harris's green new scam, it's the greatest scam maybe ever played, and rescind all of the unspent funds.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-scranton-pennsylvania",
+          "quote": "I will terminate the Green New scam immediately.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-scranton-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-auto-workers-clinton-township-michigan",
+          "quote": "and I will cancel every job-killing regulation that is crushing American auto workers.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-auto-workers-clinton-township-michigan",
+          "date": "2023-09-27"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-auto-workers-clinton-township-michigan",
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-greensboro-north-carolina-0",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-scranton-pennsylvania",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania"
+      ],
+      "corroboration_score": 8.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trumps-new-trade-plan-to-protect-american-workers",
+      "source": "agenda47",
+      "title": "President Trump\u2019s New Trade Plan to Protect American Workers",
+      "date": "2023-02-27",
+      "url": "https://web.archive.org/web/20230520133120/https://www.donaldjtrump.com/agenda47/agenda47-president-trumps-new-trade-plan-to-protect-american-workers",
+      "quote": "To achieve this goal, we will phase in a system of universal, baseline tariffs on most foreign products.",
+      "object": "foreign goods",
+      "domain": "trade",
+      "instrument": "impose_tariff",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "phase in a system of universal, baseline tariffs on most foreign products",
+        "increase tariffs incrementally depending on how much individual foreign countries devalue their currency",
+        "revoke China's Most Favored Nation trade status",
+        "adopt a 4-year plan to phase out all Chinese imports of essential goods",
+        "ban federal contracts for any company that outsources to China"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing an executive order or signing legislation to phase in universal baseline tariffs on most foreign products would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "To lift up North Carolina workers, I will revoke Chinas most favored nation trade status and we will impose penalties on China and other abusers.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-auto-workers-clinton-township-michigan",
+          "quote": "But when those foreign countries tariff us, taxes on American workers, which is really what it is, small businesses and middle-class families, we will be doing the same to them.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-auto-workers-clinton-township-michigan",
+          "date": "2023-09-27"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "And as the tariffs on foreign countries go up, taxes on American workers and families will come down dramatically, because we will be taking in a lot of money.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "[cheers and applause] And for those who don't make their product in America, they will be forced to pay a rather stiff tariff for the privilege of competing with our cherished companies that we're going to take care of.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "[cheers and applause] And for those who don't make their product in America, they will be forced to pay tariffs and we will take in hundreds of billions of dollars toward our budget.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "[cheers and applause] To protect Pennsylvania jobs, I will revoke China's most favored nation trade status.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "[cheers and applause] And I will, with David, revoke China's most favored nation's trade status.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-auto-workers-clinton-township-michigan",
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania"
+      ],
+      "corroboration_score": 8.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-firing-the-radical-marxist-prosecutors-destroying-america",
+      "source": "agenda47",
+      "title": "Firing the Radical Marxist Prosecutors Destroying America",
+      "date": "2023-04-13",
+      "url": "https://web.archive.org/web/20230520132401/https://www.donaldjtrump.com/agenda47/agenda47-firing-the-radical-marxist-prosecutors-destroying-america",
+      "quote": "As President, it will be my personal mission to restore the scales of justice in America. We will have fairness and equality under the law.\nTo that end, I will appoint U.S. Attorneys who will be the polar opposite of the Soros District Attorneys and others that are being appointed throughout the United States. Very unfair to our population. Very unfair to our country.\nThey will be the 100 most ferocious legal warriors against crime and Communist corruption that this country has ever seen.\nAs we completely overhaul the federal Department of Justice and FBI, we will also launch sweeping civil rights investigations into Marxist local District Attorneys. And that\u2019s what we have\u2014they are Marxist in many cases.\nBy refusing to charge countless crimes, these Soros prosecutors appear to be engaging in selective enforcement based on illegal racial discrimination.\nIn Chicago, San Francisco, Los Angeles, and every other city where these maniacs have taken over, the DA\u2019s offices should face federal subpoenas of their staff, their emails, and their records to determine whether they have blatantly violated federal Civil Rights law.\nAs part of this effort, there should be a federal inquiry into the Soros prosecutor in Austin, Texas, who charged a veteran with murder for defending himself against a threat by a heavily armed member of a radical left mob. I will also order the Department of Justice to establish a task force on protecting the right to self-defense, which is under siege nationwide.",
+      "object": "politically motivated federal investigations into local prosecutors",
+      "domain": "crime",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "launch sweeping civil rights investigations into Marxist local District Attorneys",
+        "order the Department of Justice to establish a task force on protecting the right to self-defense",
+        "appoint U.S. Attorneys who will be the polar opposite of the Soros District Attorneys",
+        "overhaul the federal Department of Justice and FBI"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing an executive order launching civil-rights probes or subpoenas of local DAs, or appointing U.S. Attorneys explicitly tasked with those probes, would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "While persecuting conservatives, I will direct a completely overhaul and we're gonna overhaul it with some unbelievable people heading the DOJ to investigate every radical District Attorney and attorney general in America, Soros back for their illegal, racist and reverse enforcement of the law.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "I will direct a completely overhauled DOJ and investigate every radical District Attorney and Attorney General in America for their illegal, racist and reverse enforcement of the law [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-commit-caucus-rally-reno-nevada",
+          "quote": "We will restore law and order to our communities, and I will direct a completely overhauled DOJ to investigate every radical out-of-control prosecutor in America for their illegal racist in reverse enforcement of the law.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-commit-caucus-rally-reno-nevada",
+          "date": "2023-12-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-las-vegas-nevada-2",
+          "quote": "I will direct a completely overhaul DOJ to investigate every radical out of control prosecutor in America for their illegal racist and reverse enforcement of the law.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-las-vegas-nevada-2",
+          "date": "2024-01-27"
+        },
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "We're going to stop it upon my inauguration, I will direct a completely overhaul DOJ to investigate every radical out of control prosecutor in America for their illegal, racist, and reverse enforcement of the law.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "And I will direct a completely overhauled DOJ to investigate every radical out of control prosecutor in America for their illegal, racist and reverse enforcement of the law [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-erie-pennsylvania",
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-las-vegas-nevada-2",
+        "app-remarks-commit-caucus-rally-reno-nevada",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 8.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-08",
+      "source": "platform",
+      "title": "Prevent World War Three, Restore Peace in Europe and in the Middle East, and Build a Great Iron Dome Missile Defense Shield Over Our Entire Country -- All Made in America",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "PREVENT WORLD WAR THREE, RESTORE PEACE IN EUROPE AND IN THE MIDDLE EAST, AND BUILD A GREAT IRON DOME MISSILE DEFENSE SHIELD OVER OUR ENTIRE COUNTRY -- ALL MADE IN AMERICA",
+      "object": "missile defense shield",
+      "domain": "defense",
+      "instrument": "build",
+      "deadline": null,
+      "specificity": 0.7,
+      "components": [
+        "Prevent World War Three",
+        "Restore Peace in Europe",
+        "Restore Peace in the Middle East",
+        "Build a Great Iron Dome Missile Defense Shield Over Our Entire Country"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation or issuing an executive order to fund and construct a nationwide, American-made missile defense shield would confirm or refute the build commitment.",
+        "specificity": 0.7
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-harrisburg-pennsylvania",
+          "quote": "In my next term, we will build a great Iron Dome missile defense shield over our country, a dome like has never been seen before, and it will be entirely made in the USA and right here in Pennsylvania, big sections of it.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-harrisburg-pennsylvania",
+          "date": "2024-07-31"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "quote": "We will strengthen our military, build a missile defense shield over the top of our country, an iron dome.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-wilkes-barre-pennsylvania",
+          "date": "2024-08-17"
+        },
+        {
+          "speech_id": "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "quote": "We will replenish our military and build an iron dome missile defense system to ensure that no enemy can strike our homeland.",
+          "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "date": "2024-07-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "quote": "And uh we're going to build a great Iron Dome for missile defense around our nation.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "date": "2024-08-26"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "In my next term, we will build the great Iron Dome over our country, a dome like has never been seen before.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+        "app-remarks-campaign-rally-harrisburg-pennsylvania",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+        "app-remarks-campaign-rally-wilkes-barre-pennsylvania"
+      ],
+      "corroboration_score": 8.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trump-announces-plan-to-end-crime-and-restore-law-and-order",
+      "source": "agenda47",
+      "title": "President Trump Announces Plan to End Crime and Restore Law and Order",
+      "date": "2023-02-20",
+      "url": "https://web.archive.org/web/20230520133423/https://www.donaldjtrump.com/agenda47/agenda47-president-trump-announces-plan-to-end-crime-and-restore-law-and-order",
+      "quote": "President Trump will sign a record investment in hiring, retention, and training for police officers.",
+      "object": "police officer hiring, retention, and training",
+      "domain": "crime",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation providing a record investment in police hiring, retention, and training would settle it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-howell-michigan",
+          "quote": "So we're going to make a record investment in hiring, retention, and training of police officers.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-howell-michigan",
+          "date": "2024-08-20"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "We will give our police officers the respect and protection, resources and support that they need to drive down your crime to zero.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-howell-michigan",
+          "quote": "We'll, once again, be a friend and partner to our great local police and police officers, general, and we'll be working with victims of crime very closely, but we'll not be working with the criminals that commit the crime.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-howell-michigan",
+          "date": "2024-08-20"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "I will crush violent crime and give our police the support, protection, resources and respect that they so dearly deserve.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-scranton-pennsylvania",
+          "quote": "[cheers and applause] I will crush the violent crime and give our police the support, protection, resources, and the respect that they so dearly deserve.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-scranton-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "And even the Democrats admit that frankly, I will crush violent crime and give our police the support, protection, resources, and respect that they so dearly, they so dearly deserve.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-howell-michigan",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania",
+        "app-remarks-campaign-rally-scranton-pennsylvania"
+      ],
+      "corroboration_score": 7.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trump-will-build-a-new-missile-defense-shield",
+      "source": "agenda47",
+      "title": "President Trump Will Build a New Missile Defense Shield",
+      "date": "2023-02-02",
+      "url": "https://web.archive.org/web/20230520134228/https://www.donaldjtrump.com/agenda47/president-trump-will-build-a-new-missile-defense-shield",
+      "quote": "Just as I rebuilt our military, especially our nuclear capabilities, I will build the shield to defend America from missile attack.",
+      "object": "next-generation missile defense shield",
+      "domain": "defense",
+      "instrument": "build",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "build a state-of-the-art next-generation missile defense shield to defend America from missile attack"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation or issuing an executive order to fund and initiate a new missile defense system would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-reading-pennsylvania",
+          "quote": "We will build a missile defense shield all made in the USA and a lot of it made in Pennsylvania.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-reading-pennsylvania",
+          "date": "2024-10-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-atlanta-georgia",
+          "quote": "We will build a missile defense shield all around our country, and it'll be made right here.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-atlanta-georgia",
+          "date": "2024-10-15"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "We will build a missile defense shield, all made in the USA, a lot of it made right here.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-latrobe-pennsylvania",
+          "quote": "We will build a missile defense shield all made in the USA, including the Commonwealth is going to build a lot of it.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-latrobe-pennsylvania",
+          "date": "2024-10-19"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina-0",
+          "quote": "We will build a missile defense shield all around our country.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina-0",
+          "date": "2024-10-22"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-atlanta-georgia",
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-greensboro-north-carolina-0",
+        "app-remarks-campaign-rally-latrobe-pennsylvania",
+        "app-remarks-campaign-rally-reading-pennsylvania"
+      ],
+      "corroboration_score": 7.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-cementing-fair-and-reciprocal-trade-with-the-trump-reciprocal-trade-act",
+      "source": "agenda47",
+      "title": "Cementing Fair and Reciprocal Trade with the Trump Reciprocal Trade Act",
+      "date": "2023-06-21",
+      "url": "https://web.archive.org/web/20230623022354/https://www.donaldjtrump.com/agenda47/agenda47-cementing-fair-and-reciprocal-trade-with-the-trump-reciprocal-trade-act",
+      "quote": "But to that end, I will pass landmark legislation that will be known as the Trump Reciprocal Trade Act.",
+      "object": "reciprocal tariffs on foreign goods",
+      "domain": "trade",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "pass the Trump Reciprocal Trade Act to stop the flow of American jobs overseas",
+        "empower the President to impose reciprocal tariffs on foreign goods if foreign countries impose higher tariffs on American goods",
+        "empower the President to negotiate the reduction of tariffs on foreign goods if foreign countries agree to reduce their tariffs on American goods"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing the Trump Reciprocal Trade Act into law would confirm it; failure to do so refutes it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "For this reason, I will also pass landmark legislation to be known as the 'Trump Reciprocal Trade Act', [cheers and applause] so that if China, or India, or any country, hits us with a 100, 200, or even 300% tax or tariff \u2013 the numbers are unbelievable, how unfair it is.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "I will pass the Trump Reciprocal Trade Act, if China or any country makes us pay a 100 or 200% tariff, we will make them pay a reciprocal tariff of 100 or 200% right back [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "I'll pass the Trump Reciprocal Trade Act, so that if China or any other countries, not just China, the European Union treats us very badly.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-york-pennsylvania",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 5.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trumps-plan-to-dismantle-the-deep-state-and-return-power-to-the-american-people",
+      "source": "agenda47",
+      "title": "President Trump\u2019s Plan to Dismantle the Deep State and Return Power to the American People",
+      "date": "2023-03-21",
+      "url": "https://web.archive.org/web/20230520132607/https://www.donaldjtrump.com/agenda47/agenda47-president-trumps-plan-to-dismantle-the-deep-state-and-return-power-to-the-american-people",
+      "quote": "First, I will immediately re-issue my 2020 Executive Order restoring the President's authority to remove rogue bureaucrats. And I will wield that power very aggressively.",
+      "object": "authority to remove federal bureaucrats",
+      "domain": "government_reform",
+      "instrument": "issue_order",
+      "deadline": "Day One",
+      "specificity": 0.9,
+      "components": [],
+      "gate": {
+        "checkable": true,
+        "why": "Issuance (or non-issuance) of the promised executive order re-instating Schedule F removal authority would confirm or refute the commitment.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "With you at my side, we will demolish the deep state.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "I will totally obliterate the deep state.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-waterford-township-michigan",
+          "quote": "With you at my side we will demolish the deep state.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-waterford-township-michigan",
+          "date": "2024-02-17"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-erie-pennsylvania",
+        "app-remarks-campaign-rally-waterford-township-michigan",
+        "app-remarks-the-north-carolina-republican-convention-greensboro"
+      ],
+      "corroboration_score": 5.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-15",
+      "source": "platform",
+      "title": "Cancel the Electric Vehicle Mandate and Cut Costly and Burdensome Regulations",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "CANCEL THE ELECTRIC VEHICLE MANDATE AND CUT COSTLY AND BURDENSOME REGULATIONS",
+      "object": "electric vehicle mandates and related regulations",
+      "domain": "energy",
+      "instrument": "deregulate",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "Cancel the electric vehicle mandate",
+        "Cut costly and burdensome regulations"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed legislation revoking EV-related mandates and regulations would confirm or refute it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-philadelphia-pennsylvania",
+          "quote": "Cancel crooked Joe's insane electric vehicle mandate and we will ready?",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-philadelphia-pennsylvania",
+          "date": "2024-06-24"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-atlanta-georgia",
+          "quote": "I will cancel Kamala's insane electric vehicle mandate immediately.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-atlanta-georgia",
+          "date": "2024-10-15"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-atlanta-georgia",
+        "app-remarks-campaign-rally-philadelphia-pennsylvania"
+      ],
+      "corroboration_score": 5.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trump-on-making-america-energy-independent-again",
+      "source": "agenda47",
+      "title": "President Trump on Making America Energy Independent Again",
+      "date": "2023-02-09",
+      "url": "https://web.archive.org/web/20230520133514/https://www.donaldjtrump.com/agenda47/agenda47-president-trump-on-making-america-energy-independent-again",
+      "quote": "When I'm back in the White House, I will bring back a pro-American energy policy at long last.",
+      "object": "domestic oil, gas, and coal production",
+      "domain": "energy",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.7,
+      "components": [
+        "When I am back in the White House, I will bring back a pro-American energy policy at long last.",
+        "I will deploy a team of warrior lawyers to hunt down every unnecessary regulation in the federal registry that hampers domestic production. And we will wipe them off the books.",
+        "We will again get out of Paris.",
+        "We will rapidly issue approvals for all worthy energy infrastructure projects with a focus on maximum speed to bring prices down rapidly."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing executive orders or regulatory actions expanding domestic oil, gas, and coal production would confirm the promise.",
+        "specificity": 0.7
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "We will end his war on American Energy, and we will unleash Pennsylvania oil and natural gas at a level never seen before on the world stage.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-latrobe-pennsylvania",
+          "quote": "We will bring back our manufacturing jobs, our energy jobs, our coal jobs, our steel jobs, and our dreams.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-latrobe-pennsylvania",
+          "date": "2024-10-19"
+        },
+        {
+          "speech_id": "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "quote": "We will quickly become energy independent again.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "date": "2024-10-21"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-latrobe-pennsylvania",
+          "quote": "I will rescind the natural gas export ban, which is killing your state, by the way, and we will have energy independence.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-latrobe-pennsylvania",
+          "date": "2024-10-19"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-latrobe-pennsylvania",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+        "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina"
+      ],
+      "corroboration_score": 5.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trump-announces-plan-to-stop-the-america-last-warmongers-and-globalists",
+      "source": "agenda47",
+      "title": "President Trump Announces Plan to Stop the America Last Warmongers and Globalists",
+      "date": "2023-02-22",
+      "url": "https://web.archive.org/web/20230520133313/https://www.donaldjtrump.com/agenda47/agenda47-president-trump-announces-plan-to-stop-the-america-last-warmongers-and-globalists",
+      "quote": "We need to clean house of all of the warmongers and America-Last globalists in the Deep State, the Pentagon, the State Department, and the national security industrial complex.",
+      "object": "politically motivated federal investigations",
+      "domain": "foreign_policy",
+      "instrument": "fire",
+      "deadline": null,
+      "specificity": 0.7,
+      "components": [
+        "clean house of all of the warmongers and America-Last globalists in the Deep State, the Pentagon, the State Department, and the national security industrial complex",
+        "stop the lobbyists and the big defense contractors from going in and pushing our senior military and national security officials toward conflict",
+        "replace them with people who support American interests",
+        "get rid of the corrupt globalist establishment that has botched every major foreign policy decision for decades"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Firing or retaining specific officials in the Pentagon, State Department, or national security agencies would confirm or refute the promise to clean house.",
+        "specificity": 0.7
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "quote": "With you at my side, we will demolish the Deep State, we will expel the war mongers from our government, we will drive out the globalists.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-national-rifle-association-rally-harrisburg-pennsylvania",
+          "date": "2024-02-09"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-waterford-township-michigan",
+          "quote": "We will expel the warmongers from our government.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-waterford-township-michigan",
+          "date": "2024-02-17"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina",
+          "quote": "We will expel the warmongers from our government that is so poorly run.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina",
+          "date": "2024-03-02"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-greensboro-north-carolina",
+        "app-remarks-campaign-rally-waterford-township-michigan",
+        "app-remarks-national-rifle-association-rally-harrisburg-pennsylvania"
+      ],
+      "corroboration_score": 5.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-day-one-executive-order-ending-citizenship-for-children-of-illegals-and-outlawing-birth-tourism",
+      "source": "agenda47",
+      "title": "Day One Executive Order Ending Citizenship for Children of Illegals and Outlawing Birth Tourism",
+      "date": "2023-05-30",
+      "url": "https://web.archive.org/web/20230531101804/https://www.donaldjtrump.com/agenda47/agenda47-day-one-executive-order-ending-citizenship-for-children-of-illegals-and-outlawing-birth-tourism",
+      "quote": "As part of my plan to secure the border on Day One of my new term in office, I will sign an executive order making clear to federal agencies that under the correct interpretation of the law, going forward, the future children of illegal aliens will not receive automatic U.S. citizenship.",
+      "object": "birthright citizenship for children of undocumented immigrants",
+      "domain": "immigration",
+      "instrument": "issue_order",
+      "deadline": "Day One",
+      "specificity": 0.95,
+      "components": [
+        "sign an executive order making clear to federal agencies that under the correct interpretation of the law, going forward, the future children of illegal aliens will not receive automatic U.S. citizenship",
+        "stop \"Birth Tourism\""
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuance (or non-issuance) of the promised Day One executive order reinterpreting birthright citizenship would directly confirm or refute the commitment.",
+        "specificity": 0.95
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "And to further deter illegal immigration, I will sign a day one executive order ending automatic citizenship for the children of illegal aliens [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        },
+        {
+          "speech_id": "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "quote": "And I will sign a day one executive order ending automatic citizenship for the children of illegal aliens [cheers and applause].",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan",
+          "date": "2023-06-25"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-the-north-carolina-republican-convention-greensboro",
+        "app-remarks-the-oakland-country-republican-party-lincoln-day-dinner-novi-michigan"
+      ],
+      "corroboration_score": 4.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-using-impoundment-to-cut-waste-stop-inflation-and-crush-the-deep-state",
+      "source": "agenda47",
+      "title": "Using Impoundment to Cut Waste, Stop Inflation, and Crush the Deep State",
+      "date": "2023-06-20",
+      "url": "https://web.archive.org/web/20230623022521/https://www.donaldjtrump.com/agenda47/agenda47-using-impoundment-to-cut-waste-stop-inflation-and-crush-the-deep-state",
+      "quote": "To prepare for this eventuality, on Day One, I will order every federal agency to begin identifying large chunks of their budgets that can be saved through efficiencies and waste reduction using Impoundment.",
+      "object": "federal agency spending",
+      "domain": "government_reform",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "On Day One, President Trump will direct federal agencies to identify portions of their budgets where massive savings are possible through the Impoundment Power, while maintaining the same level of funding for defense, Social Security, and Medicare.",
+        "President Trump will take action to challenge the constitutionality of limits placed on the Impoundment Power by the Congressional Budget and Impoundment Control Act of 1974 (CBA), the source of Congress\u2019s usurpation of Executive Branch powers.",
+        "President Trump will also work with Congress to overturn the limits of the CBA."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuance of a Day One executive order directing agencies to identify impoundment savings would confirm or refute it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "I will stop the special interest giveaways, cut waste, and restore common sense to our government.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "[cheers and applause] But working with Elon Musk, we will cut trillions of dollars in government waste.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-detroit-michigan-0",
+        "app-remarks-campaign-rally-york-pennsylvania"
+      ],
+      "corroboration_score": 4.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "platform-18",
+      "source": "platform",
+      "title": "Deport Pro-Hamas Radicals and Make Our College Campuses Safe and Patriotic Again",
+      "date": "2024-07-08",
+      "url": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+      "quote": "DEPORT PRO-HAMAS RADICALS AND MAKE OUR COLLEGE CAMPUSES SAFE AND PATRIOTIC AGAIN",
+      "object": "individuals associated with Hamas",
+      "domain": "immigration",
+      "instrument": "deport",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "Deport pro-Hamas radicals"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Deportation orders or removals targeting individuals associated with Hamas would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-republican-jewish-coalition-summit-las-vegas-nevada",
+          "quote": "[applause] I will cancel the student visas of Hamas and sympathizers on college campuses.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-republican-jewish-coalition-summit-las-vegas-nevada",
+          "date": "2023-10-28"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-the-republican-jewish-coalition-summit-las-vegas-nevada"
+      ],
+      "corroboration_score": 4.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-reversing-bidens-eo-embedding-marxism-in-the-federal-government",
+      "source": "agenda47",
+      "title": "Reversing Biden\u2019s EO Embedding Marxism in the Federal Government",
+      "date": "2023-03-02",
+      "url": "https://web.archive.org/web/20230701024425/https://www.donaldjtrump.com/agenda47/agenda47-reversing-bidens-eo-embedding-marxism-in-the-federal-government",
+      "quote": "On day one, President Trump will revoke Biden\u2019s Marxist DEI executive order, and reinstate the Trump 2020 executive order banning stereotyping based on race and sex in the federal government.",
+      "object": "federal diversity, equity, and inclusion initiatives",
+      "domain": "government_reform",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.95,
+      "components": [
+        "revoke Biden\u2019s executive order on diversity, equity, and inclusion",
+        "reinstate the Trump 2020 executive order banning stereotyping based on race and sex in the federal government",
+        "instruct the Department of Justice to make clear that any such discrimination is completely and totally illegal",
+        "investigate the unlawful discrimination and civil rights abuses carried out by the Biden administration",
+        "terminate all staffers hired to implement Biden\u2019s policy and eliminate all related offices and initiatives"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing an executive order that revokes Biden's DEI order and reinstates the 2020 order would confirm or refute it.",
+        "specificity": 0.95
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-waterford-township-michigan",
+          "quote": "Every time we went up, he got reversed and hopefully the whole thing is going to be thrown out and reversed.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-waterford-township-michigan",
+          "date": "2024-02-17"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-waterford-township-michigan"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-addressing-rise-of-chronic-childhood-illnesses",
+      "source": "agenda47",
+      "title": "Addressing Rise of Chronic Childhood Illnesses",
+      "date": "2023-06-06",
+      "url": "https://web.archive.org/web/20230610114659/https://www.donaldjtrump.com/agenda47/agenda47-addressing-rise-of-chronic-childhood-illnesses",
+      "quote": "When I am back in the White House, I will establish a special Presidential Commission of independent minds who are not bought and paid for by Big Pharma, and I will charge them with investigating what is causing the decades-long increase in chronic illnesses.",
+      "object": "investigation into causes of chronic childhood illness",
+      "domain": "healthcare",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "establish a special Presidential Commission charged with investigating what is causing the decades-long increase in chronic illnesses",
+        "order the commission to then publish recommendations for how every American child can have a safe and healthy childhood"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing an executive order establishing the described Presidential Commission would confirm the promise.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-erie-pennsylvania",
+          "quote": "By creating a special presidential Commission to investigate what is causing the decades long increase in childhood diseases, autoimmune disorders, autism, obesity, infertility and other chronic health problems, we're going to get to the bottom of it pretty fast.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-erie-pennsylvania",
+          "date": "2023-07-29"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-erie-pennsylvania"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trumps-ten-principles-for-great-schools-leading-to-great-jobs",
+      "source": "agenda47",
+      "title": "President Trump\u2019s Ten Principles For Great Schools Leading To Great Jobs",
+      "date": null,
+      "url": "https://web.archive.org/web/20230915134043/https://www.donaldjtrump.com/agenda47/agenda47-president-trumps-ten-principles-for-great-schools-leading-to-great-jobs",
+      "quote": "And one other thing I'll be doing very early in the administration is closing up the Department of Education in Washington D.C. and sending all education and education work and needs back to the States.",
+      "object": "Department of Education operations",
+      "domain": "education",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "close the Department of Education in Washington, D.C. and send all education work and needs back to the States"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed legislation abolishing the Department of Education would settle it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "quote": "[cheers and applause] Under the Trump administration, we will return patriotic education to our schools.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "date": "2024-10-21"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-ending-veteran-homelessness-in-america",
+      "source": "agenda47",
+      "title": "Ending Veteran Homelessness in America",
+      "date": "2023-11-01",
+      "url": "https://web.archive.org/web/20231110154133/https://www.donaldjtrump.com/agenda47/agenda47-ending-veteran-homelessness-in-america",
+      "quote": "On Day One, I will sign an Executive Order to cut off Joe Biden's massive spigot of funding for shelter and transport of illegal aliens and redirect a portion of those savings, a very large portion I might add, to provide shelter and treatment for homeless American Veterans.",
+      "object": "homeless veteran shelter and treatment funding",
+      "domain": "housing",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "sign an Executive Order to cut off funding for shelter and transport of illegal aliens",
+        "redirect savings to provide shelter and treatment for homeless American Veterans"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuance or non-issuance of the described Day One executive order redirecting alien-shelter funds to veteran programs would confirm or refute the commitment.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "quote": "When I take office, I will sign an executive order to stop every penny that Harris has been spending on the shelter and transport of illegal aliens, and we will redirect that money to provide shelter and treatment for homeless American veterans.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "date": "2024-08-26"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "quote": "[cheers and applause] And we will end very rapidly veterans homelessness in America.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan",
+          "date": "2024-08-26"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-the-national-guard-association-conference-detroit-michigan"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-liberating-america-from-bidens-regulatory-onslaught",
+      "source": "agenda47",
+      "title": "Liberating America from Biden\u2019s Regulatory Onslaught",
+      "date": "2023-04-16",
+      "url": "https://web.archive.org/web/20230520132313/https://www.donaldjtrump.com/agenda47/agenda47-liberating-america-from-bidens-regulatory-onslaught",
+      "quote": "President Trump vowed to restore his successful executive order requiring that for every one NEW regulation, two OLD regulations currently on the books must be eliminated.",
+      "object": "federal regulatory agencies",
+      "domain": "government_reform",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing (or failing to issue) an executive order restoring the prior 2-for-1 regulation repeal rule would confirm or refute the promise.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-detroit-michigan-0",
+          "quote": "Upon taking office, I will immediately begin to eliminate every job killing regulation in the books.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-detroit-michigan-0",
+          "date": "2024-10-18"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-detroit-michigan-0"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-no-welfare-for-illegal-aliens",
+      "source": "agenda47",
+      "title": "No Welfare for Illegal Aliens",
+      "date": "2023-11-01",
+      "url": "https://web.archive.org/web/20231110154204/https://www.donaldjtrump.com/agenda47/agenda47-no-welfare-for-illegal-aliens",
+      "quote": "On Day One of my new Administration, we will shut down this travesty and defend the wealth of hardworking Middle-Class families.",
+      "object": "welfare benefits for undocumented immigrants",
+      "domain": "immigration",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "shut down the abuse of parole authority to give governmental benefits to illegal aliens",
+        "reinstate action making illegals ineligible for public housing",
+        "terminate all work permits for illegal aliens",
+        "demand Congress send a bill blocking future Presidents from abusing power to distribute welfare benefits"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed bill restricting welfare eligibility for undocumented immigrants would confirm it; the opposite act would refute it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-greensboro-north-carolina-0",
+          "quote": "[booing] I will outlaw sanctuary cities immediately, and I will ban all welfare and federal benefits for illegals.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-greensboro-north-carolina-0",
+          "date": "2024-10-22"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-greensboro-north-carolina-0"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    }
+  ],
+  "below_cap": [
+    {
+      "id": "agenda47-president-donald-j-trump-bidens-border-crisis",
+      "source": "agenda47",
+      "title": "Total Ban on Taxpayer Dollars Used to Free Illegal Aliens and Criminal Penalties for Administrative Noncompliance",
+      "date": "2022-12-21",
+      "url": "https://web.archive.org/web/20230520142341/https://www.donaldjtrump.com/agenda47/president-donald-j-trump-bidens-border-crisis",
+      "quote": "The most important reform needed right now is a total ban on Biden using taxpayer dollars to free illegal aliens \u2014 and criminal penalties for administrative noncompliance, which happens every single minute of every single day.",
+      "object": "use of taxpayer dollars for release of undocumented immigrants",
+      "domain": "immigration",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "total ban on taxpayer dollars used to free illegal aliens",
+        "criminal penalties for administrative noncompliance"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed bill imposing the total ban plus criminal penalties would settle it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "quote": "We're going to get them all back, every single one of them.",
+          "url": "https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee",
+          "date": "2024-07-18"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-address-accepting-the-presidential-nomination-the-republican-national-convention-milwaukee"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trumps-pledge-to-homeschool-families",
+      "source": "agenda47",
+      "title": "President Trump\u2019s Pledge to Homeschool Families",
+      "date": "2023-09-14",
+      "url": "https://web.archive.org/web/20230917005845/https://www.donaldjtrump.com/agenda47/agenda47-president-trumps-pledge-to-homeschool-families",
+      "quote": "So to support the growing homeschool movement, in my next term, I will immediately fight to allow homeschool parents the same incredible benefit--$10,000 a year per child, completely tax free to spend on costs associated with homeschool education.",
+      "object": "tax-advantaged education savings accounts for homeschool expenses",
+      "domain": "education",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "allow homeschool parents to use 529 education savings accounts to spend up to $10,000 a year per child, completely tax-free to spend on costs associated with homeschool education",
+        "ensure that every homeschool family is entitled to full access to the benefits available to non-homeschooled students\u2014including participating in athletic programs, clubs, after school activities, educational trips, and more"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation that creates or expands tax-advantaged accounts providing $10,000 per child tax-free for homeschool expenses would confirm or refute it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "quote": "[cheers and applause] And I will allow homeschool parents to spend ten thousand dollars a year tax-free on costs associated with their children's education.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina",
+          "date": "2024-10-21"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-the-11th-hour-faith-leaders-meeting-concord-north-carolina"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-the-american-academy",
+      "source": "agenda47",
+      "title": "The American Academy",
+      "date": "2023-11-01",
+      "url": "https://web.archive.org/web/20231110154227/https://www.donaldjtrump.com/agenda47/agenda47-the-american-academy",
+      "quote": "Under the plan I\u2019m announcing today, we will take the billions and billions of dollars that we will collect by taxing, fining, and suing excessively large private university endowments, and we will then use that money to endow a new institution called the American Academy.",
+      "object": "endowed higher education institution",
+      "domain": "education",
+      "instrument": "fund",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "tax private university endowments to collect billions of dollars",
+        "use collected funds to endow a new institution called the American Academy",
+        "make world-class education available to every American, free of charge",
+        "ensure the American Academy is strictly non-political, with no wokeness or jihadism",
+        "grant students degree credentials recognized by the U.S. government and federal contractors"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation that taxes large university endowments and directs the revenue to create and endow the American Academy would confirm it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-commit-caucus-rally-reno-nevada",
+          "quote": "Under the Trump administration, if colleges and universities discriminate against conservatives, Christians, Jews, anybody, if they attack free speech, we are going to take away their tax advantages, grants, and endowment.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-commit-caucus-rally-reno-nevada",
+          "date": "2023-12-17"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-commit-caucus-rally-reno-nevada"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-returning-production-of-essential-medicines-back-to-america-and-ending-bidens-pharmaceutical-shortages",
+      "source": "agenda47",
+      "title": "Returning Production of Essential Medicines Back to America and Ending Biden\u2019s Pharmaceutical Shortages",
+      "date": "2023-07-24",
+      "url": "https://web.archive.org/web/20230728133737/https://www.donaldjtrump.com/agenda47/agenda47-returning-production-of-essential-medicines-back-to-america-and-ending-bidens-pharmaceutical-shortages",
+      "quote": "As part of my plan to obtain total independence from China, we will phase in tariffs and import restrictions to bring back production of all essential medicines to the United States of America where they belong.",
+      "object": "domestic production of essential medicines",
+      "domain": "trade",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "Restore Executive Order 13944 on Ensuring Essential Medicines, Medical Countermeasures, and Critical Inputs Are Made in the United States.",
+        "Phase in tariffs and import restrictions to bring back production of all essential medicines to the United States."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed legislation phasing in tariffs and import restrictions on essential medicines from China would confirm or refute the commitment.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "[applause] We will ensure that we have 100% domestic American supply chains of all essential goods.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        },
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "Upon taking office, I will invoke the Defense Production Act wherever it's necessary to quick\u2014very quickly ramp up capacity of essential products.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-york-pennsylvania"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-donald-j-trump-declares-war-on-cartels",
+      "source": "agenda47",
+      "title": "President Donald J. Trump Declares War on Cartels",
+      "date": "2023-01-05",
+      "url": "https://web.archive.org/web/20230520142221/https://www.donaldjtrump.com/agenda47/president-donald-j-trump-declares-war-on-cartels",
+      "quote": "Every day, drug traffickers are using the waters of our region to ship their lethal poisons to America killing so many of our people and ruining families. In addition to restoring strong border security, I will deploy all necessary military assets, including the U.S. Navy, to impose the full naval embargo on the cartels. I did that before and it worked \u2014 what we did was incredible. We will guarantee that the waters of the western hemisphere are not used to traffic illicit drugs to our country.",
+      "object": "drug cartels",
+      "domain": "crime",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "deploy all necessary military assets, including the U.S. Navy, to impose a full naval embargo on the cartels",
+        "order the Department of Defense to make appropriate use of special forces, cyber warfare, and other covert and overt actions to inflict maximum damage on cartel leadership, infrastructure, and operations",
+        "designate the major drug cartels as Foreign Terrorist Organizations",
+        "sever their access to global financial systems",
+        "forge an unprecedented partnership with neighboring governments in our region to dismantle the cartels, or else fully expose the bribes and corruption that protect these criminal networks"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or presidential directive deploying Navy assets for a naval embargo on cartels would confirm it; its absence refutes it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "But when you steal and rob and kill and so many other things, when you sell drugs and destroy people's lives, nothing happens to you under Kamala, but we will not let this happen.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-york-pennsylvania"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-celebration-of-250-years-of-american-independence-at-the-iowa-state-fairgrounds",
+      "source": "agenda47",
+      "title": "Celebration Of 250 Years Of American Independence at the Iowa State Fairgrounds",
+      "date": "2023-05-31",
+      "url": "https://web.archive.org/web/20230531214045/https://www.donaldjtrump.com/agenda47/celebration-of-250-years-of-american-independence-at-the-iowa-state-fairgrounds",
+      "quote": "On Day One, I will convene a White House task force called \u201cSalute to America 250\u201d. It will be responsible for coordinating with state and local governments to ensure not just one day of celebration, but an entire year of festivities across the nation starting on Memorial Day 2025 and continuing through July 4th, 2026.",
+      "object": "national historical commemoration and statuary park",
+      "domain": "other",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "convene a White House task force called \u201cSalute to America 250\u201d to coordinate a year-long celebration of American Independence from Memorial Day 2025 to July 4th, 2026",
+        "work with all 50 governors to create the Great American State Fair, a one-year exhibition featuring pavilions from all fifty states",
+        "host major sporting contests for high school athletes",
+        "sign an Executive Order on Day One to bring back the National Garden of American Heroes and commission artists for the first 100 statues"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing an executive order or memorandum creating the Salute to America 250 task force would settle it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-the-north-carolina-republican-convention-greensboro",
+          "quote": "Finally, to restore pride in our history and confidence in our future, I will lead a massive yearlong salute to America to celebrate the 250th anniversary of July 4th 1776.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-the-north-carolina-republican-convention-greensboro",
+          "date": "2023-06-10"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-the-north-carolina-republican-convention-greensboro"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-rebuilding-americas-depleted-military",
+      "source": "agenda47",
+      "title": "Rebuilding America\u2019s Depleted Military",
+      "date": "2023-07-18",
+      "url": "https://web.archive.org/web/20230719120044/https://www.donaldjtrump.com/agenda47/agenda47-rebuilding-americas-depleted-military",
+      "quote": "When I'm back in the White House, on Day One, we are returning to a foreign policy that puts America's interests first. America's chief interest in Eastern Europe is peace and stability. We want people to stop dying. This war should never have happened, but it is long past time to end the senseless death and destruction. The numbers are much worse than you're reading about or hearing about or than they're telling you. Many more people are dying than you have any idea and certainly many more than they're willing to say. Then, as I work to again rebuild America's military strength and deterrence that Joe Biden so foolishly squandered, we need to take a long, hard look at defense procurement and our defense industrial base, because it's been withered down to nothing. Given all the money we spend on the Pentagon, it's unacceptable that we would ever run out of ammunition or be unable to quickly produce the weapons needed. I will provide record funding for our military just as I did four great years, if you think about what we were able to do, four great years of rebuilding our military, and we rebuilt it bigger and better and stronger than ever before. And now look at what's happened. And we have no ammunition as told stupidly by our president to the world so that everybody could know it. But I will also insist that we get more for every dollar spent, because we're spending too much money foolishly and our prices are too high. In addition, I will ask Europe to reimburse us for the cost of rebuilding the stockpiles sent to Ukraine, which they should be doing now but Joe Biden is too weak and too disrespected to even ask. The fact is that we've spent almost $200 billion in helping Ukraine and Europe has spent just a tiny fraction of that amount. As Biden's call up of reserve troops show, we also clearly need to address the embarrassing recruitment situation in the USA. Joe Biden's woke policies and political purges have repulsed many great patriots from serving. They don't want to serve in our military, frankly, they disrespect our president. That's a big factor. I will restore the proud culture and honor traditions of America's armed forces. And there will be no Marxism allowed, no communism allowed, and we'll get rid of the fascists.",
+      "object": "military readiness and procurement",
+      "domain": "defense",
+      "instrument": "fund",
+      "deadline": null,
+      "specificity": 0.75,
+      "components": [
+        "provide record funding for our military",
+        "insist that we get more for every dollar spent on defense",
+        "ask Europe to reimburse us for the cost of rebuilding the stockpiles sent to Ukraine",
+        "restore the proud culture and honor traditions of America's armed forces"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing defense appropriation bills that deliver record funding plus procurement or recruitment reforms would confirm or refute it.",
+        "specificity": 0.75
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "With the help of companies like this one, we will rebuild our hallowed out defense industrial base, ensuring that America is never in a situation where we don't have tanks, missiles, the raw materials to fight and win a war.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-york-pennsylvania"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-trump-will-stop-china-from-owning-america",
+      "source": "agenda47",
+      "title": "President Trump Will Stop China From Owning America",
+      "date": "2023-01-18",
+      "url": "https://web.archive.org/web/20230520141418/https://www.donaldjtrump.com/agenda47/president-trump-will-stop-china-from-owning-america",
+      "quote": "To protect our country, we need to enact aggressive new restrictions on Chinese ownership of any vital infrastructure in the United States, including energy, technology, telecommunications, farmland, natural resources, medical supplies, and other strategic national assets.",
+      "object": "chinese ownership of vital infrastructure and strategic national assets",
+      "domain": "trade",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.75,
+      "components": [
+        "enact aggressive new restrictions on Chinese ownership of any vital infrastructure in the United States, including energy, technology, telecommunications, farmland, natural resources, medical supplies, and other strategic national assets",
+        "stop all future Chinese purchases in these essential industries",
+        "begin the process of forcing the Chinese to sell any current holdings that put our national security at risk"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or signed bill imposing new restrictions on Chinese ownership of the listed US assets would confirm or refute it.",
+        "specificity": 0.75
+      },
+      "merged_from": [],
+      "receipts": [
+        {
+          "speech_id": "app-remarks-campaign-rally-york-pennsylvania",
+          "quote": "And I will stop Japan from buying United States steel.",
+          "url": "https://www.presidency.ucsb.edu/documents/remarks-campaign-rally-york-pennsylvania",
+          "date": "2024-08-19"
+        }
+      ],
+      "corroborating_speeches": [
+        "app-remarks-campaign-rally-york-pennsylvania"
+      ],
+      "corroboration_score": 3.0,
+      "source_diversity": 2
+    },
+    {
+      "id": "agenda47-president-donald-j-trump-free-speech-policy-initiative",
+      "source": "agenda47",
+      "title": "President Donald J. Trump \u2014 Free Speech Policy Initiative",
+      "date": "2022-12-15",
+      "url": "https://web.archive.org/web/20230520142409/https://www.donaldjtrump.com/agenda47/president-donald-j-trump-free-speech-policy-initiative",
+      "quote": "FIRST, within hours of my inauguration, I will sign an executive order banning any federal department or agency from colluding with any organization, business, or person, to censor, limit, categorize, or impede the lawful speech of American citizens.",
+      "object": "collusion between federal agencies and private entities to censor lawful speech",
+      "domain": "civil_liberties",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.95,
+      "components": [
+        "I will sign an executive order banning any federal department or agency from colluding with any organization, business, or person, to censor, limit, categorize, or impede the lawful speech of American citizens.",
+        "I will ban federal money from being used to label domestic speech as \u201cmis-\u201d or \u201cdis-information\u201d.",
+        "I will begin the process of identifying and firing every federal bureaucrat who has engaged in domestic censorship\u2014directly or indirectly\u2014whether they are the Department of Homeland Security, the Department of Health and Human Services, the FBI, the DOJ, no matter who they are.",
+        "I will order the Department of Justice to investigate all parties involved in the new online censorship regime, and to aggressively prosecute any and all crimes identified.",
+        "I will ask Congress to send a bill to my desk revising Section 230 to get big online platforms out of censorship business."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "The signing (or absence) of an executive order banning federal collusion to censor speech would confirm or refute the promise.",
+        "specificity": 0.95
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-protecting-americans-by-taking-on-big-pharma-and-ending-global-freeloading",
+      "source": "agenda47",
+      "title": "Protecting Americans by Taking on Big Pharma and Ending Global Freeloading",
+      "date": "2023-06-23",
+      "url": "https://web.archive.org/web/20230624120204/https://www.donaldjtrump.com/agenda47/agenda47-protecting-americans-by-taking-on-big-pharma-and-ending-global-freeloading",
+      "quote": "On Day One of my new term, I will sign an Executive Order to end this global freeloading on American consumers for once and for all.",
+      "object": "prescription drug pricing",
+      "domain": "healthcare",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "On Day One, President Trump will sign an Executive Order to end global freeloading on American consumers once and for all.",
+        "Under my policy, the United States government will tell Big Pharma that we will only pay the best price they offer to foreign nations"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuance (or non-issuance) of the promised executive order on Day One would confirm or refute the commitment.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-president-trump-continues-to-lead-on-protecting-americans-from-radical-leftist-esg-investments",
+      "source": "agenda47",
+      "title": "President Trump Continues to Lead on Protecting Americans from Radical Leftist ESG Investments",
+      "date": "2023-02-25",
+      "url": "https://web.archive.org/web/20230520133218/https://www.donaldjtrump.com/agenda47/agenda47-president-trump-continues-to-lead-on-protecting-americans-from-radical-leftist-esg-investments",
+      "quote": "When I'm back in the White House, I will sign an executive order and, with Congress\u2019 support, a law to keep politics away from America's retirement accounts forever.",
+      "object": "ESG investments in retirement accounts",
+      "domain": "economy",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "Immediately ban ESG investments through executive order",
+        "Work with Congress to enact a permanent ban on ESG investments"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing the promised executive order (or the law) barring ESG factors from retirement accounts would confirm or refute it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-ending-bidens-war-on-the-suburbs-that-pushes-the-american-dream-further-from-reach",
+      "source": "agenda47",
+      "title": "Ending Biden\u2019s War on the Suburbs That Pushes the American Dream Further From Reach",
+      "date": "2023-03-20",
+      "url": "https://web.archive.org/web/20230520132653/https://www.donaldjtrump.com/agenda47/agenda47-ending-bidens-war-on-the-suburbs-that-pushes-the-american-dream-further-from-reach",
+      "quote": "When I get back into the Oval Office, one of my first acts will be to repeal Joe Biden's radical left attack on the suburban lifestyle.",
+      "object": "federal regulations on zoning and housing development",
+      "domain": "housing",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.9,
+      "components": [
+        "repeal Joe Biden's radical left attack on the suburban lifestyle"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Issuing (or failing to issue) an executive order repealing specific Biden-era federal zoning or housing regulations would settle it.",
+        "specificity": 0.9
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-a-new-quantum-leap-to-revolutionize-the-american-standard-of-living",
+      "source": "agenda47",
+      "title": "A New Quantum Leap to Revolutionize the American Standard of Living",
+      "date": "2023-03-03",
+      "url": "https://web.archive.org/web/20230520132856/https://www.donaldjtrump.com/agenda47/agenda47-a-new-quantum-leap-to-revolutionize-the-american-standard-of-living",
+      "quote": "We should hold a contest to charter up to 10 new cities and award them to the best proposals for development.",
+      "object": "chartering of new cities on federal land",
+      "domain": "economy",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "President Trump will work to open up the American frontier, holding a contest to charter new cities where families and individuals can have a new shot at the American Dream.",
+        "President Trump proposes a national contest to charter up to 10 new cities on a very small portion of federal land and award these charters to the best ideas and proposals for development."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order launching a contest to charter up to 10 new cities on federal land would confirm it; its absence over a full term would refute it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-the-biden-banking-crisis-is-a-disaster-of-historic-proportions",
+      "source": "agenda47",
+      "title": "The Biden Banking Crisis Is a Disaster of Historic Proportions",
+      "date": "2023-03-29",
+      "url": "https://web.archive.org/web/20230520132521/https://www.donaldjtrump.com/agenda47/the-biden-banking-crisis-is-a-disaster-of-historic-proportions",
+      "quote": "I will reverse the Biden tax hikes and regulation hikes and return to a pro-jobs, pro-growth, pro-worker policy that puts America First.",
+      "object": "taxation and regulation policy",
+      "domain": "economy",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "I will reverse the Biden tax hikes and regulation hikes and return to a pro-jobs, pro-growth, pro-worker policy that puts America First."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation that reverses specific Biden-era tax or regulation hikes would confirm or refute the promise.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-protecting-students-from-the-radical-left-and-marxist-maniacs",
+      "source": "agenda47",
+      "title": "Protecting Students from the Radical Left and Marxist Maniacs Infecting Educational Institutions",
+      "date": "2023-05-02",
+      "url": "https://web.archive.org/web/20230520132038/https://www.donaldjtrump.com/agenda47/agenda47-protecting-students-from-the-radical-left-and-marxist-maniacs",
+      "quote": "When I return to the White House, I will fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics.",
+      "object": "college accreditors",
+      "domain": "education",
+      "instrument": "fire",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics",
+        "direct the Department of Justice to pursue federal civil rights cases against schools that continue to engage in racial discrimination",
+        "advance a measure to have schools that continue illegal and unjust policies fined up to the entire amount of their endowment"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Firing specific college accreditors by executive action would confirm the promise.",
+        "specificity": 0.85
+      },
+      "merged_from": [
+        {
+          "id": "agenda47-protecting-students-from-the-radical-left-and-marxist-maniacs-infecting-educational-institutions",
+          "source": "agenda47",
+          "title": "Protecting Students from the Radical Left and Marxist Maniacs Infecting Educational Institutions",
+          "quote": "When I return to the White House, I will fire the radical Left accreditors that have allowed our colleges to become dominated by Marxist Maniacs and lunatics."
+        }
+      ],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-president-trumps-plan-to-save-american-education-and-give-power-back-to-parents",
+      "source": "agenda47",
+      "title": "President Trump\u2019s Plan to Save American Education and Give Power Back to Parents",
+      "date": "2023-01-26",
+      "url": "https://web.archive.org/web/20230520141255/https://www.donaldjtrump.com/agenda47/president-trumps-plan-to-save-american-education-and-give-power-back-to-parents",
+      "quote": "First, we will cut federal funding for any school or program pushing Critical Race Theory, gender ideology, or other inappropriate racial, sexual, or political content onto our children.",
+      "object": "school curriculum content",
+      "domain": "education",
+      "instrument": "defund",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [
+        "Cut federal funding for any school or program pushing Critical Race Theory, gender ideology, or other inappropriate racial, sexual, or political content onto our children."
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order, budget directive, or signed appropriations bill that withholds federal K-12 funds from schools or programs teaching CRT or gender ideology would confirm or refute it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-president-trumps-plan-to-protect-children-from-left-wing-gender-insanity",
+      "source": "agenda47",
+      "title": "President Trump\u2019s Plan to Protect Children from Left-Wing Gender Insanity",
+      "date": "2023-02-01",
+      "url": "https://web.archive.org/web/20230520140252/https://www.donaldjtrump.com/agenda47/president-trumps-plan-to-protect-children-from-left-wing-gender-insanity",
+      "quote": "On Day One, I will revoke Joe Biden\u2019s cruel policies on so-called \u201cgender affirming care\u201d\u2014ridiculous\u2014a process that includes giving kids puberty blockers, mutating their physical appearance, and ultimately performing surgery on minor children. Can you believe this?",
+      "object": "gender transition procedures for minors",
+      "domain": "social_policy",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.85,
+      "components": [],
+      "gate": {
+        "checkable": true,
+        "why": "Signing (or failing to sign) legislation revoking Biden-era gender-affirming-care policies for minors would settle it.",
+        "specificity": 0.85
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-ending-the-nightmare-of-the-homeless-drug-addicts-and-dangerously-deranged",
+      "source": "agenda47",
+      "title": "Ending the Nightmare of the Homeless, Drug Addicts, and Dangerously Deranged",
+      "date": "2023-04-18",
+      "url": "https://web.archive.org/web/20230520132222/https://www.donaldjtrump.com/agenda47/agenda47-ending-the-nightmare-of-the-homeless-drug-addicts-and-dangerously-deranged",
+      "quote": "When I am back in the White House, we will use every tool, lever, and authority to get the homeless off our streets. We want to take care of them, but they have to be off our streets.",
+      "object": "homelessness",
+      "domain": "housing",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "get the homeless off our streets using every tool, lever, and authority",
+        "ban urban camping wherever possible, offering violators treatment or arrest",
+        "create tent cities on inexpensive land with doctors, psychiatrists, social workers, and drug rehab specialists for relocation and problem identification",
+        "bring back mental institutions to house and rehabilitate those who are severely mentally ill or dangerously deranged with the goal of reintegrating them back into society"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order or federal directive using authority to remove homeless from streets would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [
+        {
+          "id": "agenda47-ending-the-nightmare-of-the-homeless-drug-addicts-and-dangerously-deranged-on-american-streets",
+          "source": "agenda47",
+          "title": "Ending the Nightmare of the Homeless, Drug Addicts, and Dangerously Deranged on American Streets",
+          "quote": "When I am back in the White House, we will use every tool, lever, and authority to get the homeless off our streets."
+        }
+      ],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-president-donald-j-trump-calls-for-probe-into-intelligence-communitys-role-in-online-censorship",
+      "source": "agenda47",
+      "title": "President Donald J. Trump Calls for Probe into Intelligence Community\u2019s Role in Online Censorship",
+      "date": "2023-01-11",
+      "url": "https://web.archive.org/web/20230520142134/https://www.donaldjtrump.com/agenda47/president-donald-j-trump-calls-for-probe-into-intelligence-communitys-role-in-online-censorship",
+      "quote": "The \u201cTwitter Files\u201d prove that we urgently need my plan to dismantle the illegal censorship regime \u2014 a regime like nobody\u2019s ever seen in the history of our country or most other countries for that matter. To prosecute the perpetrators for their crimes, and to restore free speech for all Americans \u2014 so important. We need a free press, we need free speech, we need fair elections, and we need borders.",
+      "object": "politically motivated federal investigations",
+      "domain": "government_reform",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "investigate the role of the FBI and other federal agencies in censoring lawful speech",
+        "prosecute the perpetrators for their crimes",
+        "restore free speech for all Americans",
+        "end the revolving door between the Deep State and tech companies by implementing a 7-year cooling off period for employees of powerful agencies before they can take jobs at major platforms"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order directing DOJ or FBI to open a formal probe and pursue prosecutions of intelligence officials for censorship would confirm or refute it.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-president-trump-calls-for-death-penalty-for-human-traffickers",
+      "source": "agenda47",
+      "title": "President Trump Calls for Death Penalty for Human Traffickers",
+      "date": "2023-07-21",
+      "url": "https://web.archive.org/web/20230721233259/https://www.donaldjtrump.com/agenda47/agenda47-president-trump-calls-for-death-penalty-for-human-traffickers",
+      "quote": "I will urge Congress to ensure that anyone caught trafficking children across our border receives the death penalty immediately",
+      "object": "death penalty for child trafficking",
+      "domain": "crime",
+      "instrument": "sign_legislation",
+      "deadline": null,
+      "specificity": 0.8,
+      "components": [
+        "urge Congress to ensure that anyone caught trafficking children across our border receives the death penalty immediately"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "Signing legislation imposing the death penalty for child trafficking would confirm the promise.",
+        "specificity": 0.8
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    },
+    {
+      "id": "agenda47-president-trump-dismantle-the-deep-state",
+      "source": "agenda47",
+      "title": "President Trump: Dismantle the Deep State!",
+      "date": "2023-01-27",
+      "url": "https://web.archive.org/web/20230520141000/https://www.donaldjtrump.com/agenda47/president-trump-dismantle-the-deep-state",
+      "quote": "One of the very same FBI officials who was centrally involved in the launch of the Russia hoax has been charged with colluding with a Russian oligarch. This latest example of Washington's corruption and hypocrisy is one more reason we need to elect a president to restore a government that is honest, transparent, and accountable to the American people.",
+      "object": "politically motivated federal investigations",
+      "domain": "government_reform",
+      "instrument": "issue_order",
+      "deadline": null,
+      "specificity": 0.7,
+      "components": [
+        "Dismantle the Deep State"
+      ],
+      "gate": {
+        "checkable": true,
+        "why": "An executive order restructuring DOJ/FBI authority over politically sensitive investigations would confirm or refute it.",
+        "specificity": 0.7
+      },
+      "merged_from": [],
+      "receipts": [],
+      "corroborating_speeches": [],
+      "corroboration_score": 2.0,
+      "source_diversity": 1
+    }
+  ],
+  "rejected_by_gate": [
+    {
+      "id": "platform-09",
+      "title": "End the Weaponization of Government Against the American People",
+      "why": "No single citable act can settle whether 'weaponization' has ended, as the term is an interpretive aspiration rather than a concrete prohibition."
+    },
+    {
+      "id": "platform-04",
+      "title": "Make America the Dominant Energy Producer in the World, by Far!",
+      "why": "No citable act settles an end-state measured by global production statistics rather than by any order or bill."
+    },
+    {
+      "id": "platform-13",
+      "title": "Keep the U.S. Dollar as the World's Reserve Currency",
+      "why": "The dollar's reserve-currency status is a global market outcome, not an end-state settled by any single presidential act such as an order or signed bill."
+    },
+    {
+      "id": "platform-12",
+      "title": "Strengthen and Modernize Our Military, Making It, Without Question, the Strongest and Most Powerful in the World",
+      "why": "No citable act can confirm or refute an end-state claim that the military is 'without question' the strongest in the world."
+    },
+    {
+      "id": "platform-10",
+      "title": "Stop the Migrant Crime Epidemic, Demolish the Foreign Drug Cartels, Crush Gang Violence, and Lock Up Violent Offenders",
+      "why": "No citable act like an order or signed bill could confirm or refute this, as it describes statistical end-states on crime rates rather than any discrete presidential action."
+    },
+    {
+      "id": "platform-11",
+      "title": "Rebuild Our Cities, including Washington DC, Making Them Safe, Clean, and Beautiful Again",
+      "why": "No citable government act settles whether cities are safe, clean, and beautiful again, as these are statistical end-states rather than discrete actions."
+    },
+    {
+      "id": "platform-03",
+      "title": "End Inflation, and Make America Affordable Again",
+      "why": "No citable government act could confirm or refute it, as it is a pure end-state measured by economic statistics rather than any specific action."
+    },
+    {
+      "id": "platform-05",
+      "title": "Stop Outsourcing, and Turn the United States into a Manufacturing Superpower",
+      "why": "No government act could settle whether the US became a manufacturing superpower, as that is a statistical end-state rather than a discrete action."
+    },
+    {
+      "id": "platform-20",
+      "title": "Unite Our Country by Bringing It to New and Record Levels of Success",
+      "why": "No discrete government act such as an order, bill, or appointment could settle whether the country reached 'new and record levels of success' or became united."
+    },
+    {
+      "id": "agenda47-america-must-have-the-1-lowest-cost-energy-and-electricity-on-earth",
+      "title": "America Must Have the #1 Lowest Cost Energy and Electricity on Earth",
+      "why": "No citable act settles whether the U.S. achieved the statistical ranking of lowest energy costs among industrial nations."
+    },
+    {
+      "id": "agenda47-ending-the-scourge-of-drug-addiction-in-america",
+      "title": "Ending the Scourge of Drug Addiction in America",
+      "why": "No discrete government act can confirm or refute whether drug addiction has ended, as that is an ongoing statistical outcome rather than a settled action."
+    },
+    {
+      "id": "agenda47-preventing-world-war-iii",
+      "title": "Preventing World War III",
+      "why": "No presidential order or other act can directly cause or refute an immediate total cessation of hostilities between Russia and Ukraine."
+    },
+    {
+      "id": "agenda47-donald-j-trump-to-russia-hoaxer-charles-mcgonigal-may-he-rot-in-hell",
+      "title": "Donald J. Trump to Russia Hoaxer Charles McGonigal: MAY HE ROT IN HELL!",
+      "why": "No government act could confirm or refute a personal wish that someone rot in hell."
+    },
+    {
+      "id": "agenda47-desantis-childish-foreign-policy-cliches-betray-dangerous-lack-of-historical-intellectual-and-diplomatic-sophistication",
+      "title": "DeSantis\u2019 Childish Foreign Policy Clich\u00e9s Betray Dangerous Lack of Historical, Intellectual and Diplomatic Sophistication",
+      "why": "No citable government act could confirm or refute a claim to have prevented World War III, as it is an unfalsifiable end-state outcome."
+    },
+    {
+      "id": "agenda47-president-trump-calls-for-immediate-de-escalation-and-peace",
+      "title": "President Trump Calls for Immediate De-escalation and Peace",
+      "why": "No citable government act such as an order or signed agreement could settle whether peace in Ukraine was negotiated within 24 hours, as the claim concerns an outcome rather than a discrete presidential action."
+    },
+    {
+      "id": "agenda47-president-trump-calls-on-house-republicans-to-use-debt-ceiling",
+      "title": "President Trump Calls on House Republicans to Use Debt Ceiling",
+      "why": "A call on House Republicans is rhetorical pressure, not an executive or legislative act that signing a bill could confirm or refute."
+    },
+    {
+      "id": "agenda47-president-donald-j-trump-the-fake-news-media-is-stupid-and-corrupt",
+      "title": "President Donald J. Trump: The Fake News Media is Stupid and Corrupt",
+      "why": "No discrete government act could confirm or refute achieving national restoration or greatness, as it is an unfalsifiable aspirational end-state."
+    },
+    {
+      "id": "agenda47-reclaiming-americas-independence-by-slashing-bidens-disastrous-trade-deficits",
+      "title": "Reclaiming America\u2019s Independence by Slashing Biden\u2019s Disastrous Trade Deficits",
+      "why": "No citable act could settle it because slashing trade deficits is a statistical outcome rather than any specific order, tariff schedule, or signed bill."
+    },
+    {
+      "id": "agenda47-stopping-chinese-espionage",
+      "title": "Stopping Chinese Espionage",
+      "why": "No discrete government act can confirm or refute that Chinese espionage has been stopped, as the promise describes an end-state rather than a specific order or bill."
+    },
+    {
+      "id": "agenda47-the-russia-ukraine-war-would-have-never-happened-under-president-trump",
+      "title": "The Russia-Ukraine War Would Have Never Happened Under President Trump",
+      "why": "No citable government act can confirm or refute a counterfactual claim about events that would not have occurred under a different president."
+    }
+  ]
+}
