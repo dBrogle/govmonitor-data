@@ -103,6 +103,36 @@ class FECService:
         print(f"  [all {len(all_results)} results cached] {folder}/{path.name}")
         return merged
 
+    def fetch_pages(self, endpoint: str, params: dict, *, max_pages: int | None = None) -> tuple[dict, list[dict]]:
+        """Walk an endpoint's pages, uncached. Returns (last response, all results).
+
+        Schedule A and B ignore `page`: they page by keyset, where each response carries
+        `pagination.last_indexes` to send back for the next page. Asking them for page 2
+        returns page 1 again, which once inflated every contributor total by the page count.
+        Endpoints without `last_indexes` are paged by number as usual.
+        """
+        url = f"{BASE_URL}/{endpoint.lstrip('/')}"
+        all_results: list[dict] = []
+        last_data: dict = {}
+        cursor: dict = {}
+        page = 1
+        while max_pages is None or page <= max_pages:
+            data = self._fetch_page(url, {**params, "per_page": 100, **(cursor or {"page": page})})
+            results = data.get("results", [])
+            all_results.extend(results)
+            last_data = data
+            pagination = data.get("pagination", {})
+            last_indexes = pagination.get("last_indexes")
+            if "last_indexes" in pagination:
+                # Keyset: done on a short page or when there is no cursor to continue from.
+                if not last_indexes or len(results) < 100:
+                    break
+                cursor = last_indexes
+            elif page >= pagination.get("pages", 1):
+                break
+            page += 1
+        return last_data, all_results
+
     def _get_pages(self, endpoint: str, params: dict, folder: str, max_pages: int) -> dict:
         """Fetch up to `max_pages` pages and cache the merged response.
 
@@ -116,7 +146,9 @@ class FECService:
             if k == "api_key":
                 continue
             cache_params[k] = "+".join(map(str, v)) if isinstance(v, list) else v
-        cache_params["_pages"] = f"max{max_pages}"
+        # "keyset" marks files written after the paging fix below; the older "max{n}" files
+        # hold the first page repeated n times and must never be read again.
+        cache_params["_pages"] = f"keyset{max_pages}"
         slug = endpoint.strip("/").replace("/", "_")
         path = cache_path(slug, cache_params, folder=folder)
 
@@ -125,22 +157,7 @@ class FECService:
             print(f"  [cache] {folder}/{path.name}")
             return cached
 
-        url = f"{BASE_URL}/{endpoint.lstrip('/')}"
-        all_results = []
-        page = 1
-        last_data = {}
-
-        while page <= max_pages:
-            page_params = {**params, "per_page": 100, "page": page}
-            data = self._fetch_page(url, page_params)
-            all_results.extend(data.get("results", []))
-            last_data = data
-            total_pages = data.get("pagination", {}).get("pages", 1)
-            print(f"  [fetching page {page}/{min(total_pages, max_pages)}] {slug}")
-            if page >= total_pages:
-                break
-            page += 1
-
+        last_data, all_results = self.fetch_pages(endpoint, params, max_pages=max_pages)
         merged = {**last_data, "results": all_results}
         save_cache(path, merged)
         print(f"  [{len(all_results)} results cached, capped at {max_pages} pages] {folder}/{path.name}")
