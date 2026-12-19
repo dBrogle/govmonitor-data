@@ -193,8 +193,8 @@
   },
   "alignment": {
     "congress": 119,
-    "votes_analyzed": 304,
-    "votes_without_analysis": 91,
+    "votes_analyzed": 314,
+    "votes_without_analysis": 81,
     "truth_score": {
       "score": null,
       "topics_compared": 0,
@@ -209,7 +209,7 @@
         "raw_alignment": -1.0,
         "numerator": -3.7,
         "denominator": 3.7,
-        "salience": 0.0494,
+        "salience": 0.0487,
         "contributing_signal_count": 7,
         "confidence": "medium",
         "minus_one_desc": "Government action to lower costs and expand coverage",
@@ -296,14 +296,63 @@
         "stated": null
       },
       {
+        "topic_slug": "money_in_politics",
+        "topic_name": "Money in Politics",
+        "alignment": -0.5455,
+        "raw_alignment": -1.0,
+        "numerator": -1.2,
+        "denominator": 1.2,
+        "salience": 0.0158,
+        "contributing_signal_count": 3,
+        "confidence": "medium",
+        "minus_one_desc": "Tighter limits and disclosure for political money",
+        "plus_one_desc": "Fewer restrictions on political spending",
+        "contributing_bills": [
+          {
+            "bill_type": "HR",
+            "bill_number": "8914",
+            "role": "cosponsor",
+            "weight": 0.4,
+            "vote_position": null,
+            "vote_class": null,
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": null
+          },
+          {
+            "bill_type": "HRES",
+            "bill_number": "1186",
+            "role": "cosponsor",
+            "weight": 0.4,
+            "vote_position": null,
+            "vote_class": null,
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": null
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "7802",
+            "role": "cosponsor",
+            "weight": 0.4,
+            "vote_position": null,
+            "vote_class": null,
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": null
+          }
+        ],
+        "stated": null
+      },
+      {
         "topic_slug": "taxation",
         "topic_name": "Taxation",
-        "alignment": -0.6436,
-        "raw_alignment": -0.7143,
-        "numerator": -6.5,
-        "denominator": 9.1,
-        "salience": 0.1216,
-        "contributing_signal_count": 18,
+        "alignment": -0.5091,
+        "raw_alignment": -0.56,
+        "numerator": -5.6,
+        "denominator": 10.0,
+        "salience": 0.1316,
+        "contributing_signal_count": 19,
         "confidence": "high",
         "minus_one_desc": "Higher taxes",
         "plus_one_desc": "Lower taxes",
@@ -384,6 +433,17 @@
             "bill_topic_score": 0.9,
             "contributed_to_alignment": true,
             "vote_date": "2025-02-25"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.9,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
           },
           {
             "bill_type": "HJRES",
@@ -510,62 +570,13 @@
         "stated": null
       },
       {
-        "topic_slug": "money_in_politics",
-        "topic_name": "Money in Politics",
-        "alignment": -0.5455,
-        "raw_alignment": -1.0,
-        "numerator": -1.2,
-        "denominator": 1.2,
-        "salience": 0.016,
-        "contributing_signal_count": 3,
-        "confidence": "medium",
-        "minus_one_desc": "Tighter limits and disclosure for political money",
-        "plus_one_desc": "Fewer restrictions on political spending",
-        "contributing_bills": [
-          {
-            "bill_type": "HR",
-            "bill_number": "8914",
-            "role": "cosponsor",
-            "weight": 0.4,
-            "vote_position": null,
-            "vote_class": null,
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": null
-          },
-          {
-            "bill_type": "HRES",
-            "bill_number": "1186",
-            "role": "cosponsor",
-            "weight": 0.4,
-            "vote_position": null,
-            "vote_class": null,
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": null
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "7802",
-            "role": "cosponsor",
-            "weight": 0.4,
-            "vote_position": null,
-            "vote_class": null,
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": null
-          }
-        ],
-        "stated": null
-      },
-      {
         "topic_slug": "military_defense",
         "topic_name": "Military & Defense Spending",
         "alignment": -0.4652,
         "raw_alignment": -0.4915,
         "numerator": -8.7,
         "denominator": 17.7,
-        "salience": 0.2364,
+        "salience": 0.233,
         "contributing_signal_count": 25,
         "confidence": "high",
         "minus_one_desc": "Less military spending",
@@ -856,7 +867,7 @@
         "raw_alignment": -0.1304,
         "numerator": -1.2,
         "denominator": 9.2,
-        "salience": 0.1229,
+        "salience": 0.1211,
         "contributing_signal_count": 16,
         "confidence": "high",
         "minus_one_desc": "Protectionist policies and tariffs",
@@ -1042,140 +1053,14 @@
         "stated": null
       },
       {
-        "topic_slug": "foreign_aid",
-        "topic_name": "Foreign Aid",
-        "alignment": -0.0698,
-        "raw_alignment": -0.0789,
-        "numerator": -0.6,
-        "denominator": 7.6,
-        "salience": 0.1015,
-        "contributing_signal_count": 10,
-        "confidence": "high",
-        "minus_one_desc": "More foreign aid spending",
-        "plus_one_desc": "Less foreign aid spending",
-        "contributing_bills": [
-          {
-            "bill_type": "HR",
-            "bill_number": "7567",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Nay",
-            "vote_class": "passage",
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": "2026-04-30"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "7148",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Yea",
-            "vote_class": "passage",
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": "2026-01-22"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "7006",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Yea",
-            "vote_class": "passage",
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": "2026-01-14"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "3838",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "No",
-            "vote_class": "passage",
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": "2025-09-10"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "4",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Nay",
-            "vote_class": "passage",
-            "bill_topic_score": 1.0,
-            "contributed_to_alignment": true,
-            "vote_date": "2025-06-12"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "1263",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Yea",
-            "vote_class": "passage",
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": "2025-05-19"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "36",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Yea",
-            "vote_class": "passage",
-            "bill_topic_score": 0.7,
-            "contributed_to_alignment": true,
-            "vote_date": "2025-05-05"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "1503",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Yea",
-            "vote_class": "passage",
-            "bill_topic_score": 0.5,
-            "contributed_to_alignment": true,
-            "vote_date": "2025-05-07"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "2071",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Yea",
-            "vote_class": "passage",
-            "bill_topic_score": 0.3,
-            "contributed_to_alignment": true,
-            "vote_date": "2026-05-12"
-          },
-          {
-            "bill_type": "HR",
-            "bill_number": "4216",
-            "role": "vote",
-            "weight": 1.0,
-            "vote_position": "Nay",
-            "vote_class": "passage",
-            "bill_topic_score": 0.1,
-            "contributed_to_alignment": true,
-            "vote_date": "2025-09-02"
-          }
-        ],
-        "stated": null
-      },
-      {
         "topic_slug": "budget_deficit",
         "topic_name": "Budget Deficit",
-        "alignment": -0.0673,
-        "raw_alignment": -0.0698,
-        "numerator": -1.84,
-        "denominator": 26.36,
-        "salience": 0.3521,
-        "contributing_signal_count": 38,
+        "alignment": -0.074,
+        "raw_alignment": -0.0768,
+        "numerator": -2.04,
+        "denominator": 26.56,
+        "salience": 0.3497,
+        "contributing_signal_count": 39,
         "confidence": "high",
         "minus_one_desc": "Accept a larger deficit to fund priorities",
         "plus_one_desc": "Shrink the deficit and balance the budget",
@@ -1577,6 +1462,17 @@
             "vote_date": "2025-12-18"
           },
           {
+            "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -0.2,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
+          },
+          {
             "bill_type": "HRES",
             "bill_number": "1185",
             "role": "cosponsor",
@@ -1597,6 +1493,132 @@
             "bill_topic_score": 0.1,
             "contributed_to_alignment": true,
             "vote_date": "2026-02-09"
+          }
+        ],
+        "stated": null
+      },
+      {
+        "topic_slug": "foreign_aid",
+        "topic_name": "Foreign Aid",
+        "alignment": -0.0698,
+        "raw_alignment": -0.0789,
+        "numerator": -0.6,
+        "denominator": 7.6,
+        "salience": 0.1001,
+        "contributing_signal_count": 10,
+        "confidence": "high",
+        "minus_one_desc": "More foreign aid spending",
+        "plus_one_desc": "Less foreign aid spending",
+        "contributing_bills": [
+          {
+            "bill_type": "HR",
+            "bill_number": "7567",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Nay",
+            "vote_class": "passage",
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": "2026-04-30"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "7148",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": "2026-01-22"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "7006",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": "2026-01-14"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "3838",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "No",
+            "vote_class": "passage",
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-09-10"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "4",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Nay",
+            "vote_class": "passage",
+            "bill_topic_score": 1.0,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-06-12"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "1263",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-05-19"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "36",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.7,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-05-05"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "1503",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.5,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-05-07"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "2071",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.3,
+            "contributed_to_alignment": true,
+            "vote_date": "2026-05-12"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "4216",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Nay",
+            "vote_class": "passage",
+            "bill_topic_score": 0.1,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-09-02"
           }
         ],
         "stated": null
@@ -8958,10 +8980,10 @@
         "party_majority_position": "Yea"
       }
     ],
-    "rank": 347,
+    "rank": 346,
     "percentile": 20,
-    "ranked_against": 431,
-    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 431 scored House members this member's average ranks above.",
+    "ranked_against": 432,
+    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 432 scored House members this member's average ranks above.",
     "caveats": [
       "Cosponsorship reach is measured over the most recent 50 cosponsorships on file (the Congress.gov per-member list is capped), not a member's full record.",
       "Cross-party support counts only sponsored bills whose cosponsor list was fetched.",
@@ -8972,7 +8994,7 @@
     "fec_id": "H2NY17071",
     "name": "Jerrold Nadler",
     "cycle": 2024,
-    "fetched_at": "2026-06-07",
+    "fetched_at": "2026-12-19",
     "data_quality_warnings": [],
     "totals": {
       "candidate_id": "H2NY17071",
@@ -9038,27 +9060,41 @@
       {
         "contributor_id": "C00011114",
         "contributor_name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
-        "total": 60000.0,
+        "total": 20000.0,
         "detail": {
           "committee_id": "C00011114",
           "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Labor Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
           "party": "UNK",
           "state": "DC"
         }
       },
       {
+        "contributor_id": "C00228296",
+        "contributor_name": "THE ASCAP LEGISLATIVE FUND FOR THE ARTS",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00228296",
+          "name": "THE ASCAP LEGISLATIVE FUND FOR THE ARTS",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": null,
+          "connected_organization_name": null,
+          "party": null,
+          "state": "NY"
+        }
+      },
+      {
         "contributor_id": "C00144766",
         "contributor_name": "NATIONAL BEER WHOLESALERS ASSOCIATION",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00144766",
           "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "NATIONAL BEER WHOLESALERS ASSOCIATION",
           "party": null,
           "state": "VA"
         }
@@ -9066,7 +9102,7 @@
       {
         "contributor_id": "C00451153",
         "contributor_name": "GRIDIRON-PAC",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00451153",
           "name": "GRIDIRON-PAC",
@@ -9080,7 +9116,7 @@
       {
         "contributor_id": "C00211318",
         "contributor_name": "DELOITTE POLITICAL ACTION COMMITTEE",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00211318",
           "name": "DELOITTE POLITICAL ACTION COMMITTEE",
@@ -9094,7 +9130,7 @@
       {
         "contributor_id": "C00302950",
         "contributor_name": "BROADCAST MUSIC INC LEGISLATIVE FUND FOR AUTHORS COMPOSERS & PUBLISHERS",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00302950",
           "name": "BROADCAST MUSIC INC LEGISLATIVE FUND FOR AUTHORS COMPOSERS & PUBLISHERS",
@@ -9108,13 +9144,13 @@
       {
         "contributor_id": "C00009985",
         "contributor_name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00009985",
           "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "NATIONAL ASSOCIATION OF BROADCASTERS",
           "party": "UNK",
           "state": "DC"
         }
@@ -9122,13 +9158,13 @@
       {
         "contributor_id": "C00002469",
         "contributor_name": "MACHINISTS NON-PARTISAN POLITICAL LEAGUE",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00002469",
           "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Labor Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
           "party": "NNE",
           "state": "MD"
         }
@@ -9136,7 +9172,7 @@
       {
         "contributor_id": "C00278689",
         "contributor_name": "ALBANIAN AMERICAN PUBLIC AFFAIRS COMMITTEE",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00278689",
           "name": "ALBANIAN AMERICAN PUBLIC AFFAIRS COMMITTEE",
@@ -9150,7 +9186,7 @@
       {
         "contributor_id": "C00525600",
         "contributor_name": "OFF THE SIDELINES PAC",
-        "total": 30000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00525600",
           "name": "OFF THE SIDELINES PAC",
@@ -9160,161 +9196,147 @@
           "party": null,
           "state": "MA"
         }
-      },
-      {
-        "contributor_id": "C00174011",
-        "contributor_name": "RWDSU COPE - RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
-        "total": 30000.0,
-        "detail": {
-          "committee_id": "C00174011",
-          "name": "RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": "Labor Organization",
-          "connected_organization_name": null,
-          "party": null,
-          "state": "NY"
-        }
       }
     ],
     "top_individual_contributions": [
       {
+        "contributor_name": "SAMUELS, PETER",
+        "total": 7800.0,
+        "occupation": "LAWYER",
+        "employer": "PRISKAUER",
+        "state": "NY"
+      },
+      {
+        "contributor_name": "YAROWSKY, JONATHAN R.",
+        "total": 7500.0,
+        "occupation": "ATTORNEY",
+        "employer": "WILMERHALE",
+        "state": "DC"
+      },
+      {
+        "contributor_name": "TIVEN, RACHEL B.",
+        "total": 6800.0,
+        "occupation": "STUDENT",
+        "employer": "CUNY",
+        "state": "NY"
+      },
+      {
+        "contributor_name": "FOA, CONRAD",
+        "total": 6800.0,
+        "occupation": "INSURANCE BROKER",
+        "employer": "FOA & SON / ALERA GROUP",
+        "state": "NY"
+      },
+      {
         "contributor_name": "RECHNITZ, JOAN",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "NJ"
       },
       {
+        "contributor_name": "PITTELMAN, CAROLE",
+        "total": 6600.0,
+        "occupation": "PRESIDENT",
+        "employer": "GLENWOOD MANAGEMENT",
+        "state": "NY"
+      },
+      {
         "contributor_name": "ZECKENDORF, ARTHUR",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "EXECUTIVE",
         "employer": "TERRA HOLDINGS",
         "state": "NY"
       },
       {
         "contributor_name": "SUNSHINE, KEN M",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CO-PRESIDENT",
         "employer": "SSM&L",
         "state": "NY"
       },
       {
         "contributor_name": "RECHLER, SCOTT",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CHAIRMAN & CEO",
         "employer": "RXR REALTY LLC",
         "state": "NY"
       },
       {
         "contributor_name": "NEDERLANDER, JAMES L JR.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "PRESIDENT",
         "employer": "NEDERLANDER ORGANIZATION",
         "state": "NY"
       },
       {
         "contributor_name": "BIENENSTOCK, MARTIN J.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "ATTORNEY",
         "employer": "PROSKAUER ROSE LLP",
         "state": "NY"
       },
       {
         "contributor_name": "SILLS, SUSAN",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "NOT EMPLOYED",
         "employer": "NOT EMPLOYED",
         "state": "NY"
       },
       {
         "contributor_name": "SILLS, LAWRENCE",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "BOARD CHAIRMAN",
         "employer": "STANDARD MOTOR PRODUCTS",
         "state": "NY"
       },
       {
         "contributor_name": "GURAL, JEFFREY",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "EXECUTIVE",
         "employer": "GFP REAL ESTATE",
         "state": "NY"
       },
       {
         "contributor_name": "WARSCHAW, HOPE",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "REAL ESTSTE",
         "employer": "WARLAND",
         "state": "CA"
       },
       {
         "contributor_name": "SLOAN, ERIC",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "ATTORNEY",
         "employer": "GIBSON DUNN",
         "state": "NY"
       },
       {
         "contributor_name": "SCHWARTZ, BERNARD L.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CHAIRMAN & CEO",
         "employer": "BLS INVESTMENTS LLC",
         "state": "NY"
       },
       {
         "contributor_name": "ROSS, STEPHEN M.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CHAIRMAN",
         "employer": "THE RELATED COMPANIES LP",
         "state": "FL"
       },
       {
         "contributor_name": "LANDEGGER, GEORGE FRANCIS",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CHAIRMAN",
         "employer": "PARSONS & WHITTEMORE INC.",
         "state": "CT"
       },
       {
         "contributor_name": "BLAU, LISA JACOBS",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "NONE",
         "employer": "NONE",
-        "state": "NY"
-      },
-      {
-        "contributor_name": "BLAU, JEFF T.",
-        "total": 33000.0,
-        "occupation": "CEO",
-        "employer": "THE RELATED COMPANY",
-        "state": "NY"
-      },
-      {
-        "contributor_name": "WALKER, KENT",
-        "total": 16500.0,
-        "occupation": "PRESIDENT",
-        "employer": "GOOGLE LLC",
-        "state": "CA"
-      },
-      {
-        "contributor_name": "ROSENFELD, FELICIA",
-        "total": 16500.0,
-        "occupation": "CONSULTANT",
-        "employer": "CEO",
-        "state": "CA"
-      },
-      {
-        "contributor_name": "LINDE, DAVID",
-        "total": 16500.0,
-        "occupation": "CEO",
-        "employer": "PARTICIPANT",
-        "state": "CA"
-      },
-      {
-        "contributor_name": "SILLS, LEAH",
-        "total": 16500.0,
-        "occupation": "NOT EMPLOYED",
-        "employer": "NOT EMPLOYED",
         "state": "NY"
       }
     ],
@@ -9344,6 +9366,8 @@
       {
         "committee_id": "C00483693",
         "committee_name": "SIERRA CLUB INDEPENDENT ACTION",
+        "candidate_id": "H2NY17071",
+        "candidate_name": "NADLER, JERROLD L",
         "support_oppose_indicator": "S",
         "total": 10.0,
         "count": 1
@@ -9356,16 +9380,25 @@
         "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
         "party": "UNK",
         "state": "DC"
+      },
+      "C00228296": {
+        "committee_id": "C00228296",
+        "name": "THE ASCAP LEGISLATIVE FUND FOR THE ARTS",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "party": null,
+        "state": "NY"
       },
       "C00144766": {
         "committee_id": "C00144766",
         "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL BEER WHOLESALERS ASSOCIATION",
         "party": null,
         "state": "VA"
       },
@@ -9401,7 +9434,7 @@
         "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF BROADCASTERS",
         "party": "UNK",
         "state": "DC"
       },
@@ -9410,7 +9443,7 @@
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
         "party": "NNE",
         "state": "MD"
       },
@@ -9432,15 +9465,6 @@
         "party": null,
         "state": "MA"
       },
-      "C00174011": {
-        "committee_id": "C00174011",
-        "name": "RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
-        "party": null,
-        "state": "NY"
-      },
       "C00483693": {
         "committee_id": "C00483693",
         "name": "SIERRA CLUB INDEPENDENT ACTION",
@@ -9455,9 +9479,10 @@
       "C00011114": {
         "committee_id": "C00011114",
         "name": "AMERICAN FEDERATION OF STATE COUNTY & MUNICIPAL EMPLOYEES  P E O P L E",
+        "pac_type": "Labor",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES, AFL-CIO",
         "cycle": 2024,
         "receipts": 19527198.18,
         "disbursements": 19722894.71,
@@ -9540,14 +9565,192 @@
             "total": 1000.0,
             "count": 1
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 4320372.5,
+          "support_total": 3100935.69,
+          "oppose_total": 1219436.81,
+          "target_count": 19,
+          "top_targets": [
+            {
+              "candidate_id": "S6OH00163",
+              "candidate_name": "BROWN, SHERROD",
+              "support_oppose": "S",
+              "total": 1085931.93
+            },
+            {
+              "candidate_id": "S4AZ00139",
+              "candidate_name": "GALLEGO, RUBEN",
+              "support_oppose": "S",
+              "total": 526000.0
+            },
+            {
+              "candidate_id": "S2NV00308",
+              "candidate_name": "BROWN, SAM",
+              "support_oppose": "O",
+              "total": 506020.0
+            },
+            {
+              "candidate_id": "S8NV00156",
+              "candidate_name": "ROSEN, JACKY",
+              "support_oppose": "S",
+              "total": 442040.63
+            },
+            {
+              "candidate_id": "S2PA00661",
+              "candidate_name": "MCCORMICK, DAVE",
+              "support_oppose": "O",
+              "total": 400000.0
+            },
+            {
+              "candidate_id": "S4MI00470",
+              "candidate_name": "SLOTKIN, ELISSA",
+              "support_oppose": "S",
+              "total": 400000.0
+            },
+            {
+              "candidate_id": "H2NV04011",
+              "candidate_name": "HORSFORD, STEVEN ALEXZANDER",
+              "support_oppose": "S",
+              "total": 187276.86
+            },
+            {
+              "candidate_id": "H2CO08020",
+              "candidate_name": "CARAVEO, YADIRA",
+              "support_oppose": "S",
+              "total": 180476.51
+            },
+            {
+              "candidate_id": "H2IA03119",
+              "candidate_name": "NUNN, ZACH",
+              "support_oppose": "O",
+              "total": 124651.99
+            },
+            {
+              "candidate_id": "H4CA47085",
+              "candidate_name": "MIN, DAVE",
+              "support_oppose": "S",
+              "total": 66812.54
+            },
+            {
+              "candidate_id": "S2WI00219",
+              "candidate_name": "BALDWIN, TAMMY",
+              "support_oppose": "S",
+              "total": 65770.5
+            },
+            {
+              "candidate_id": "P80000722",
+              "candidate_name": "BIDEN, JOSEPH R JR",
+              "support_oppose": "S",
+              "total": 65770.49
+            }
+          ]
+        }
+      },
+      "C00228296": {
+        "committee_id": "C00228296",
+        "name": "THE ASCAP LEGISLATIVE FUND FOR THE ARTS",
+        "pac_type": "PAC",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "cycle": 2024,
+        "receipts": 219148.78,
+        "disbursements": 157949.68,
+        "cash_on_hand": 433779.31,
+        "lean": {
+          "label": "Leans Democratic",
+          "dem_total": 46000.0,
+          "rep_total": 4500.0,
+          "other_total": 4500.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00343871",
+            "recipient_name": "SCHIFF FOR SENATE",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00290825",
+            "recipient_name": "NADLER FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00503052",
+            "recipient_name": "JEFFRIES FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00578302",
+            "recipient_name": "LOU CORREA FOR CONGRESS",
+            "total": 6000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00410803",
+            "recipient_name": "WHITEHOUSE FOR SENATE",
+            "total": 5000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00670844",
+            "recipient_name": "MAD 4 PA PAC",
+            "total": 5000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00376939",
+            "recipient_name": "MARSHA FOR SENATE",
+            "total": 4500.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00571323",
+            "recipient_name": "TOGETHER HOLDING OUR MAJORITY PAC",
+            "total": 4500.0,
+            "party": null
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 16499.58,
+            "count": 15
+          },
+          {
+            "label": "$2,000+",
+            "total": 95000.0,
+            "count": 24
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 13668.32,
+            "count": 46
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 3961.33,
+            "count": 6
+          },
+          {
+            "label": "Under $200",
+            "total": 88147.07,
+            "count": 0
+          }
+        ],
+        "outside_spending": null
       },
       "C00144766": {
         "committee_id": "C00144766",
         "name": "NATIONAL BEER WHOLESALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "pac_type": "Trade",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL BEER WHOLESALERS ASSOCIATION",
         "cycle": 2024,
         "receipts": 3944314.52,
         "disbursements": 3582383.3,
@@ -9635,11 +9838,13 @@
             "total": 3582010.0,
             "count": 769
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00451153": {
         "committee_id": "C00451153",
         "name": "GRIDIRON-PAC",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -9715,11 +9920,13 @@
             "total": 724500.0,
             "count": 158
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00211318": {
         "committee_id": "C00211318",
         "name": "DELOITTE POLITICAL ACTION COMMITTEE",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -9810,14 +10017,16 @@
             "total": 1085766.55,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00009985": {
         "committee_id": "C00009985",
         "name": "NATIONAL ASSOCIATION OF BROADCASTERS POLITICAL ACTION COMMITTEE (NABPAC)",
+        "pac_type": "Trade",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF BROADCASTERS",
         "cycle": 2024,
         "receipts": 2577537.48,
         "disbursements": 2765915.0,
@@ -9905,14 +10114,16 @@
             "total": 220556.22,
             "count": 769
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00002469": {
         "committee_id": "C00002469",
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "pac_type": "Labor",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
         "cycle": 2024,
         "receipts": 4311913.6,
         "disbursements": 3986364.85,
@@ -10000,11 +10211,13 @@
             "total": 252351.0,
             "count": 217
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00278689": {
         "committee_id": "C00278689",
         "name": "ALBANIAN AMERICAN PUBLIC AFFAIRS COMMITTEE",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10067,11 +10280,13 @@
             "total": 4000.0,
             "count": 4
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00525600": {
         "committee_id": "C00525600",
         "name": "OFF THE SIDELINES PAC",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10162,101 +10377,13 @@
             "total": 16197.3,
             "count": 25
           }
-        ]
-      },
-      "C00174011": {
-        "committee_id": "C00174011",
-        "name": "RETAIL, WHOLESALE & DEPARTMENT STORE UNION COMMITTEE ON POLITICAL EDUCATION (RWDSU COPE)",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 81512.63,
-        "disbursements": 80500.0,
-        "cash_on_hand": 62346.31,
-        "lean": {
-          "label": "Democratic",
-          "dem_total": 48000.0,
-          "rep_total": 0.0,
-          "other_total": 5000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00607200",
-            "recipient_name": "SUOZZI FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00290825",
-            "recipient_name": "NADLER FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00711150",
-            "recipient_name": "MONDAIRE FOR CONGRESS",
-            "total": 6000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00178038",
-            "recipient_name": "NEW HAMPSHIRE DEMOCRATIC PARTY",
-            "total": 6000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00503052",
-            "recipient_name": "JEFFRIES FOR CONGRESS",
-            "total": 6000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00699744",
-            "recipient_name": "TORRES FOR CONGRESS",
-            "total": 5000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00363317",
-            "recipient_name": "MANHATTAN POLITICAL ACTION COMMITTEE (MANHATTAN PAC)",
-            "total": 5000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00476978",
-            "recipient_name": "LGBTQ VICTORY FUND FEDERAL PAC",
-            "total": 5000.0,
-            "party": null
-          }
         ],
-        "funding_by_size": [
-          {
-            "label": "$500\u2013$999",
-            "total": 2805.0,
-            "count": 5
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 500.0,
-            "count": 2
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 2950.0,
-            "count": 2
-          },
-          {
-            "label": "Under $200",
-            "total": 72257.63,
-            "count": 0
-          }
-        ]
+        "outside_spending": null
       },
       "C00483693": {
         "committee_id": "C00483693",
         "name": "SIERRA CLUB INDEPENDENT ACTION",
+        "pac_type": "Super PAC",
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10305,7 +10432,87 @@
             "total": 6015.0,
             "count": 12
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 41276.14,
+          "support_total": 40240.84,
+          "oppose_total": 1035.3,
+          "target_count": 220,
+          "top_targets": [
+            {
+              "candidate_id": "P00009423",
+              "candidate_name": "HARRIS, KAMALA",
+              "support_oppose": "S",
+              "total": 37976.16
+            },
+            {
+              "candidate_id": "P80001571",
+              "candidate_name": "TRUMP, DONALD J.",
+              "support_oppose": "O",
+              "total": 1035.3
+            },
+            {
+              "candidate_id": "H0MN04049",
+              "candidate_name": "MCCOLLUM, BETTY",
+              "support_oppose": "S",
+              "total": 47.34
+            },
+            {
+              "candidate_id": "H8MN05239",
+              "candidate_name": "OMAR, ILHAN",
+              "support_oppose": "S",
+              "total": 47.34
+            },
+            {
+              "candidate_id": "H4VA04066",
+              "candidate_name": "MCCLELLAN, JENNIFER",
+              "support_oppose": "S",
+              "total": 20.0
+            },
+            {
+              "candidate_id": "H0CA10073",
+              "candidate_name": "DESAULNIER, MARK",
+              "support_oppose": "S",
+              "total": 10.0
+            },
+            {
+              "candidate_id": "H0CA10149",
+              "candidate_name": "GARAMENDI, JOHN",
+              "support_oppose": "S",
+              "total": 10.0
+            },
+            {
+              "candidate_id": "H0CA15171",
+              "candidate_name": "SIMITIAN, S JOSEPH",
+              "support_oppose": "S",
+              "total": 10.0
+            },
+            {
+              "candidate_id": "H0CA32101",
+              "candidate_name": "CHU, JUDY",
+              "support_oppose": "S",
+              "total": 10.0
+            },
+            {
+              "candidate_id": "H0CT03072",
+              "candidate_name": "DELAURO, ROSA L",
+              "support_oppose": "S",
+              "total": 10.0
+            },
+            {
+              "candidate_id": "H0FL17068",
+              "candidate_name": "WILSON, FREDERICA S.",
+              "support_oppose": "S",
+              "total": 10.0
+            },
+            {
+              "candidate_id": "H0IL05096",
+              "candidate_name": "QUIGLEY, MIKE",
+              "support_oppose": "S",
+              "total": 10.0
+            }
+          ]
+        }
       }
     }
   }

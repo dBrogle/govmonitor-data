@@ -133,8 +133,8 @@ class FECService:
             page += 1
         return last_data, all_results
 
-    def _get_pages(self, endpoint: str, params: dict, folder: str, max_pages: int) -> dict:
-        """Fetch up to `max_pages` pages and cache the merged response.
+    def _get_pages(self, endpoint: str, params: dict, folder: str, max_pages: int | None) -> dict:
+        """Fetch up to `max_pages` pages (None = every page) and cache the merged response.
 
         Like _get_all_pages but bounded — for endpoints (e.g. PAC receipts) where the
         full set can be hundreds of pages but only the top records, sorted, are needed.
@@ -148,7 +148,7 @@ class FECService:
             cache_params[k] = "+".join(map(str, v)) if isinstance(v, list) else v
         # "keyset" marks files written after the paging fix below; the older "max{n}" files
         # hold the first page repeated n times and must never be read again.
-        cache_params["_pages"] = f"keyset{max_pages}"
+        cache_params["_pages"] = f"keyset{max_pages or 'all'}"
         slug = endpoint.strip("/").replace("/", "_")
         path = cache_path(slug, cache_params, folder=folder)
 
@@ -160,7 +160,8 @@ class FECService:
         last_data, all_results = self.fetch_pages(endpoint, params, max_pages=max_pages)
         merged = {**last_data, "results": all_results}
         save_cache(path, merged)
-        print(f"  [{len(all_results)} results cached, capped at {max_pages} pages] {folder}/{path.name}")
+        cap = f"capped at {max_pages} pages" if max_pages else "all pages"
+        print(f"  [{len(all_results)} results cached, {cap}] {folder}/{path.name}")
         return merged
 
     def _get(self, endpoint: str, params: dict, folder: str) -> dict:
@@ -227,7 +228,7 @@ class FECService:
             contribs = [c for c in contribs if not c.is_individual]
         return contribs[:limit]
 
-    def get_pac_contributions(self, committee_id: str, cycle: int, *, max_pages: int = 5) -> list[Contribution]:
+    def get_pac_contributions(self, committee_id: str, cycle: int, *, max_pages: int | None = None) -> list[Contribution]:
         """PAC contributions (line 11C) received by a committee, server-side filtered.
 
         The FEC API filters Schedule A by form-line, so this returns only genuine PAC
@@ -237,6 +238,10 @@ class FECService:
         PAC's cycle total is usually split across multiple receipts (primary + general).
         F3-11C covers candidate committees (Form 3); F3X-11C covers PAC/JFC committees
         (Form 3X) we may also walk.
+
+        Reads every page by default: a per-contributor total is only right when all of the
+        committee's PAC receipts are in hand (a busy House committee has 700–1,400 of them,
+        and refunds sort last). Callers must skip `memo_code == "X"` rows when summing.
         """
         params = {
             "committee_id": committee_id,
@@ -249,21 +254,39 @@ class FECService:
         )
         return [Contribution.model_validate(r) for r in data.get("results", [])]
 
-    def get_individual_contributions(self, committee_id: str, cycle: int, *, max_pages: int = 5) -> list[Contribution]:
+    def get_individual_contributions(
+        self, committee_id: str, cycle: int, *, max_pages: int | None = None,
+        full_fetch_limit: int = 5000, floor_amount: int = 200,
+    ) -> list[Contribution]:
         """Itemized individual contributions (line 11AI), server-side filtered + paginated,
         sorted by amount. Aggregating these by donor surfaces a candidate's real top
         backers — a single window of top receipts misses them, since donations are capped
-        per election and the biggest backers give repeatedly across committees."""
+        per election and the biggest backers give repeatedly across committees.
+
+        A donor's total is only right when all of their receipts are read, so a committee
+        with up to `full_fetch_limit` receipts is read whole. Larger ones (some have 250,000)
+        are read down to `floor_amount`, plus every negative entry (refunds and
+        reattributions), so a top donor's total can miss only their receipts under the floor.
+        """
         params = {
             "committee_id": committee_id,
             "two_year_transaction_period": cycle,
             "line_number": ["F3-11AI", "F3X-11AI"],
             "sort": "-contribution_receipt_amount",
         }
-        data = self._get_pages(
-            "schedules/schedule_a/", params, folder="fundraising/individual_contributions", max_pages=max_pages
-        )
-        return [Contribution.model_validate(r) for r in data.get("results", [])]
+        folder = "fundraising/individual_contributions"
+        probe = self._get("schedules/schedule_a/", {**params, "per_page": 1}, folder=folder)
+        count = probe.get("pagination", {}).get("count") or 0
+        if count <= full_fetch_limit:
+            results = self._get_pages("schedules/schedule_a/", params, folder=folder, max_pages=max_pages).get("results", [])
+        else:
+            print(f"  [floor] {committee_id}: {count} individual receipts; reading ${floor_amount}+ and negatives")
+            results = []
+            for bound in ({"min_amount": floor_amount}, {"max_amount": 0}):
+                results += self._get_pages(
+                    "schedules/schedule_a/", {**params, **bound}, folder=folder, max_pages=max_pages
+                ).get("results", [])
+        return [Contribution.model_validate(r) for r in results]
 
     def get_transfer_sources(self, committee_id: str, cycle: int, *, limit: int = 5) -> list[str]:
         """Committee ids that transferred funds INTO this committee (Schedule A line 12).

@@ -1,4 +1,8 @@
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
+
+# FEC organization types that mean a sponsoring body stands behind the committee.
+_SPONSORED_ORG_TYPES = ("corporation", "trade", "labor", "membership", "cooperative")
+_NO_ORG = {"", "NONE", "N/A", "NA"}
 
 
 class CandidateTotals(BaseModel):
@@ -69,6 +73,7 @@ class Contribution(BaseModel):
     amount: float = Field(0.0, alias="contribution_receipt_amount")
     date: str | None = Field(None, alias="contribution_receipt_date")
     line_number: str | None = None        # 11AI/11AII=individual, 11B=party, 11C=PAC, 12=transfers
+    memo_code: str | None = None          # "X" = memo line: repeats money counted on another line
 
 
 class CommitteeDetail(BaseModel):
@@ -82,6 +87,19 @@ class CommitteeDetail(BaseModel):
     connected_organization_name: str | None = None  # the sponsoring company/org
     party: str | None = None
     state: str | None = None
+
+    @model_validator(mode="before")
+    @classmethod
+    def _sponsor_from_affiliated(cls, data):
+        """FEC has no `connected_organization_name`; the sponsor a PAC registered is in
+        `affiliated_committee_name`. Only read it for committees with a sponsoring body:
+        on others the field holds unrelated things (a joint fundraising partner, "NONE")."""
+        if isinstance(data, dict) and not data.get("connected_organization_name"):
+            org_type = (data.get("organization_type_full") or "").lower()
+            name = (data.get("affiliated_committee_name") or "").strip()
+            if name.upper() not in _NO_ORG and any(t in org_type for t in _SPONSORED_ORG_TYPES):
+                data = {**data, "connected_organization_name": name}
+        return data
 
 
 class Disbursement(BaseModel):

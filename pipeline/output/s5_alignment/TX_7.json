@@ -53,8 +53,8 @@
   },
   "alignment": {
     "congress": 119,
-    "votes_analyzed": 314,
-    "votes_without_analysis": 107,
+    "votes_analyzed": 324,
+    "votes_without_analysis": 97,
     "truth_score": {
       "score": null,
       "topics_compared": 0,
@@ -69,7 +69,7 @@
         "raw_alignment": -1.0,
         "numerator": -2.7,
         "denominator": 2.7,
-        "salience": 0.0368,
+        "salience": 0.0362,
         "contributing_signal_count": 6,
         "confidence": "medium",
         "minus_one_desc": "Government action to lower costs and expand coverage",
@@ -151,7 +151,7 @@
         "raw_alignment": -0.6571,
         "numerator": -11.5,
         "denominator": 17.5,
-        "salience": 0.2384,
+        "salience": 0.2348,
         "contributing_signal_count": 24,
         "confidence": "high",
         "minus_one_desc": "Less military spending",
@@ -431,7 +431,7 @@
         "raw_alignment": 0.5455,
         "numerator": 4.8,
         "denominator": 8.8,
-        "salience": 0.1199,
+        "salience": 0.1181,
         "contributing_signal_count": 12,
         "confidence": "high",
         "minus_one_desc": "More foreign aid spending",
@@ -573,14 +573,41 @@
         "stated": null
       },
       {
+        "topic_slug": "money_in_politics",
+        "topic_name": "Money in Politics",
+        "alignment": -0.2857,
+        "raw_alignment": -1.0,
+        "numerator": -0.4,
+        "denominator": 0.4,
+        "salience": 0.0054,
+        "contributing_signal_count": 1,
+        "confidence": "low",
+        "minus_one_desc": "Tighter limits and disclosure for political money",
+        "plus_one_desc": "Fewer restrictions on political spending",
+        "contributing_bills": [
+          {
+            "bill_type": "HR",
+            "bill_number": "7802",
+            "role": "cosponsor",
+            "weight": 0.4,
+            "vote_position": null,
+            "vote_class": null,
+            "bill_topic_score": -1.0,
+            "contributed_to_alignment": true,
+            "vote_date": null
+          }
+        ],
+        "stated": null
+      },
+      {
         "topic_slug": "taxation",
         "topic_name": "Taxation",
-        "alignment": -0.3832,
-        "raw_alignment": -0.4322,
-        "numerator": -3.38,
-        "denominator": 7.82,
-        "salience": 0.1065,
-        "contributing_signal_count": 16,
+        "alignment": -0.2551,
+        "raw_alignment": -0.2844,
+        "numerator": -2.48,
+        "denominator": 8.72,
+        "salience": 0.117,
+        "contributing_signal_count": 17,
         "confidence": "high",
         "minus_one_desc": "Higher taxes",
         "plus_one_desc": "Lower taxes",
@@ -628,6 +655,17 @@
             "bill_topic_score": 0.9,
             "contributed_to_alignment": true,
             "vote_date": "2025-02-25"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.9,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
           },
           {
             "bill_type": "HR",
@@ -765,40 +803,13 @@
         "stated": null
       },
       {
-        "topic_slug": "money_in_politics",
-        "topic_name": "Money in Politics",
-        "alignment": -0.2857,
-        "raw_alignment": -1.0,
-        "numerator": -0.4,
-        "denominator": 0.4,
-        "salience": 0.0054,
-        "contributing_signal_count": 1,
-        "confidence": "low",
-        "minus_one_desc": "Tighter limits and disclosure for political money",
-        "plus_one_desc": "Fewer restrictions on political spending",
-        "contributing_bills": [
-          {
-            "bill_type": "HR",
-            "bill_number": "7802",
-            "role": "cosponsor",
-            "weight": 0.4,
-            "vote_position": null,
-            "vote_class": null,
-            "bill_topic_score": -1.0,
-            "contributed_to_alignment": true,
-            "vote_date": null
-          }
-        ],
-        "stated": null
-      },
-      {
         "topic_slug": "trade_policy",
         "topic_name": "Trade Policy",
         "alignment": 0.1429,
         "raw_alignment": 0.156,
         "numerator": 1.7,
         "denominator": 10.9,
-        "salience": 0.1485,
+        "salience": 0.1463,
         "contributing_signal_count": 19,
         "confidence": "high",
         "minus_one_desc": "Protectionist policies and tariffs",
@@ -1019,12 +1030,12 @@
       {
         "topic_slug": "budget_deficit",
         "topic_name": "Budget Deficit",
-        "alignment": 0.1179,
-        "raw_alignment": 0.1225,
-        "numerator": 3.1,
-        "denominator": 25.3,
-        "salience": 0.3446,
-        "contributing_signal_count": 34,
+        "alignment": 0.1094,
+        "raw_alignment": 0.1137,
+        "numerator": 2.9,
+        "denominator": 25.5,
+        "salience": 0.3422,
+        "contributing_signal_count": 35,
         "confidence": "high",
         "minus_one_desc": "Accept a larger deficit to fund priorities",
         "plus_one_desc": "Shrink the deficit and balance the budget",
@@ -1391,6 +1402,17 @@
             "bill_topic_score": 0.2,
             "contributed_to_alignment": true,
             "vote_date": "2025-12-18"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -0.2,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
           },
           {
             "bill_type": "HR",
@@ -8831,8 +8853,8 @@
     ],
     "rank": 406,
     "percentile": 6,
-    "ranked_against": 431,
-    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 431 scored House members this member's average ranks above.",
+    "ranked_against": 432,
+    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 432 scored House members this member's average ranks above.",
     "caveats": [
       "Cosponsorship reach is measured over the most recent 50 cosponsorships on file (the Congress.gov per-member list is capped), not a member's full record.",
       "Cross-party support counts only sponsored bills whose cosponsor list was fetched.",
@@ -8843,7 +8865,7 @@
     "fec_id": "H8TX07140",
     "name": "Lizzie Fletcher",
     "cycle": 2024,
-    "fetched_at": "2026-06-07",
+    "fetched_at": "2026-12-19",
     "data_quality_warnings": [],
     "totals": {
       "candidate_id": "H8TX07140",
@@ -8907,29 +8929,29 @@
     ],
     "top_pac_contributions": [
       {
-        "contributor_id": "C00409730",
-        "contributor_name": "NEW DEMOCRAT COALITION PAC",
-        "total": 67500.0,
+        "contributor_id": "C00012245",
+        "contributor_name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+        "total": 10000.0,
         "detail": {
-          "committee_id": "C00409730",
-          "name": "NEW DEMOCRAT COALITION ACTION FUND",
+          "committee_id": "C00012245",
+          "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
           "committee_type_full": "PAC - Qualified",
-          "organization_type_full": null,
-          "connected_organization_name": null,
+          "organization_type_full": "Corporation",
+          "connected_organization_name": "UBS AMERICAS INC.",
           "party": null,
-          "state": "DC"
+          "state": "CT"
         }
       },
       {
         "contributor_id": "C00008748",
         "contributor_name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE - FEDERAL",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00008748",
           "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Corporation",
-          "connected_organization_name": null,
+          "connected_organization_name": "SEMPRA",
           "party": "NNE",
           "state": "CA"
         }
@@ -8937,13 +8959,13 @@
       {
         "contributor_id": "C00432252",
         "contributor_name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00432252",
           "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Corporation",
-          "connected_organization_name": null,
+          "connected_organization_name": "REGIONS FINANCIAL CORPORATION",
           "party": null,
           "state": "DC"
         }
@@ -8951,7 +8973,7 @@
       {
         "contributor_id": "C00344234",
         "contributor_name": "PAC TO THE FUTURE",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00344234",
           "name": "PAC TO THE FUTURE",
@@ -8965,13 +8987,27 @@
       {
         "contributor_id": "C00797670",
         "contributor_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00797670",
           "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Membership Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+          "party": null,
+          "state": "DC"
+        }
+      },
+      {
+        "contributor_id": "C00130773",
+        "contributor_name": "NATIONAL MULTIFAMILY HOUSING COUNCIL POLITICAL ACTION COMMITTEE",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00130773",
+          "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": "Trade Association",
+          "connected_organization_name": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
           "party": null,
           "state": "DC"
         }
@@ -8979,13 +9015,13 @@
       {
         "contributor_id": "C00002469",
         "contributor_name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00002469",
           "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Labor Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
           "party": "NNE",
           "state": "MD"
         }
@@ -8993,13 +9029,13 @@
       {
         "contributor_id": "C00012476",
         "contributor_name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICE)",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00012476",
           "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Labor Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
           "party": null,
           "state": "MD"
         }
@@ -9007,13 +9043,13 @@
       {
         "contributor_id": "C00035006",
         "contributor_name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00035006",
           "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Corporation",
-          "connected_organization_name": null,
+          "connected_organization_name": "CHEVRON CORPORATION",
           "party": "UNK",
           "state": "CA"
         }
@@ -9021,27 +9057,13 @@
       {
         "contributor_id": "C00473082",
         "contributor_name": "BOARDWALK GP, LLC PUBLIC AFFAIRS COMMITTEE (BOARDWALK PUBLIC AFFAIRS COMMITTEE)",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00473082",
           "name": "BOARDWALK GP LLC PUBLIC AFFAIRS COMMITTEE (BOARDWALK PUBLIC AFFAIRS COMMITTEE)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Corporation",
-          "connected_organization_name": null,
-          "party": null,
-          "state": "TX"
-        }
-      },
-      {
-        "contributor_id": "C00148031",
-        "contributor_name": "CATERPILLAR INC PAC",
-        "total": 50000.0,
-        "detail": {
-          "committee_id": "C00148031",
-          "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": "Corporation",
-          "connected_organization_name": null,
+          "connected_organization_name": "BOARDWALK GP LLC",
           "party": null,
           "state": "TX"
         }
@@ -9049,144 +9071,144 @@
     ],
     "top_individual_contributions": [
       {
-        "contributor_name": "MITHOFF, RICHARD",
-        "total": 49500.0,
-        "occupation": "ATTORNEY",
-        "employer": "MITHOFF LAW",
-        "state": "TX"
-      },
-      {
-        "contributor_name": "HARRISON, LAUREN J.",
-        "total": 49500.0,
-        "occupation": "ATTORNEY",
-        "employer": "LAW FINANCE GROUP",
-        "state": "CA"
-      },
-      {
         "contributor_name": "HAU, JENNIFER",
-        "total": 49500.0,
+        "total": 9900.0,
         "occupation": "PHYSICIAN",
         "employer": "SELF-EMPLOYED",
         "state": "TX"
       },
       {
+        "contributor_name": "HARRISON, LAUREN J.",
+        "total": 7000.0,
+        "occupation": "ATTORNEY",
+        "employer": "LAW FINANCE GROUP",
+        "state": "CA"
+      },
+      {
+        "contributor_name": "MITHOFF, RICHARD",
+        "total": 6600.0,
+        "occupation": "ATTORNEY",
+        "employer": "MITHOFF LAW",
+        "state": "TX"
+      },
+      {
+        "contributor_name": "VAN TASSEL, KARYL",
+        "total": 6600.0,
+        "occupation": "CONSULTANT",
+        "employer": "PWC",
+        "state": "TX"
+      },
+      {
         "contributor_name": "VESELKA, LARRY",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "ATTORNEY",
         "employer": "STEPTOE LLP",
         "state": "TX"
       },
       {
         "contributor_name": "MITZNER, IRA",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CEO AND PRESIDENT",
         "employer": "RIDA DEVELOPMENT CORP",
         "state": "TX"
       },
       {
+        "contributor_name": "MITHOFF, VIRGINIA",
+        "total": 6600.0,
+        "occupation": "NOT EMPLOYED",
+        "employer": "N/A",
+        "state": "TX"
+      },
+      {
         "contributor_name": "DUDA, KENNETH",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "EXECUTIVE",
         "employer": "ARISTA NETWORKS, INC",
         "state": "CA"
       },
       {
         "contributor_name": "COLLINS, RIVA",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "PHYSICIAN",
         "employer": "KELSEY SEYBOLD",
         "state": "TX"
       },
       {
         "contributor_name": "ARNOLD, JOHN D",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "NOT EMPLOYED",
         "employer": "N/A",
         "state": "TX"
       },
       {
         "contributor_name": "MORIAN, SARAH",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "EXECUTIVE",
         "employer": "DX SERVICE COMPANY INC",
         "state": "TX"
       },
       {
         "contributor_name": "ZAVITSANOS, JONI",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "ARTIST",
         "employer": "SELF-EMPLOYED",
         "state": "TX"
       },
       {
         "contributor_name": "ZAVITSANOS, JOHN",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "ATTORNEY",
         "employer": "AZA LAW",
         "state": "TX"
       },
       {
         "contributor_name": "SHADDIX, MALLORY",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "N/A",
         "state": "TX"
       },
       {
-        "contributor_name": "LAPIN, BOBBY",
-        "total": 29000.0,
+        "contributor_name": "HINES-PIERCE, GALEN",
+        "total": 6600.0,
+        "occupation": "PHILANTHROPIST",
+        "employer": "SELF-EMPLOYED",
+        "state": "TX"
+      },
+      {
+        "contributor_name": "GODFREY, SANDRA",
+        "total": 6600.0,
+        "occupation": "NOT EMPLOYED",
+        "employer": "N/A",
+        "state": "TX"
+      },
+      {
+        "contributor_name": "FLETCHER, SCOTT",
+        "total": 6600.0,
         "occupation": "ATTORNEY",
-        "employer": "LAPIN & LANDA LLP",
+        "employer": "FLETCHER HELD",
         "state": "TX"
       },
       {
-        "contributor_name": "VAN TASSEL, KARYL",
-        "total": 16500.0,
-        "occupation": "CONSULTANT",
-        "employer": "PWC",
+        "contributor_name": "SANDBERG, ADELE",
+        "total": 6600.0,
+        "occupation": "RETIRED",
+        "employer": "N/A",
+        "state": "FL"
+      },
+      {
+        "contributor_name": "DETMERING, TIMOTHY",
+        "total": 6600.0,
+        "occupation": "FINANCE",
+        "employer": "CENTAURUS",
         "state": "TX"
       },
       {
-        "contributor_name": "PAINE, STEPHEN",
-        "total": 16500.0,
-        "occupation": "NOT EMPLOYED",
-        "employer": "NOT EMPLOYED",
-        "state": "TX"
-      },
-      {
-        "contributor_name": "WEINSTEIN, JOHN",
-        "total": 16500.0,
-        "occupation": "PHYSICIAN",
-        "employer": "UT MD ANDERSON CANCER CENTER",
-        "state": "TX"
-      },
-      {
-        "contributor_name": "STRASSMANN, DIANA",
-        "total": 16500.0,
-        "occupation": "NOT EMPLOYED",
-        "employer": "NOT EMPLOYED",
-        "state": "TX"
-      },
-      {
-        "contributor_name": "STEIN, TRACY F",
-        "total": 16500.0,
+        "contributor_name": "BYRD, ROBERT",
+        "total": 6600.0,
         "occupation": "NOT EMPLOYED",
         "employer": "N/A",
         "state": "TX"
-      },
-      {
-        "contributor_name": "STEIN, GARY W",
-        "total": 16500.0,
-        "occupation": "CEO",
-        "employer": "TRIPLE S STEEL",
-        "state": "TX"
-      },
-      {
-        "contributor_name": "SANDBERG, SHERYL",
-        "total": 16500.0,
-        "occupation": "NOT EMPLOYED",
-        "employer": "N/A",
-        "state": "CA"
       }
     ],
     "contributions_by_employer": [
@@ -9230,6 +9252,8 @@
       {
         "committee_id": "C00030718",
         "committee_name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "candidate_id": "H8TX07140",
+        "candidate_name": "FLETCHER, ELIZABETH",
         "support_oppose_indicator": "S",
         "total": 20705.08,
         "count": 3
@@ -9237,6 +9261,8 @@
       {
         "committee_id": "C00710848",
         "committee_name": "DMFI PAC",
+        "candidate_id": "H8TX07140",
+        "candidate_name": "FLETCHER, ELIZABETH",
         "support_oppose_indicator": "S",
         "total": 6727.5,
         "count": 2
@@ -9244,6 +9270,8 @@
       {
         "committee_id": "C00675397",
         "committee_name": "A STRONGER TEXAS FUND",
+        "candidate_id": "H8TX07140",
+        "candidate_name": "FLETCHER, ELIZABETH",
         "support_oppose_indicator": "O",
         "total": 2384.0,
         "count": 4
@@ -9251,6 +9279,8 @@
       {
         "committee_id": "C00003590",
         "committee_name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+        "candidate_id": "H8TX07140",
+        "candidate_name": "FLETCHER, ELIZABETH",
         "support_oppose_indicator": "S",
         "total": 22.0,
         "count": 1
@@ -9258,21 +9288,21 @@
     ],
     "electioneering": [],
     "committee_details": {
-      "C00409730": {
-        "committee_id": "C00409730",
-        "name": "NEW DEMOCRAT COALITION ACTION FUND",
+      "C00012245": {
+        "committee_id": "C00012245",
+        "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
         "committee_type_full": "PAC - Qualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
+        "organization_type_full": "Corporation",
+        "connected_organization_name": "UBS AMERICAS INC.",
         "party": null,
-        "state": "DC"
+        "state": "CT"
       },
       "C00008748": {
         "committee_id": "C00008748",
         "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "SEMPRA",
         "party": "NNE",
         "state": "CA"
       },
@@ -9281,7 +9311,7 @@
         "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "REGIONS FINANCIAL CORPORATION",
         "party": null,
         "state": "DC"
       },
@@ -9299,7 +9329,16 @@
         "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+        "party": null,
+        "state": "DC"
+      },
+      "C00130773": {
+        "committee_id": "C00130773",
+        "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
         "party": null,
         "state": "DC"
       },
@@ -9308,7 +9347,7 @@
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
         "party": "NNE",
         "state": "MD"
       },
@@ -9317,7 +9356,7 @@
         "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
         "party": null,
         "state": "MD"
       },
@@ -9326,7 +9365,7 @@
         "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "CHEVRON CORPORATION",
         "party": "UNK",
         "state": "CA"
       },
@@ -9335,16 +9374,7 @@
         "name": "BOARDWALK GP LLC PUBLIC AFFAIRS COMMITTEE (BOARDWALK PUBLIC AFFAIRS COMMITTEE)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
-        "party": null,
-        "state": "TX"
-      },
-      "C00148031": {
-        "committee_id": "C00148031",
-        "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "BOARDWALK GP LLC",
         "party": null,
         "state": "TX"
       },
@@ -9353,7 +9383,7 @@
         "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF REALTORS",
         "party": "UNK",
         "state": "IL"
       },
@@ -9380,35 +9410,42 @@
         "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "UNITED STEELWORKERS",
         "party": "NNE",
         "state": "PA"
       }
     },
     "pac_profiles": {
-      "C00409730": {
-        "committee_id": "C00409730",
-        "name": "NEW DEMOCRAT COALITION ACTION FUND",
+      "C00012245": {
+        "committee_id": "C00012245",
+        "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+        "pac_type": "Corporate",
         "committee_type_full": "PAC - Qualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
+        "organization_type_full": "Corporation",
+        "connected_organization_name": "UBS AMERICAS INC.",
         "cycle": 2024,
-        "receipts": 4331424.07,
-        "disbursements": 4650783.24,
-        "cash_on_hand": 238755.55,
+        "receipts": 3087315.3,
+        "disbursements": 2932100.0,
+        "cash_on_hand": 993632.43,
         "lean": {
-          "label": "Democratic",
-          "dem_total": 92431.25,
-          "rep_total": 0.0,
-          "other_total": 120000.0,
+          "label": "Bipartisan",
+          "dem_total": 100000.0,
+          "rep_total": 60000.0,
+          "other_total": 0.0,
           "basis": "top 8 recipients"
         },
         "top_recipients": [
           {
-            "recipient_id": "C00844795",
-            "recipient_name": "DEFEND DEMOCRACY NOW PAC",
-            "total": 105000.0,
-            "party": null
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 30000.0,
+            "party": "DEM"
           },
           {
             "recipient_id": "C00000935",
@@ -9417,76 +9454,72 @@
             "party": "DEM"
           },
           {
-            "recipient_id": "C00851790",
-            "recipient_name": "DEREK TRAN FOR CONGRESS",
-            "total": 16000.0,
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00575092",
+            "recipient_name": "FRIENDS OF RAJA FOR CONGRESS",
+            "total": 10000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00607200",
-            "recipient_name": "SUOZZI FOR CONGRESS",
-            "total": 15000.0,
+            "recipient_id": "C00581074",
+            "recipient_name": "DARREN SOTO FOR CONGRESS",
+            "total": 10000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00859660",
-            "recipient_name": "NEW DEMOCRAT MAJORITY",
-            "total": 15000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00787820",
-            "recipient_name": "CHRISTINA BOHANNAN FOR CONGRESS",
-            "total": 11000.0,
+            "recipient_id": "C00503110",
+            "recipient_name": "SCOTT PETERS FOR CONGRESS",
+            "total": 10000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00637215",
-            "recipient_name": "BRITTANY PETTERSEN FOR COLORADO",
-            "total": 10431.25,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00660464",
-            "recipient_name": "CHRIS PAPPAS FOR CONGRESS",
+            "recipient_id": "C00457556",
+            "recipient_name": "QUIGLEY FOR CONGRESS",
             "total": 10000.0,
             "party": "DEM"
           }
         ],
         "funding_by_size": [
           {
-            "label": "$500\u2013$999",
-            "total": 22175.0,
-            "count": 43
+            "label": "$200\u2013$499",
+            "total": 1417351.91,
+            "count": 3921
           },
           {
             "label": "Under $200",
-            "total": 156161.62,
+            "total": 997725.92,
             "count": 0
           },
           {
-            "label": "$1,000\u2013$1,999",
-            "total": 62833.33,
-            "count": 57
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 12666.18,
-            "count": 48
-          },
-          {
             "label": "$2,000+",
-            "total": 860700.0,
-            "count": 210
+            "total": 50000.0,
+            "count": 11
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 15199.98,
+            "count": 13
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 9643.16,
+            "count": 15
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00008748": {
         "committee_id": "C00008748",
         "name": "SEMPRA ENERGY EMPLOYEES POLITICAL ACTION COMMITTEE- FEDERAL",
+        "pac_type": "Corporate",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "SEMPRA",
         "cycle": 2024,
         "receipts": 765001.71,
         "disbursements": 703311.77,
@@ -9574,14 +9607,16 @@
             "total": 740065.47,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00432252": {
         "committee_id": "C00432252",
         "name": "REGIONS FINANCIAL CORPORATION POLITICAL ACTION COMMITTEE",
+        "pac_type": "Corporate",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "REGIONS FINANCIAL CORPORATION",
         "cycle": 2024,
         "receipts": 1166070.81,
         "disbursements": 1130013.84,
@@ -9669,11 +9704,13 @@
             "total": 2000.0,
             "count": 2
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00344234": {
         "committee_id": "C00344234",
         "name": "PAC TO THE FUTURE",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -9764,14 +9801,16 @@
             "total": 150351.0,
             "count": 293
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00797670": {
         "committee_id": "C00797670",
         "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+        "pac_type": "Membership",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
         "cycle": 2024,
         "receipts": 57871196.42,
         "disbursements": 57417825.13,
@@ -9859,14 +9898,113 @@
             "total": 351808.0,
             "count": 679
           }
-        ]
+        ],
+        "outside_spending": null
+      },
+      "C00130773": {
+        "committee_id": "C00130773",
+        "name": "NATIONAL MULTIFAMILY HOUSING COUNCIL AND REAL ESTATE TECHNOLOGY AND TRANSFORMATION CENTER POLITICAL ACTION COMMITTEE (NMHC PAC)",
+        "pac_type": "Trade",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "NATIONAL MULTIFAMILY HOUSING COUNCIL",
+        "cycle": 2024,
+        "receipts": 3940137.67,
+        "disbursements": 4183266.02,
+        "cash_on_hand": 1860892.71,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 340000.0,
+          "rep_total": 310000.0,
+          "other_total": 65000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00000935",
+            "recipient_name": "DCCC",
+            "total": 165000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 165000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 165000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 130000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00568162",
+            "recipient_name": "SCALISE LEADERSHIP FUND",
+            "total": 45000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00771246",
+            "recipient_name": "JOHNSON LEADERSHIP FUND",
+            "total": 20000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00467571",
+            "recipient_name": "ANDY BARR FOR CONGRESS, INC.",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00592154",
+            "recipient_name": "JIMMY PANETTA FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$200\u2013$499",
+            "total": 158567.62,
+            "count": 617
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 813441.0,
+            "count": 732
+          },
+          {
+            "label": "$2,000+",
+            "total": 2460760.0,
+            "count": 669
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 381554.0,
+            "count": 686
+          },
+          {
+            "label": "Under $200",
+            "total": 104615.05,
+            "count": 0
+          }
+        ],
+        "outside_spending": null
       },
       "C00002469": {
         "committee_id": "C00002469",
         "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
+        "pac_type": "Labor",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
         "cycle": 2024,
         "receipts": 4311913.6,
         "disbursements": 3986364.85,
@@ -9954,14 +10092,16 @@
             "total": 252351.0,
             "count": 217
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00012476": {
         "committee_id": "C00012476",
         "name": "UA UNION PLUMBERS & PIPEFITTERS VOTE! PAC (UNITED ASSOCIATION OF JOURNEYMEN AND APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY OF THE UNITED STATES AND CANADA)",
+        "pac_type": "Labor",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "PLUMBERS & STEAMFITTERS LOCAL 22 PAC INC",
         "cycle": 2024,
         "receipts": 10136826.39,
         "disbursements": 9633025.33,
@@ -10029,14 +10169,29 @@
             "total": 6718653.32,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 1062960.0,
+          "support_total": 1062960.0,
+          "oppose_total": 0,
+          "target_count": 1,
+          "top_targets": [
+            {
+              "candidate_id": "P00009423",
+              "candidate_name": "HARRIS, KAMALA",
+              "support_oppose": "S",
+              "total": 1062960.0
+            }
+          ]
+        }
       },
       "C00035006": {
         "committee_id": "C00035006",
         "name": "CHEVRON EMPLOYEES POLITICAL ACTION COMMITTEE - CHEVRON CORPORATION",
+        "pac_type": "Corporate",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "CHEVRON CORPORATION",
         "cycle": 2024,
         "receipts": 1481006.54,
         "disbursements": 1514146.5,
@@ -10124,109 +10279,98 @@
             "total": 434014.73,
             "count": 2082
           }
-        ]
+        ],
+        "outside_spending": null
       },
-      "C00148031": {
-        "committee_id": "C00148031",
-        "name": "CATERPILLAR INC. POLITICAL ACTION COMMITTEE (CATPAC)",
+      "C00473082": {
+        "committee_id": "C00473082",
+        "name": "BOARDWALK GP LLC PUBLIC AFFAIRS COMMITTEE (BOARDWALK PUBLIC AFFAIRS COMMITTEE)",
+        "pac_type": "Corporate",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "BOARDWALK GP LLC",
         "cycle": 2024,
-        "receipts": 1643205.63,
-        "disbursements": 1774694.71,
-        "cash_on_hand": 247945.39,
+        "receipts": 98354.35,
+        "disbursements": 63000.0,
+        "cash_on_hand": 143906.2,
         "lean": {
           "label": "Bipartisan",
-          "dem_total": 50000.0,
-          "rep_total": 30000.0,
-          "other_total": 0.0,
+          "dem_total": 17500.0,
+          "rep_total": 15000.0,
+          "other_total": 5000.0,
           "basis": "top 8 recipients"
         },
         "top_recipients": [
           {
-            "recipient_id": "C00638650",
-            "recipient_name": "HALEY STEVENS FOR CONGRESS",
+            "recipient_id": "C00640045",
+            "recipient_name": "ELIZABETH PANNILL FLETCHER FOR CONGRESS",
             "total": 10000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00373001",
-            "recipient_name": "CITIZENS FOR TURNER",
-            "total": 10000.0,
+            "recipient_id": "C00436386",
+            "recipient_name": "FRIENDS OF JOHN BARRASSO",
+            "total": 5000.0,
             "party": "REP"
           },
           {
-            "recipient_id": "C00458976",
-            "recipient_name": "TERRI SEWELL FOR CONGRESS",
-            "total": 10000.0,
+            "recipient_id": "C00434563",
+            "recipient_name": "MARTIN HEINRICH FOR SENATE",
+            "total": 5000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00657304",
-            "recipient_name": "STANTON FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00632067",
-            "recipient_name": "RON ESTES FOR CONGRESS",
-            "total": 10000.0,
+            "recipient_id": "C00608695",
+            "recipient_name": "MIKE JOHNSON FOR LOUISIANA",
+            "total": 5000.0,
             "party": "REP"
           },
           {
-            "recipient_id": "C00732826",
-            "recipient_name": "STRICKLAND FOR WASHINGTON",
-            "total": 10000.0,
+            "recipient_id": "C00116145",
+            "recipient_name": "INTERSTATE NATURAL GAS ASSOCIATION OF AMERICA POLITICAL ACTION COMMITTEE",
+            "total": 5000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00812388",
+            "recipient_name": "MARY PELTOLA FOR ALASKA",
+            "total": 2500.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00459099",
-            "recipient_name": "DELBENE FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
+            "recipient_id": "C00719294",
+            "recipient_name": "AUGUST PFLUGER FOR CONGRESS",
+            "total": 2500.0,
+            "party": "REP"
           },
           {
-            "recipient_id": "C00770438",
-            "recipient_name": "JAKE ELLZEY FOR CONGRESS",
-            "total": 10000.0,
+            "recipient_id": "C00539825",
+            "recipient_name": "CAPITO FOR WEST VIRGINIA",
+            "total": 2500.0,
             "party": "REP"
           }
         ],
         "funding_by_size": [
           {
-            "label": "$1,000\u2013$1,999",
-            "total": 6429.03,
-            "count": 6
+            "label": "$200\u2013$499",
+            "total": 7984.74,
+            "count": 32
           },
           {
             "label": "Under $200",
-            "total": 895379.92,
+            "total": 51531.51,
             "count": 0
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 48910.48,
-            "count": 79
-          },
-          {
-            "label": "$2,000+",
-            "total": 64500.0,
-            "count": 15
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 627986.2,
-            "count": 2004
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00030718": {
         "committee_id": "C00030718",
         "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "pac_type": "Membership",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF REALTORS",
         "cycle": 2024,
         "receipts": 19775632.67,
         "disbursements": 18162863.24,
@@ -10314,11 +10458,92 @@
             "total": 7519711.36,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 4592689.15,
+          "support_total": 4592689.15,
+          "oppose_total": 0,
+          "target_count": 77,
+          "top_targets": [
+            {
+              "candidate_id": "H0TX35015",
+              "candidate_name": "GONZALES, ERNEST ANTHONY TONY II",
+              "support_oppose": "S",
+              "total": 254890.46
+            },
+            {
+              "candidate_id": "S2TX00312",
+              "candidate_name": "CRUZ, RAFAEL EDWARD  TED",
+              "support_oppose": "S",
+              "total": 229629.0
+            },
+            {
+              "candidate_id": "S6OH00163",
+              "candidate_name": "BROWN, SHERROD",
+              "support_oppose": "S",
+              "total": 222838.3
+            },
+            {
+              "candidate_id": "S6PA00217",
+              "candidate_name": "CASEY, ROBERT P. JR.",
+              "support_oppose": "S",
+              "total": 167125.0
+            },
+            {
+              "candidate_id": "S8FL00273",
+              "candidate_name": "SCOTT, RICK SEN",
+              "support_oppose": "S",
+              "total": 137025.0
+            },
+            {
+              "candidate_id": "S4MI00595",
+              "candidate_name": "ROGERS, MICHAEL J",
+              "support_oppose": "S",
+              "total": 131015.0
+            },
+            {
+              "candidate_id": "H2NY01190",
+              "candidate_name": "NICK, LALOTA",
+              "support_oppose": "S",
+              "total": 127830.0
+            },
+            {
+              "candidate_id": "H2NY04277",
+              "candidate_name": "DESPOSITO, ANTHONY P",
+              "support_oppose": "S",
+              "total": 113810.0
+            },
+            {
+              "candidate_id": "H6NY03247",
+              "candidate_name": "SUOZZI, THOMAS",
+              "support_oppose": "S",
+              "total": 112774.0
+            },
+            {
+              "candidate_id": "H2NY17162",
+              "candidate_name": "LAWLER, MICHAEL VINCENT",
+              "support_oppose": "S",
+              "total": 111945.0
+            },
+            {
+              "candidate_id": "H8NY19223",
+              "candidate_name": "RYAN, PATRICK",
+              "support_oppose": "S",
+              "total": 110458.0
+            },
+            {
+              "candidate_id": "H2NY19127",
+              "candidate_name": "MOLINARO, MARCUS J.",
+              "support_oppose": "S",
+              "total": 107327.0
+            }
+          ]
+        }
       },
       "C00710848": {
         "committee_id": "C00710848",
         "name": "DMFI PAC",
+        "pac_type": "Hybrid PAC",
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10409,14 +10634,130 @@
             "total": 6474787.68,
             "count": 145
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 4153779.1,
+          "support_total": 3006433.71,
+          "oppose_total": 1147345.39,
+          "target_count": 53,
+          "top_targets": [
+            {
+              "candidate_id": "H4NY16087",
+              "candidate_name": "LATIMER, GEORGE",
+              "support_oppose": "S",
+              "total": 914853.56
+            },
+            {
+              "candidate_id": "H4MO01134",
+              "candidate_name": "BELL, WESLEY MR",
+              "support_oppose": "S",
+              "total": 477753.0
+            },
+            {
+              "candidate_id": "H4AZ03109",
+              "candidate_name": "ANSARI, YASSAMIN",
+              "support_oppose": "S",
+              "total": 464943.99
+            },
+            {
+              "candidate_id": "S6PA00217",
+              "candidate_name": "CASEY, ROBERT P. JR.",
+              "support_oppose": "S",
+              "total": 262595.0
+            },
+            {
+              "candidate_id": "P80000722",
+              "candidate_name": "BIDEN, JOSEPH R JR",
+              "support_oppose": "S",
+              "total": 231487.0
+            },
+            {
+              "candidate_id": "P00009423",
+              "candidate_name": "HARRIS, KAMALA",
+              "support_oppose": "S",
+              "total": 186292.0
+            },
+            {
+              "candidate_id": "P80001571",
+              "candidate_name": "TRUMP, DONALD J.",
+              "support_oppose": "O",
+              "total": 172500.0
+            },
+            {
+              "candidate_id": "H4OH13153",
+              "candidate_name": "COUGHLIN, KEVIN",
+              "support_oppose": "O",
+              "total": 167724.0
+            },
+            {
+              "candidate_id": "H4AZ03117",
+              "candidate_name": "TERAN, RAQUEL",
+              "support_oppose": "O",
+              "total": 166540.17
+            },
+            {
+              "candidate_id": "H4VA10204",
+              "candidate_name": "FILLER-CORN, EILEEN",
+              "support_oppose": "S",
+              "total": 150000.0
+            },
+            {
+              "candidate_id": "H4ME02291",
+              "candidate_name": "THERIAULT, AUSTIN LEO",
+              "support_oppose": "O",
+              "total": 149600.0
+            },
+            {
+              "candidate_id": "S8NV00156",
+              "candidate_name": "ROSEN, JACKY",
+              "support_oppose": "S",
+              "total": 102300.0
+            }
+          ]
+        }
+      },
+      "C00675397": {
+        "committee_id": "C00675397",
+        "name": "A STRONGER TEXAS FUND",
+        "pac_type": "Super PAC",
+        "committee_type_full": "Super PAC (Independent Expenditure-Only)",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "cycle": 2024,
+        "receipts": 0.0,
+        "disbursements": 2384.0,
+        "cash_on_hand": 31388.5,
+        "lean": {
+          "label": "Unclassified",
+          "dem_total": 0.0,
+          "rep_total": 0.0,
+          "other_total": 0.0,
+          "basis": "top 0 recipients"
+        },
+        "top_recipients": [],
+        "funding_by_size": [],
+        "outside_spending": {
+          "total": 2384.0,
+          "support_total": 0,
+          "oppose_total": 2384.0,
+          "target_count": 1,
+          "top_targets": [
+            {
+              "candidate_id": "H8TX07140",
+              "candidate_name": "FLETCHER, ELIZABETH",
+              "support_oppose": "O",
+              "total": 2384.0
+            }
+          ]
+        }
       },
       "C00003590": {
         "committee_id": "C00003590",
         "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+        "pac_type": "Labor",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Labor Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "UNITED STEELWORKERS",
         "cycle": 2024,
         "receipts": 2800120.26,
         "disbursements": 1530538.06,
@@ -10494,7 +10835,87 @@
             "total": 2683302.5,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 28771.21,
+          "support_total": 28771.21,
+          "oppose_total": 0,
+          "target_count": 20,
+          "top_targets": [
+            {
+              "candidate_id": "P00009423",
+              "candidate_name": "HARRIS, KAMALA",
+              "support_oppose": "S",
+              "total": 21471.96
+            },
+            {
+              "candidate_id": "H0IN01150",
+              "candidate_name": "MRVAN, FRANK J.",
+              "support_oppose": "S",
+              "total": 3640.0
+            },
+            {
+              "candidate_id": "S6OH00163",
+              "candidate_name": "BROWN, SHERROD",
+              "support_oppose": "S",
+              "total": 2684.5
+            },
+            {
+              "candidate_id": "S6PA00217",
+              "candidate_name": "CASEY, ROBERT P. JR.",
+              "support_oppose": "S",
+              "total": 179.0
+            },
+            {
+              "candidate_id": "H2KY03206",
+              "candidate_name": "MCGARVEY, MORGAN",
+              "support_oppose": "S",
+              "total": 133.5
+            },
+            {
+              "candidate_id": "H2IL13153",
+              "candidate_name": "BUDZINSKI, NIKKI",
+              "support_oppose": "S",
+              "total": 110.0
+            },
+            {
+              "candidate_id": "H2IL17147",
+              "candidate_name": "SORENSEN, ERIC",
+              "support_oppose": "S",
+              "total": 110.0
+            },
+            {
+              "candidate_id": "H8MI08102",
+              "candidate_name": "SLOTKIN, ELISSA",
+              "support_oppose": "S",
+              "total": 88.0
+            },
+            {
+              "candidate_id": "S2WI00219",
+              "candidate_name": "BALDWIN, TAMMY",
+              "support_oppose": "S",
+              "total": 44.0
+            },
+            {
+              "candidate_id": "S4AZ00139",
+              "candidate_name": "GALLEGO, RUBEN",
+              "support_oppose": "S",
+              "total": 44.0
+            },
+            {
+              "candidate_id": "S6MN00267",
+              "candidate_name": "KLOBUCHAR, AMY",
+              "support_oppose": "S",
+              "total": 44.0
+            },
+            {
+              "candidate_id": "P80000722",
+              "candidate_name": "BIDEN, JOSEPH R JR",
+              "support_oppose": "S",
+              "total": 35.25
+            }
+          ]
+        }
       }
     }
   }

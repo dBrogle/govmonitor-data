@@ -43,10 +43,10 @@
   },
   "alignment": {
     "congress": 119,
-    "votes_analyzed": 328,
-    "votes_without_analysis": 124,
+    "votes_analyzed": 339,
+    "votes_without_analysis": 113,
     "truth_score": {
-      "score": 64,
+      "score": 65,
       "topics_compared": 3,
       "fetched_at": "2026-09-04T19:47:51+00:00",
       "note": "How consistently the member votes with what they publicly say, weighted by how much they emphasize each topic on their site (100 = words match votes exactly). Only high-confidence topics count; null if too few are comparable."
@@ -59,7 +59,7 @@
         "raw_alignment": 1.0,
         "numerator": 18.3,
         "denominator": 18.3,
-        "salience": 0.2206,
+        "salience": 0.2178,
         "contributing_signal_count": 25,
         "confidence": "high",
         "minus_one_desc": "Less military spending",
@@ -352,12 +352,12 @@
       {
         "topic_slug": "taxation",
         "topic_name": "Taxation",
-        "alignment": 0.5975,
-        "raw_alignment": 0.6682,
-        "numerator": 5.64,
-        "denominator": 8.44,
-        "salience": 0.1018,
-        "contributing_signal_count": 17,
+        "alignment": 0.6325,
+        "raw_alignment": 0.7002,
+        "numerator": 6.54,
+        "denominator": 9.34,
+        "salience": 0.1111,
+        "contributing_signal_count": 18,
         "confidence": "high",
         "minus_one_desc": "Higher taxes",
         "plus_one_desc": "Lower taxes",
@@ -405,6 +405,17 @@
             "bill_topic_score": 0.9,
             "contributed_to_alignment": true,
             "vote_date": "2025-02-25"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.9,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
           },
           {
             "bill_type": "HR",
@@ -561,12 +572,12 @@
       {
         "topic_slug": "budget_deficit",
         "topic_name": "Budget Deficit",
-        "alignment": -0.5928,
-        "raw_alignment": -0.6119,
-        "numerator": -18.98,
-        "denominator": 31.02,
-        "salience": 0.374,
-        "contributing_signal_count": 44,
+        "alignment": -0.5953,
+        "raw_alignment": -0.6143,
+        "numerator": -19.18,
+        "denominator": 31.22,
+        "salience": 0.3715,
+        "contributing_signal_count": 45,
         "confidence": "high",
         "minus_one_desc": "Accept a larger deficit to fund priorities",
         "plus_one_desc": "Shrink the deficit and balance the budget",
@@ -1035,6 +1046,17 @@
           },
           {
             "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -0.2,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
+          },
+          {
+            "bill_type": "HR",
             "bill_number": "2199",
             "role": "cosponsor",
             "weight": 0.4,
@@ -1065,7 +1087,7 @@
         "raw_alignment": -0.5182,
         "numerator": -3.14,
         "denominator": 6.06,
-        "salience": 0.0731,
+        "salience": 0.0721,
         "contributing_signal_count": 12,
         "confidence": "high",
         "minus_one_desc": "Government action to lower costs and expand coverage",
@@ -1219,7 +1241,7 @@
         "raw_alignment": -1.0,
         "numerator": -0.8,
         "denominator": 0.8,
-        "salience": 0.0096,
+        "salience": 0.0095,
         "contributing_signal_count": 1,
         "confidence": "low",
         "minus_one_desc": "Tighter limits and disclosure for political money",
@@ -1246,7 +1268,7 @@
         "raw_alignment": 0.2548,
         "numerator": 2.68,
         "denominator": 10.52,
-        "salience": 0.1268,
+        "salience": 0.1252,
         "contributing_signal_count": 18,
         "confidence": "high",
         "minus_one_desc": "Protectionist policies and tariffs",
@@ -1460,7 +1482,7 @@
         "raw_alignment": -0.0256,
         "numerator": -0.2,
         "denominator": 7.8,
-        "salience": 0.094,
+        "salience": 0.0928,
         "contributing_signal_count": 11,
         "confidence": "high",
         "minus_one_desc": "More foreign aid spending",
@@ -9176,8 +9198,8 @@
     ],
     "rank": 231,
     "percentile": 47,
-    "ranked_against": 431,
-    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 431 scored House members this member's average ranks above.",
+    "ranked_against": 432,
+    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 432 scored House members this member's average ranks above.",
     "caveats": [
       "Cosponsorship reach is measured over the most recent 50 cosponsorships on file (the Congress.gov per-member list is capped), not a member's full record.",
       "Cross-party support counts only sponsored bills whose cosponsor list was fetched.",
@@ -9188,7 +9210,7 @@
     "fec_id": "H8IA02043",
     "name": "Mariannette Miller-Meeks",
     "cycle": 2024,
-    "fetched_at": "2026-06-07",
+    "fetched_at": "2026-12-19",
     "data_quality_warnings": [],
     "totals": {
       "candidate_id": "H8IA02043",
@@ -9251,23 +9273,51 @@
     ],
     "top_pac_contributions": [
       {
-        "contributor_id": "C00480228",
-        "contributor_name": "CONTINUING AMERICAS STRENGTH AND SECURITY PAC",
-        "total": 75000.0,
+        "contributor_id": "C00351197",
+        "contributor_name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
+        "total": 15000.0,
         "detail": {
-          "committee_id": "C00480228",
-          "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+          "committee_id": "C00351197",
+          "name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": null,
           "connected_organization_name": null,
           "party": null,
-          "state": "LA"
+          "state": "KY"
+        }
+      },
+      {
+        "contributor_id": "C00774497",
+        "contributor_name": "BIPARTISAN CLIMATE FUND",
+        "total": 14959.96,
+        "detail": {
+          "committee_id": "C00774497",
+          "name": "BIPARTISAN CLIMATE FUND",
+          "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+          "organization_type_full": null,
+          "connected_organization_name": null,
+          "party": null,
+          "state": "DC"
+        }
+      },
+      {
+        "contributor_id": "C00255752",
+        "contributor_name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS PAC",
+        "total": 13500.0,
+        "detail": {
+          "committee_id": "C00255752",
+          "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": "Trade Association",
+          "connected_organization_name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+          "party": null,
+          "state": "IL"
         }
       },
       {
         "contributor_id": "C00770263",
         "contributor_name": "MILLER-MEEKS VICTORY FUND",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00770263",
           "name": "MILLER-MEEKS VICTORY FUND",
@@ -9279,9 +9329,65 @@
         }
       },
       {
+        "contributor_id": "C00480228",
+        "contributor_name": "CONTINUING AMERICAS STRENGTH AND SECURITY PAC",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00480228",
+          "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": null,
+          "connected_organization_name": null,
+          "party": null,
+          "state": "LA"
+        }
+      },
+      {
+        "contributor_id": "C00592089",
+        "contributor_name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00592089",
+          "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": null,
+          "connected_organization_name": null,
+          "party": null,
+          "state": "MN"
+        }
+      },
+      {
+        "contributor_id": "C00359539",
+        "contributor_name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION PAC (SKINPAC)",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00359539",
+          "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": "Trade Association",
+          "connected_organization_name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+          "party": null,
+          "state": "DC"
+        }
+      },
+      {
+        "contributor_id": "C00375048",
+        "contributor_name": "CONSUMER TECHNOLOGY ASSOCIATION PAC",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00375048",
+          "name": "CONSUMER TECHNOLOGY ASSOCIATION PAC",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": "Corporation",
+          "connected_organization_name": "CONSUMER TECHNOLOGY ASSOCIATION",
+          "party": null,
+          "state": "VA"
+        }
+      },
+      {
         "contributor_id": "C00000422",
         "contributor_name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
-        "total": 50000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00000422",
           "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
@@ -9293,244 +9399,160 @@
         }
       },
       {
-        "contributor_id": "C00040998",
-        "contributor_name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION PAC",
-        "total": 50000.0,
+        "contributor_id": "C00171504",
+        "contributor_name": "EYEPAC POLITICAL ACTION COMMITTEE FOR AMERICAN SOCIETY OF CATARACT AND REFRACTIVE SURGERY",
+        "total": 10000.0,
         "detail": {
-          "committee_id": "C00040998",
-          "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
-          "party": "UNK",
-          "state": "VA"
-        }
-      },
-      {
-        "contributor_id": "C00698977",
-        "contributor_name": "GOLDFINCH PAC",
-        "total": 50000.0,
-        "detail": {
-          "committee_id": "C00698977",
-          "name": "GOLDFINCH PAC",
-          "committee_type_full": "PAC - Nonqualified",
-          "organization_type_full": null,
-          "connected_organization_name": null,
-          "party": null,
-          "state": "DC"
-        }
-      },
-      {
-        "contributor_id": "C00540146",
-        "contributor_name": "FIRST IN FREEDOM PAC",
-        "total": 50000.0,
-        "detail": {
-          "committee_id": "C00540146",
-          "name": "FIRST IN FREEDOM PAC",
+          "committee_id": "C00171504",
+          "name": "EYEPAC POLITICAL ACTION COMMITTEE FOR AMERICAN SOCIETY OF CATARACT AND REFRACTIVE SURGERY",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": null,
           "connected_organization_name": null,
           "party": null,
-          "state": "GA"
-        }
-      },
-      {
-        "contributor_id": "C00201871",
-        "contributor_name": "NATIONAL PORK PRODUCERS COUNCIL PORK PAC",
-        "total": 50000.0,
-        "detail": {
-          "committee_id": "C00201871",
-          "name": "NATIONAL PORK PRODUCERS COUNCIL PORK PAC",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
-          "party": null,
-          "state": "IA"
-        }
-      },
-      {
-        "contributor_id": "C00789370",
-        "contributor_name": "COHERUS BIOSCIENCES PAC",
-        "total": 30000.0,
-        "detail": {
-          "committee_id": "C00789370",
-          "name": "COHERUS BIOSCIENCES POLITICAL ACTION COMMITTEE",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": "Corporation",
-          "connected_organization_name": null,
-          "party": null,
-          "state": "CA"
-        }
-      },
-      {
-        "contributor_id": "C00489427",
-        "contributor_name": "BLAINE PAC",
-        "total": 25000.0,
-        "detail": {
-          "committee_id": "C00489427",
-          "name": "BUILDING LEADERSHIP AND INSPIRING NEW ENTERPRISE PAC",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": null,
-          "connected_organization_name": null,
-          "party": null,
-          "state": "MO"
-        }
-      },
-      {
-        "contributor_id": "C00822833",
-        "contributor_name": "DEFENDING THE AMERICAN DREAM PAC",
-        "total": 25000.0,
-        "detail": {
-          "committee_id": "C00822833",
-          "name": "DEFENDING THE AMERICAN DREAM PAC",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": null,
-          "connected_organization_name": null,
-          "party": null,
-          "state": "AZ"
+          "state": "TX"
         }
       }
     ],
     "top_individual_contributions": [
       {
+        "contributor_name": "SILVERMAN, JEFFREY",
+        "total": 13200.0,
+        "occupation": "RETIRED",
+        "employer": "RETIRED",
+        "state": "FL"
+      },
+      {
         "contributor_name": "GLEESON, JOHN W",
-        "total": 83000.0,
+        "total": 10000.0,
         "occupation": "CEO",
         "employer": "KLINGER COMPANIES, LLC",
         "state": "IA"
       },
       {
         "contributor_name": "SMITH, DYAN",
-        "total": 83000.0,
+        "total": 10000.0,
         "occupation": "HOMEMAKER",
         "employer": "HOMEMAKER",
         "state": "FL"
       },
       {
+        "contributor_name": "STURGEON, ROBERT",
+        "total": 8300.0,
+        "occupation": "RETIRED",
+        "employer": "RETIRED",
+        "state": "WI"
+      },
+      {
+        "contributor_name": "REIF, KEN",
+        "total": 7800.0,
+        "occupation": "OWNER",
+        "employer": "VALLEY DISTRIBTION CORP",
+        "state": "IA"
+      },
+      {
+        "contributor_name": "POPOLO, JOSEPH VICTOR JR.",
+        "total": 7054.55,
+        "occupation": "CEO",
+        "employer": "CHARLES  POTOMAC CAPITAL",
+        "state": "TX"
+      },
+      {
+        "contributor_name": "ATWAL, EPHRAIM",
+        "total": 6700.0,
+        "occupation": "PHYSICIAN",
+        "employer": "ATWAL EYE CARE",
+        "state": "NY"
+      },
+      {
         "contributor_name": "VANDEWALLE, LOLA L",
-        "total": 66000.0,
+        "total": 6600.0,
         "occupation": "ENTREPRENEUR",
         "employer": "SELF-EMPLOYED",
         "state": "IA"
       },
       {
         "contributor_name": "HOLDEN, RONALD",
-        "total": 66000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "IA"
       },
       {
         "contributor_name": "HOGAN, PATRICK F",
-        "total": 66000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "TX"
       },
       {
-        "contributor_name": "SILVERMAN, JEFFREY",
-        "total": 66000.0,
-        "occupation": "RETIRED",
-        "employer": "RETIRED",
-        "state": "FL"
-      },
-      {
-        "contributor_name": "ATWAL, EPHRAIM",
-        "total": 50000.0,
-        "occupation": "PHYSICIAN",
-        "employer": "ATWAL EYE CARE",
-        "state": "NY"
-      },
-      {
-        "contributor_name": "WINEGARD, RANDY",
-        "total": 33000.0,
-        "occupation": "OWNER",
-        "employer": "WINEGARD CO",
-        "state": "IA"
-      },
-      {
-        "contributor_name": "MURPHY, JOHN",
-        "total": 33000.0,
-        "occupation": "RETIRED",
-        "employer": "RETIRED",
-        "state": "OR"
-      },
-      {
-        "contributor_name": "RANNEY, TIM",
-        "total": 33000.0,
-        "occupation": "CEO",
-        "employer": "RETIRED",
-        "state": "FL"
-      },
-      {
-        "contributor_name": "LEVY, EDWARD C. MR.",
-        "total": 33000.0,
-        "occupation": "CHAIRMAN",
-        "employer": "EDWARD C. LEVY",
-        "state": "MI"
-      },
-      {
         "contributor_name": "MILLERMEEKS, JONATHON",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CONSULTING",
         "employer": "MCKINSEY",
         "state": "IL"
       },
       {
         "contributor_name": "STEFFENS, DAVID A",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "EXECUTIVE",
         "employer": "NORSEMEN TRUCKING INC",
         "state": "IA"
       },
       {
-        "contributor_name": "KOEHN, THOMAS K",
-        "total": 33000.0,
-        "occupation": "BUSINESS OWNER",
-        "employer": "THE WALDINGER CORP",
-        "state": "IA"
-      },
-      {
         "contributor_name": "WILEY, LADD",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "ATTORNEY",
         "employer": "EPIC",
         "state": "WI"
       },
       {
-        "contributor_name": "GIRSKIS, BRIAN B",
-        "total": 33000.0,
-        "occupation": "RETIRED",
-        "employer": "RETIRED",
-        "state": "IA"
-      },
-      {
         "contributor_name": "KUMAR, SHALABH",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "IA"
       },
       {
         "contributor_name": "FAISON, JAY",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "FOUNDER",
         "employer": "CLEARPATH FOUNDATION",
         "state": "NC"
       },
       {
         "contributor_name": "BALLOU, SANDY",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "WI"
       },
       {
         "contributor_name": "WEEKLEY, RICHARD",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "REAL ESTATE DEVELOPER",
         "employer": "SELF EMPLOYED",
         "state": "TX"
+      },
+      {
+        "contributor_name": "GRANIERI, ROBERT",
+        "total": 6600.0,
+        "occupation": "MANAGER",
+        "employer": "JANE STREET",
+        "state": "NY"
+      },
+      {
+        "contributor_name": "EMMET, RICHARD",
+        "total": 6600.0,
+        "occupation": "FINANCE",
+        "employer": "JANE ST. CAPITAL",
+        "state": "NY"
+      },
+      {
+        "contributor_name": "STARK, C. RICHARD JR.",
+        "total": 6600.0,
+        "occupation": "RETIRED",
+        "employer": "RETIRED",
+        "state": "FL"
       }
     ],
     "contributions_by_employer": [
@@ -9589,6 +9611,8 @@
       {
         "committee_id": "C00495028",
         "committee_name": "HMP",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "O",
         "total": 3871005.45,
         "count": 14
@@ -9596,6 +9620,8 @@
       {
         "committee_id": "C00000935",
         "committee_name": "DCCC",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "O",
         "total": 2441720.0,
         "count": 15
@@ -9603,6 +9629,8 @@
       {
         "committee_id": "C00687103",
         "committee_name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 779770.11,
         "count": 35
@@ -9610,6 +9638,8 @@
       {
         "committee_id": "C00831404",
         "committee_name": "WITH HONOR FUND II, INC.",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 548211.0,
         "count": 8
@@ -9617,6 +9647,8 @@
       {
         "committee_id": "C00000422",
         "committee_name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 425000.0,
         "count": 1
@@ -9624,6 +9656,8 @@
       {
         "committee_id": "C00840702",
         "committee_name": "PRO-CHOICE WOMEN",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "O",
         "total": 325000.0,
         "count": 2
@@ -9631,6 +9665,8 @@
       {
         "committee_id": "C00504530",
         "committee_name": "CONGRESSIONAL LEADERSHIP FUND",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 162481.95,
         "count": 8
@@ -9638,6 +9674,8 @@
       {
         "committee_id": "C00798009",
         "committee_name": "HEALTHCARE FREEDOM SUPER PAC",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 110757.12,
         "count": 8
@@ -9645,6 +9683,8 @@
       {
         "committee_id": "C00608943",
         "committee_name": "CLEARPATH ACTION FUND, INC.",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 100779.41,
         "count": 5
@@ -9652,6 +9692,8 @@
       {
         "committee_id": "C00891135",
         "committee_name": "SAVE WESTERN CULTURE",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "O",
         "total": 47203.41,
         "count": 3
@@ -9659,6 +9701,8 @@
       {
         "committee_id": "C90013897",
         "committee_name": "IOWA CITIZENS FOR COMMUNITY IMPROVEMENT ACTION FUND",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "O",
         "total": 20121.0,
         "count": 3
@@ -9666,6 +9710,8 @@
       {
         "committee_id": "C00825885",
         "committee_name": "PATRIOTS FOR A BRIGHTER AMERICA",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 18980.0,
         "count": 1
@@ -9673,6 +9719,8 @@
       {
         "committee_id": "C00570226",
         "committee_name": "SEAL PAC SUPPORTING ELECTING AMERICAN LEADERS PAC",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 12000.0,
         "count": 1
@@ -9680,6 +9728,8 @@
       {
         "committee_id": "C00030718",
         "committee_name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 11398.0,
         "count": 2
@@ -9687,6 +9737,8 @@
       {
         "committee_id": "C00865352",
         "committee_name": "NEW LEADERS 2024",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 4403.7,
         "count": 1
@@ -9694,6 +9746,8 @@
       {
         "committee_id": "C00509893",
         "committee_name": "NATIONAL RIGHT TO LIFE VICTORY FUND",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 236.55,
         "count": 1
@@ -9701,6 +9755,8 @@
       {
         "committee_id": "C00236489",
         "committee_name": "KOCH, INC. POLITICAL ACTION COMMITTEE (KOCHPAC)",
+        "candidate_id": "H8IA02043",
+        "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
         "support_oppose_indicator": "S",
         "total": 2.5,
         "count": 1
@@ -9715,14 +9771,32 @@
       }
     ],
     "committee_details": {
-      "C00480228": {
-        "committee_id": "C00480228",
-        "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+      "C00351197": {
+        "committee_id": "C00351197",
+        "name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
         "party": null,
-        "state": "LA"
+        "state": "KY"
+      },
+      "C00774497": {
+        "committee_id": "C00774497",
+        "name": "BIPARTISAN CLIMATE FUND",
+        "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "party": null,
+        "state": "DC"
+      },
+      "C00255752": {
+        "committee_id": "C00255752",
+        "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+        "party": null,
+        "state": "IL"
       },
       "C00770263": {
         "committee_id": "C00770263",
@@ -9733,6 +9807,42 @@
         "party": null,
         "state": "WI"
       },
+      "C00480228": {
+        "committee_id": "C00480228",
+        "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "party": null,
+        "state": "LA"
+      },
+      "C00592089": {
+        "committee_id": "C00592089",
+        "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "party": null,
+        "state": "MN"
+      },
+      "C00359539": {
+        "committee_id": "C00359539",
+        "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+        "party": null,
+        "state": "DC"
+      },
+      "C00375048": {
+        "committee_id": "C00375048",
+        "name": "CONSUMER TECHNOLOGY ASSOCIATION PAC",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Corporation",
+        "connected_organization_name": "CONSUMER TECHNOLOGY ASSOCIATION",
+        "party": null,
+        "state": "VA"
+      },
       "C00000422": {
         "committee_id": "C00000422",
         "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
@@ -9742,68 +9852,14 @@
         "party": null,
         "state": "DC"
       },
-      "C00040998": {
-        "committee_id": "C00040998",
-        "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "party": "UNK",
-        "state": "VA"
-      },
-      "C00698977": {
-        "committee_id": "C00698977",
-        "name": "GOLDFINCH PAC",
-        "committee_type_full": "PAC - Nonqualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
-        "party": null,
-        "state": "DC"
-      },
-      "C00540146": {
-        "committee_id": "C00540146",
-        "name": "FIRST IN FREEDOM PAC",
+      "C00171504": {
+        "committee_id": "C00171504",
+        "name": "EYEPAC POLITICAL ACTION COMMITTEE FOR AMERICAN SOCIETY OF CATARACT AND REFRACTIVE SURGERY",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
         "party": null,
-        "state": "GA"
-      },
-      "C00201871": {
-        "committee_id": "C00201871",
-        "name": "NATIONAL PORK PRODUCERS COUNCIL PORK PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "party": null,
-        "state": "IA"
-      },
-      "C00789370": {
-        "committee_id": "C00789370",
-        "name": "COHERUS BIOSCIENCES POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Corporation",
-        "connected_organization_name": null,
-        "party": null,
-        "state": "CA"
-      },
-      "C00489427": {
-        "committee_id": "C00489427",
-        "name": "BUILDING LEADERSHIP AND INSPIRING NEW ENTERPRISE PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
-        "party": null,
-        "state": "MO"
-      },
-      "C00822833": {
-        "committee_id": "C00822833",
-        "name": "DEFENDING THE AMERICAN DREAM PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
-        "party": null,
-        "state": "AZ"
+        "state": "TX"
       },
       "C00495028": {
         "committee_id": "C00495028",
@@ -9888,9 +9944,363 @@
       }
     },
     "pac_profiles": {
+      "C00351197": {
+        "committee_id": "C00351197",
+        "name": "AMERICAN SOCIETY OF INTERVENTIONAL PAIN PHYSICIAN PAC",
+        "pac_type": "PAC",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "cycle": 2024,
+        "receipts": 128677.32,
+        "disbursements": 65056.57,
+        "cash_on_hand": 369718.65,
+        "lean": {
+          "label": "Republican",
+          "dem_total": 0.0,
+          "rep_total": 50000.0,
+          "other_total": 15000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00558825",
+            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00376939",
+            "recipient_name": "MARSHA FOR SENATE",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00588764",
+            "recipient_name": "COMER FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00468256",
+            "recipient_name": "BUCSHON FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00650853",
+            "recipient_name": "CREATING OPPORTUNITIES, MARKETS AND ENTHUSIASM IN RURAL KENTUCKY PAC",
+            "total": 10000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00523381",
+            "recipient_name": "HEARTDOCPAC",
+            "total": 5000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00483487",
+            "recipient_name": "BRINGING REPUBLICAN EXCELLENCE TO TOWN PAC",
+            "total": 5000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00663914",
+            "recipient_name": "DEBBIE LESKO FOR CONGRESS",
+            "total": 5000.0,
+            "party": "REP"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 15000.0,
+            "count": 14
+          },
+          {
+            "label": "$2,000+",
+            "total": 3297.17,
+            "count": 16
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 10610.04,
+            "count": 27
+          },
+          {
+            "label": "Under $200",
+            "total": 1851.19,
+            "count": 0
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 2500.0,
+            "count": 5
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00774497": {
+        "committee_id": "C00774497",
+        "name": "BIPARTISAN CLIMATE FUND",
+        "pac_type": "Hybrid PAC",
+        "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "cycle": 2024,
+        "receipts": 197560.5,
+        "disbursements": 209997.66,
+        "cash_on_hand": 39171.13,
+        "lean": {
+          "label": "Leans Republican",
+          "dem_total": 13000.0,
+          "rep_total": 67000.0,
+          "other_total": 35000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00608943",
+            "recipient_name": "CLEARPATH ACTION FUND, INC.",
+            "total": 25000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00558825",
+            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
+            "total": 18000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00647339",
+            "recipient_name": "JOHN CURTIS FOR UTAH",
+            "total": 17500.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00634253",
+            "recipient_name": "MIKE LEVIN FOR CONGRESS",
+            "total": 13000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00607416",
+            "recipient_name": "BRIAN FITZPATRICK FOR ALL OF US",
+            "total": 12000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00409730",
+            "recipient_name": "NEW DEMOCRAT COALITION ACTION FUND",
+            "total": 10000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00558486",
+            "recipient_name": "GARRET GRAVES FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00729954",
+            "recipient_name": "GARBARINO FOR CONGRESS",
+            "total": 9500.0,
+            "party": "REP"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$200\u2013$499",
+            "total": 287.7,
+            "count": 1
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 959.7,
+            "count": 1
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 6439.7,
+            "count": 6
+          },
+          {
+            "label": "Under $200",
+            "total": 2354.0,
+            "count": 0
+          },
+          {
+            "label": "$2,000+",
+            "total": 156599.48,
+            "count": 23
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00255752": {
+        "committee_id": "C00255752",
+        "name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS POLITICAL ACTION COMMITTEE (ASA PAC)",
+        "pac_type": "Trade",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "AMERICAN SOCIETY OF ANESTHESIOLOGISTS",
+        "cycle": 2024,
+        "receipts": 3882490.52,
+        "disbursements": 4051611.19,
+        "cash_on_hand": 459834.74,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 271000.0,
+          "rep_total": 140000.0,
+          "other_total": 825000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00495028",
+            "recipient_name": "HMP",
+            "total": 300000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00000935",
+            "recipient_name": "DCCC",
+            "total": 151000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00540203",
+            "recipient_name": "DEFENDING MAIN STREET SUPERPAC INC.",
+            "total": 150000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00844530",
+            "recipient_name": "ROLLING SEA ACTION FUND",
+            "total": 150000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 140000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00484642",
+            "recipient_name": "SMP",
+            "total": 125000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 120000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00798009",
+            "recipient_name": "HEALTHCARE FREEDOM SUPER PAC",
+            "total": 100000.0,
+            "party": null
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$500\u2013$999",
+            "total": 941889.08,
+            "count": 1877
+          },
+          {
+            "label": "Under $200",
+            "total": 1583862.77,
+            "count": 0
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 822990.0,
+            "count": 811
+          },
+          {
+            "label": "$2,000+",
+            "total": 89500.0,
+            "count": 26
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 310948.67,
+            "count": 1214
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00770263": {
+        "committee_id": "C00770263",
+        "name": "MILLER-MEEKS VICTORY FUND",
+        "pac_type": "PAC",
+        "committee_type_full": "PAC - Nonqualified",
+        "organization_type_full": null,
+        "connected_organization_name": null,
+        "cycle": 2024,
+        "receipts": 351123.89,
+        "disbursements": 345273.89,
+        "cash_on_hand": 5850.0,
+        "lean": {
+          "label": "Republican",
+          "dem_total": 0.0,
+          "rep_total": 227793.15,
+          "other_total": 96752.54,
+          "basis": "top 3 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00558825",
+            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
+            "total": 150628.23,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00770255",
+            "recipient_name": "SIX PAC",
+            "total": 96752.54,
+            "party": null
+          },
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 77164.92,
+            "party": "REP"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$500\u2013$999",
+            "total": 1500.0,
+            "count": 3
+          },
+          {
+            "label": "$2,000+",
+            "total": 335700.0,
+            "count": 38
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 6400.0,
+            "count": 6
+          },
+          {
+            "label": "Under $200",
+            "total": 100.0,
+            "count": 0
+          }
+        ],
+        "outside_spending": null
+      },
       "C00480228": {
         "committee_id": "C00480228",
         "name": "CONTINUING AMERICA'S STRENGTH AND SECURITY PAC",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -9976,71 +10386,304 @@
             "total": 11104.7,
             "count": 16
           }
-        ]
+        ],
+        "outside_spending": null
       },
-      "C00770263": {
-        "committee_id": "C00770263",
-        "name": "MILLER-MEEKS VICTORY FUND",
-        "committee_type_full": "PAC - Nonqualified",
+      "C00592089": {
+        "committee_id": "C00592089",
+        "name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
+        "pac_type": "PAC",
+        "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
         "cycle": 2024,
-        "receipts": 351123.89,
-        "disbursements": 345273.89,
-        "cash_on_hand": 5850.0,
+        "receipts": 2079972.53,
+        "disbursements": 1961814.67,
+        "cash_on_hand": 236789.92,
         "lean": {
           "label": "Republican",
           "dem_total": 0.0,
-          "rep_total": 227793.15,
-          "other_total": 96752.54,
-          "basis": "top 3 recipients"
+          "rep_total": 190000.0,
+          "other_total": 0.0,
+          "basis": "top 8 recipients"
         },
         "top_recipients": [
           {
-            "recipient_id": "C00558825",
-            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
-            "total": 150628.23,
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 95000.0,
             "party": "REP"
           },
           {
-            "recipient_id": "C00770255",
-            "recipient_name": "SIX PAC",
-            "total": 96752.54,
-            "party": null
+            "recipient_id": "C00842765",
+            "recipient_name": "CELESTE FOR CONGRESS",
+            "total": 20000.0,
+            "party": "REP"
           },
           {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 77164.92,
+            "recipient_id": "C00875518",
+            "recipient_name": "TONY WIED FOR CONGRESS",
+            "total": 20000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00872473",
+            "recipient_name": "BRIAN JACK FOR CONGRESS",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00809426",
+            "recipient_name": "DESPOSITO FOR NEW YORK",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00863829",
+            "recipient_name": "MERRIN FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00865592",
+            "recipient_name": "JEFF CRANK FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00850404",
+            "recipient_name": "MARK HARRIS FOR CONGRESS",
+            "total": 10000.0,
             "party": "REP"
           }
         ],
         "funding_by_size": [
           {
-            "label": "$500\u2013$999",
-            "total": 1500.0,
-            "count": 3
-          },
-          {
             "label": "$2,000+",
-            "total": 335700.0,
-            "count": 38
+            "total": 1443045.04,
+            "count": 314
           },
           {
-            "label": "$1,000\u2013$1,999",
-            "total": 6400.0,
-            "count": 6
+            "label": "$500\u2013$999",
+            "total": 14588.47,
+            "count": 21
           },
           {
             "label": "Under $200",
-            "total": 100.0,
+            "total": 35507.04,
+            "count": 0
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 5684.55,
+            "count": 23
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 59742.0,
+            "count": 41
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00359539": {
+        "committee_id": "C00359539",
+        "name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION POLITICAL ACTION COMMITTEE (SKINPAC)",
+        "pac_type": "Trade",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "AMERICAN ACADEMY OF DERMATOLOGY ASSOCIATION",
+        "cycle": 2024,
+        "receipts": 2046801.0,
+        "disbursements": 2046513.68,
+        "cash_on_hand": 448312.33,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 110000.0,
+          "rep_total": 90000.0,
+          "other_total": 50000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 60000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00000935",
+            "recipient_name": "DCCC",
+            "total": 60000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 30000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00737411",
+            "recipient_name": "THE GOVERNING MAJORITY FUND",
+            "total": 25000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00495028",
+            "recipient_name": "HMP",
+            "total": 25000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00226522",
+            "recipient_name": "RICHARD E NEAL FOR CONGRESS COMMITTEE",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00510461",
+            "recipient_name": "PETE AGUILAR FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 522447.04,
+            "count": 500
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 177116.25,
+            "count": 661
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 231340.08,
+            "count": 445
+          },
+          {
+            "label": "$2,000+",
+            "total": 1064259.53,
+            "count": 266
+          },
+          {
+            "label": "Under $200",
+            "total": 49138.1,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": null
+      },
+      "C00375048": {
+        "committee_id": "C00375048",
+        "name": "CONSUMER TECHNOLOGY ASSOCIATION PAC",
+        "pac_type": "Corporate",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Corporation",
+        "connected_organization_name": "CONSUMER TECHNOLOGY ASSOCIATION",
+        "cycle": 2024,
+        "receipts": 423984.49,
+        "disbursements": 561036.82,
+        "cash_on_hand": 36018.14,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 30000.0,
+          "rep_total": 75000.0,
+          "other_total": 20000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00647339",
+            "recipient_name": "JOHN CURTIS FOR UTAH",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00843391",
+            "recipient_name": "LISA BLUNT ROCHESTER FOR SENATE",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00399196",
+            "recipient_name": "BUILDING RELATIONSHIPS IN DIVERSE GEOGRAPHIC ENVIRONMENTS PAC",
+            "total": 10000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00696591",
+            "recipient_name": "ACROSS THE AISLE PAC",
+            "total": 10000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00430991",
+            "recipient_name": "FRIENDS FOR GREGORY MEEKS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00668228",
+            "recipient_name": "NEVADANS FOR STEVEN HORSFORD",
+            "total": 10000.0,
+            "party": "DEM"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$2,000+",
+            "total": 201252.0,
+            "count": 50
+          },
+          {
+            "label": "Under $200",
+            "total": 33514.88,
+            "count": 0
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 39834.0,
+            "count": 118
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 22556.0,
+            "count": 41
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 78110.98,
+            "count": 73
+          }
+        ],
+        "outside_spending": null
       },
       "C00000422": {
         "committee_id": "C00000422",
         "name": "AMERICAN MEDICAL ASSOCIATION POLITICAL ACTION COMMITTEE",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10131,607 +10774,129 @@
             "total": 273121.83,
             "count": 1219
           }
-        ]
-      },
-      "C00040998": {
-        "committee_id": "C00040998",
-        "name": "NATIONAL AUTOMOBILE DEALERS ASSOCIATION POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 5583435.29,
-        "disbursements": 5082458.1,
-        "cash_on_hand": 6191072.73,
-        "lean": {
-          "label": "Leans Republican",
-          "dem_total": 30000.0,
-          "rep_total": 230000.0,
-          "other_total": 60000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00002931",
-            "recipient_name": null,
-            "total": 90000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00091009",
-            "recipient_name": null,
-            "total": 60000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00456178",
-            "recipient_name": null,
-            "total": 60000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00347864",
-            "recipient_name": null,
-            "total": 30000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00027466",
-            "recipient_name": "NRSC",
-            "total": 30000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00842765",
-            "recipient_name": "CELESTE FOR CONGRESS",
-            "total": 20000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00706614",
-            "recipient_name": "TONY GONZALES FOR CONGRESS",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00738872",
-            "recipient_name": "BLAKE MOORE FOR CONGRESS",
-            "total": 15000.0,
-            "party": "REP"
-          }
         ],
-        "funding_by_size": [
-          {
-            "label": "Under $200",
-            "total": 18427.36,
-            "count": 0
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 516700.0,
-            "count": 948
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 105745.0,
-            "count": 410
-          },
-          {
-            "label": "$2,000+",
-            "total": 3927291.03,
-            "count": 1623
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 533287.17,
-            "count": 510
-          }
-        ]
+        "outside_spending": {
+          "total": 835000.0,
+          "support_total": 835000.0,
+          "oppose_total": 0,
+          "target_count": 2,
+          "top_targets": [
+            {
+              "candidate_id": "H8IA02043",
+              "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
+              "support_oppose": "S",
+              "total": 425000.0
+            },
+            {
+              "candidate_id": "H2CO08020",
+              "candidate_name": "CARAVEO, YADIRA",
+              "support_oppose": "S",
+              "total": 410000.0
+            }
+          ]
+        }
       },
-      "C00698977": {
-        "committee_id": "C00698977",
-        "name": "GOLDFINCH PAC",
-        "committee_type_full": "PAC - Nonqualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 38400.32,
-        "disbursements": 40635.27,
-        "cash_on_hand": 11116.05,
-        "lean": {
-          "label": "Republican",
-          "dem_total": 0.0,
-          "rep_total": 34500.0,
-          "other_total": 0.0,
-          "basis": "top 4 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00784389",
-            "recipient_name": "IOWANS FOR ZACH NUNN",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00706267",
-            "recipient_name": "ASHLEY HINSON FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00558825",
-            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00693663",
-            "recipient_name": "FEENSTRA FOR CONGRESS",
-            "total": 4500.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$2,000+",
-            "total": 20000.0,
-            "count": 4
-          }
-        ]
-      },
-      "C00540146": {
-        "committee_id": "C00540146",
-        "name": "FIRST IN FREEDOM PAC",
+      "C00171504": {
+        "committee_id": "C00171504",
+        "name": "EYEPAC POLITICAL ACTION COMMITTEE FOR AMERICAN SOCIETY OF CATARACT AND REFRACTIVE SURGERY",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
         "cycle": 2024,
-        "receipts": 1132835.57,
-        "disbursements": 947403.55,
-        "cash_on_hand": 301271.0,
-        "lean": {
-          "label": "Republican",
-          "dem_total": 0.0,
-          "rep_total": 95000.0,
-          "other_total": 10000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00842765",
-            "recipient_name": "CELESTE FOR CONGRESS",
-            "total": 20000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00863829",
-            "recipient_name": "MERRIN FOR CONGRESS",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00852061",
-            "recipient_name": "THERIAULT FOR CONGRESS",
-            "total": 12500.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00845826",
-            "recipient_name": "KEVIN LINCOLN FOR CONGRESS",
-            "total": 12500.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00327189",
-            "recipient_name": "VALUE IN ELECTING WOMEN POLITICAL ACTION COMMITTEE",
-            "total": 10000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00809426",
-            "recipient_name": "DESPOSITO FOR NEW YORK",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00852889",
-            "recipient_name": "ESPOSITO FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 29900.0,
-            "count": 25
-          },
-          {
-            "label": "Under $200",
-            "total": 0.01,
-            "count": 0
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 5800.0,
-            "count": 11
-          },
-          {
-            "label": "$2,000+",
-            "total": 393400.0,
-            "count": 98
-          }
-        ]
-      },
-      "C00201871": {
-        "committee_id": "C00201871",
-        "name": "NATIONAL PORK PRODUCERS COUNCIL PORK PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 662902.29,
-        "disbursements": 617891.36,
-        "cash_on_hand": 708625.73,
+        "receipts": 243061.01,
+        "disbursements": 99705.56,
+        "cash_on_hand": 392293.28,
         "lean": {
           "label": "Bipartisan",
-          "dem_total": 30000.0,
-          "rep_total": 65000.0,
-          "other_total": 20000.0,
+          "dem_total": 22500.0,
+          "rep_total": 20000.0,
+          "other_total": 15000.0,
           "basis": "top 8 recipients"
         },
         "top_recipients": [
           {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 40000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00027466",
-            "recipient_name": "NRSC",
+            "recipient_id": "C00558825",
+            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
             "total": 15000.0,
             "party": "REP"
           },
           {
-            "recipient_id": "C00575209",
-            "recipient_name": "ANGIE CRAIG FOR CONGRESS",
+            "recipient_id": "C00264697",
+            "recipient_name": "FRIENDS OF SHERROD BROWN",
             "total": 10000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00365536",
-            "recipient_name": "CHC BOLD PAC",
+            "recipient_id": "C00528414",
+            "recipient_name": "HEALTHCARE FREEDOM FUND",
             "total": 10000.0,
             "party": null
           },
           {
-            "recipient_id": "C00693663",
-            "recipient_name": "FEENSTRA FOR CONGRESS",
-            "total": 10000.0,
+            "recipient_id": "C00503052",
+            "recipient_name": "JEFFRIES FOR CONGRESS",
+            "total": 5000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00639229",
+            "recipient_name": "AMERICAN REVIVAL PAC",
+            "total": 5000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00496075",
+            "recipient_name": "RAND PAUL FOR US SENATE",
+            "total": 5000.0,
             "party": "REP"
           },
           {
-            "recipient_id": "C00795211",
-            "recipient_name": "DON DAVIS FOR NC",
-            "total": 10000.0,
+            "recipient_id": "C00226928",
+            "recipient_name": "PALLONE FOR CONGRESS",
+            "total": 5000.0,
             "party": "DEM"
           },
           {
-            "recipient_id": "C00592089",
-            "recipient_name": "ELECTING MAJORITY MAKING EFFECTIVE REPUBLICANS PAC",
-            "total": 10000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00391029",
-            "recipient_name": "JIM COSTA FOR CONGRESS",
-            "total": 10000.0,
+            "recipient_id": "C00431056",
+            "recipient_name": "BOB CASEY FOR SENATE INC",
+            "total": 2500.0,
             "party": "DEM"
           }
         ],
         "funding_by_size": [
           {
-            "label": "$1,000\u2013$1,999",
-            "total": 83970.0,
-            "count": 68
-          },
-          {
             "label": "$2,000+",
-            "total": 463098.0,
-            "count": 117
+            "total": 126000.0,
+            "count": 37
           },
           {
             "label": "Under $200",
-            "total": 22355.0,
+            "total": 22485.6,
             "count": 0
           },
           {
-            "label": "$200\u2013$499",
-            "total": 24573.0,
-            "count": 78
-          },
-          {
             "label": "$500\u2013$999",
-            "total": 35319.53,
-            "count": 55
-          }
-        ]
-      },
-      "C00789370": {
-        "committee_id": "C00789370",
-        "name": "COHERUS BIOSCIENCES POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Corporation",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 111384.04,
-        "disbursements": 100517.53,
-        "cash_on_hand": 51711.19,
-        "lean": {
-          "label": "Leans Republican",
-          "dem_total": 5000.0,
-          "rep_total": 28500.0,
-          "other_total": 10000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00558825",
-            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
-            "total": 7000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00577999",
-            "recipient_name": "BANKS FOR SENATE",
-            "total": 6500.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00409730",
-            "recipient_name": "NEW DEMOCRAT COALITION ACTION FUND",
-            "total": 5000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00443218",
-            "recipient_name": "WICKER FOR SENATE",
-            "total": 5000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00305318",
-            "recipient_name": "BLUE DOG POLITICAL ACTION COMMITTEE",
-            "total": 5000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00795005",
-            "recipient_name": "KEVIN MULLIN FOR CONGRESS",
-            "total": 5000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00541862",
-            "recipient_name": "JASON SMITH FOR CONGRESS",
-            "total": 5000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00435974",
-            "recipient_name": "ANDY HARRIS FOR CONGRESS",
-            "total": 5000.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$2,000+",
-            "total": 3000.0,
-            "count": 1
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 11048.17,
-            "count": 52
-          },
-          {
-            "label": "Under $200",
-            "total": 97335.87,
-            "count": 0
-          }
-        ]
-      },
-      "C00489427": {
-        "committee_id": "C00489427",
-        "name": "BUILDING LEADERSHIP AND INSPIRING NEW ENTERPRISE PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 378250.0,
-        "disbursements": 371971.44,
-        "cash_on_hand": 50931.95,
-        "lean": {
-          "label": "Republican",
-          "dem_total": 0.0,
-          "rep_total": 71500.0,
-          "other_total": 0.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00546499",
-            "recipient_name": "MIKE BOST FOR CONGRESS COMMITTEE",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00665638",
-            "recipient_name": "YOUNG KIM FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00677286",
-            "recipient_name": "STEIL FOR WISCONSIN, INC.",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00871509",
-            "recipient_name": "SCHAEFER FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00558825",
-            "recipient_name": "MILLER-MEEKS FOR CONGRESS",
-            "total": 9000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00815415",
-            "recipient_name": "LAWLER FOR CONGRESS, INC.",
-            "total": 8000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00697789",
-            "recipient_name": "JERRY CARL FOR CONGRESS",
-            "total": 7500.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00742007",
-            "recipient_name": "VAN ORDEN FOR CONGRESS",
-            "total": 7000.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$500\u2013$999",
-            "total": 1000.0,
-            "count": 2
+            "total": 39500.0,
+            "count": 79
           },
           {
             "label": "$1,000\u2013$1,999",
-            "total": 16000.0,
-            "count": 11
+            "total": 42000.0,
+            "count": 42
           },
           {
             "label": "$200\u2013$499",
-            "total": 500.0,
-            "count": 2
-          },
-          {
-            "label": "$2,000+",
-            "total": 25000.0,
-            "count": 7
-          }
-        ]
-      },
-      "C00822833": {
-        "committee_id": "C00822833",
-        "name": "DEFENDING THE AMERICAN DREAM PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": null,
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 404759.4,
-        "disbursements": 317067.4,
-        "cash_on_hand": 103921.11,
-        "lean": {
-          "label": "Republican",
-          "dem_total": 0.0,
-          "rep_total": 79100.0,
-          "other_total": 0.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00706614",
-            "recipient_name": "TONY GONZALES FOR CONGRESS",
-            "total": 10800.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00798322",
-            "recipient_name": "SCOTT BAUGH FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00815415",
-            "recipient_name": "LAWLER FOR CONGRESS, INC.",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00806018",
-            "recipient_name": "LALOTA FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00499392",
-            "recipient_name": "VALADAO FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00701102",
-            "recipient_name": "MIKE GARCIA FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00703058",
-            "recipient_name": "KEAN FOR CONGRESS INC",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00677286",
-            "recipient_name": "STEIL FOR WISCONSIN, INC.",
-            "total": 8300.0,
-            "party": "REP"
+            "total": 10249.0,
+            "count": 34
           }
         ],
-        "funding_by_size": [
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 22400.0,
-            "count": 16
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 700.0,
-            "count": 2
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 500.0,
-            "count": 1
-          },
-          {
-            "label": "$2,000+",
-            "total": 350100.0,
-            "count": 78
-          }
-        ]
+        "outside_spending": null
       },
       "C00495028": {
         "committee_id": "C00495028",
         "name": "HMP",
+        "pac_type": "Hybrid PAC",
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10822,11 +10987,92 @@
             "total": 612736.25,
             "count": 1191
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 195827850.83,
+          "support_total": 17542942.81,
+          "oppose_total": 178284908.02,
+          "target_count": 79,
+          "top_targets": [
+            {
+              "candidate_id": "H4ME02291",
+              "candidate_name": "THERIAULT, AUSTIN LEO",
+              "support_oppose": "O",
+              "total": 8890990.63
+            },
+            {
+              "candidate_id": "H2MI07123",
+              "candidate_name": "BARRETT, THOMAS MORE",
+              "support_oppose": "O",
+              "total": 7713189.5
+            },
+            {
+              "candidate_id": "H4NC01137",
+              "candidate_name": "BUCKHOUT, LAURIE",
+              "support_oppose": "O",
+              "total": 7525390.19
+            },
+            {
+              "candidate_id": "H6CA48245",
+              "candidate_name": "BAUGH, SCOTT",
+              "support_oppose": "O",
+              "total": 7437288.49
+            },
+            {
+              "candidate_id": "H2CA13131",
+              "candidate_name": "DUARTE, JOHN",
+              "support_oppose": "O",
+              "total": 6825205.32
+            },
+            {
+              "candidate_id": "H8PA15195",
+              "candidate_name": "MACKENZIE, RYAN EDWARD",
+              "support_oppose": "O",
+              "total": 6779140.38
+            },
+            {
+              "candidate_id": "H2NY04277",
+              "candidate_name": "DESPOSITO, ANTHONY P",
+              "support_oppose": "O",
+              "total": 6710608.9
+            },
+            {
+              "candidate_id": "H0CA25105",
+              "candidate_name": "GARCIA, MICHAEL",
+              "support_oppose": "O",
+              "total": 6514501.65
+            },
+            {
+              "candidate_id": "H0CA48198",
+              "candidate_name": "STEEL, MICHELLE",
+              "support_oppose": "O",
+              "total": 6421846.48
+            },
+            {
+              "candidate_id": "H4PA08124",
+              "candidate_name": "BRESNAHAN, ROB",
+              "support_oppose": "O",
+              "total": 6261305.03
+            },
+            {
+              "candidate_id": "H2MI10150",
+              "candidate_name": "JAMES, JOHN",
+              "support_oppose": "O",
+              "total": 6207283.49
+            },
+            {
+              "candidate_id": "H4NY03283",
+              "candidate_name": "PILIP, MAZI MELESA",
+              "support_oppose": "O",
+              "total": 5990859.34
+            }
+          ]
+        }
       },
       "C00000935": {
         "committee_id": "C00000935",
         "name": "DCCC",
+        "pac_type": "Party",
         "committee_type_full": "Party - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10917,11 +11163,92 @@
             "total": 9568596.48,
             "count": 18550
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 74047812.3,
+          "support_total": 4579581.96,
+          "oppose_total": 69468230.34,
+          "target_count": 42,
+          "top_targets": [
+            {
+              "candidate_id": "H2CA13131",
+              "candidate_name": "DUARTE, JOHN",
+              "support_oppose": "O",
+              "total": 4869489.01
+            },
+            {
+              "candidate_id": "H4AZ06045",
+              "candidate_name": "SCHWEIKERT, DAVID S.",
+              "support_oppose": "O",
+              "total": 4142891.96
+            },
+            {
+              "candidate_id": "H2WA03100",
+              "candidate_name": "KENT, JOSEPH",
+              "support_oppose": "O",
+              "total": 3830702.0
+            },
+            {
+              "candidate_id": "H4NY03283",
+              "candidate_name": "PILIP, MAZI MELESA",
+              "support_oppose": "O",
+              "total": 3303126.9
+            },
+            {
+              "candidate_id": "H8NM02156",
+              "candidate_name": "HERRELL, STELLA YVETTE",
+              "support_oppose": "O",
+              "total": 3245859.1
+            },
+            {
+              "candidate_id": "H2NY19127",
+              "candidate_name": "MOLINARO, MARCUS J.",
+              "support_oppose": "O",
+              "total": 3237195.95
+            },
+            {
+              "candidate_id": "H4OH09169",
+              "candidate_name": "MERRIN, DEREK",
+              "support_oppose": "O",
+              "total": 3187371.61
+            },
+            {
+              "candidate_id": "H2NY04277",
+              "candidate_name": "DESPOSITO, ANTHONY P",
+              "support_oppose": "O",
+              "total": 3108981.1
+            },
+            {
+              "candidate_id": "H0CA48198",
+              "candidate_name": "STEEL, MICHELLE",
+              "support_oppose": "O",
+              "total": 3004601.36
+            },
+            {
+              "candidate_id": "H4PA08124",
+              "candidate_name": "BRESNAHAN, ROB",
+              "support_oppose": "O",
+              "total": 2885254.17
+            },
+            {
+              "candidate_id": "H2MI07123",
+              "candidate_name": "BARRETT, THOMAS MORE",
+              "support_oppose": "O",
+              "total": 2752915.01
+            },
+            {
+              "candidate_id": "H4NC01137",
+              "candidate_name": "BUCKHOUT, LAURIE",
+              "support_oppose": "O",
+              "total": 2726524.96
+            }
+          ]
+        }
       },
       "C00687103": {
         "committee_id": "C00687103",
         "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+        "pac_type": "Hybrid PAC",
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -10963,11 +11290,92 @@
             "total": 542739.61,
             "count": 533
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 150240599.94,
+          "support_total": 98924821.34,
+          "oppose_total": 51315778.6,
+          "target_count": 81,
+          "top_targets": [
+            {
+              "candidate_id": "P40010977",
+              "candidate_name": "HALEY, NIKKI",
+              "support_oppose": "S",
+              "total": 31220920.56
+            },
+            {
+              "candidate_id": "S4OH00192",
+              "candidate_name": "MORENO, BERNIE",
+              "support_oppose": "S",
+              "total": 12715428.39
+            },
+            {
+              "candidate_id": "S2PA00661",
+              "candidate_name": "MCCORMICK, DAVE",
+              "support_oppose": "S",
+              "total": 12610479.71
+            },
+            {
+              "candidate_id": "P80001571",
+              "candidate_name": "TRUMP, DONALD J.",
+              "support_oppose": "O",
+              "total": 10001537.3
+            },
+            {
+              "candidate_id": "P80000722",
+              "candidate_name": "BIDEN, JOSEPH R JR",
+              "support_oppose": "O",
+              "total": 9389978.58
+            },
+            {
+              "candidate_id": "S6OH00163",
+              "candidate_name": "BROWN, SHERROD",
+              "support_oppose": "O",
+              "total": 7517864.25
+            },
+            {
+              "candidate_id": "S6PA00217",
+              "candidate_name": "CASEY, ROBERT P. JR.",
+              "support_oppose": "O",
+              "total": 6982122.5
+            },
+            {
+              "candidate_id": "S4MI00595",
+              "candidate_name": "ROGERS, MICHAEL J",
+              "support_oppose": "S",
+              "total": 6274756.25
+            },
+            {
+              "candidate_id": "S4MT00183",
+              "candidate_name": "SHEEHY, TIM",
+              "support_oppose": "S",
+              "total": 5786756.62
+            },
+            {
+              "candidate_id": "S2WI00219",
+              "candidate_name": "BALDWIN, TAMMY",
+              "support_oppose": "O",
+              "total": 5628121.4
+            },
+            {
+              "candidate_id": "S2WI00268",
+              "candidate_name": "HOVDE, ERIC D",
+              "support_oppose": "S",
+              "total": 5375502.56
+            },
+            {
+              "candidate_id": "S4MI00470",
+              "candidate_name": "SLOTKIN, ELISSA",
+              "support_oppose": "O",
+              "total": 5300557.65
+            }
+          ]
+        }
       },
       "C00831404": {
         "committee_id": "C00831404",
         "name": "WITH HONOR FUND II, INC.",
+        "pac_type": "Super PAC",
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -11022,11 +11430,92 @@
             "total": 2500.0,
             "count": 5
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 4416519.2,
+          "support_total": 4416519.2,
+          "oppose_total": 0,
+          "target_count": 23,
+          "top_targets": [
+            {
+              "candidate_id": "H8ME02185",
+              "candidate_name": "GOLDEN, JARED",
+              "support_oppose": "S",
+              "total": 934848.8
+            },
+            {
+              "candidate_id": "H6NE02125",
+              "candidate_name": "BACON, DONALD J",
+              "support_oppose": "S",
+              "total": 849665.9
+            },
+            {
+              "candidate_id": "H8IA02043",
+              "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
+              "support_oppose": "S",
+              "total": 548211.0
+            },
+            {
+              "candidate_id": "H2NC02287",
+              "candidate_name": "DAVIS, DON",
+              "support_oppose": "S",
+              "total": 532966.48
+            },
+            {
+              "candidate_id": "H2IA03119",
+              "candidate_name": "NUNN, ZACH",
+              "support_oppose": "S",
+              "total": 310154.0
+            },
+            {
+              "candidate_id": "H4NJ03080",
+              "candidate_name": "CONAWAY, HERB MD",
+              "support_oppose": "S",
+              "total": 228524.5
+            },
+            {
+              "candidate_id": "S4AZ00139",
+              "candidate_name": "GALLEGO, RUBEN",
+              "support_oppose": "S",
+              "total": 183175.3
+            },
+            {
+              "candidate_id": "H8NY19223",
+              "candidate_name": "RYAN, PATRICK",
+              "support_oppose": "S",
+              "total": 176671.16
+            },
+            {
+              "candidate_id": "H2PA17103",
+              "candidate_name": "DELUZIO, CHRISTOPHER",
+              "support_oppose": "S",
+              "total": 167458.15
+            },
+            {
+              "candidate_id": "H8VA10080",
+              "candidate_name": "HELMER, DANIEL",
+              "support_oppose": "S",
+              "total": 165408.68
+            },
+            {
+              "candidate_id": "H2MI10150",
+              "candidate_name": "JAMES, JOHN",
+              "support_oppose": "S",
+              "total": 126616.26
+            },
+            {
+              "candidate_id": "H8PA06087",
+              "candidate_name": "HOULAHAN, CHRISSY",
+              "support_oppose": "S",
+              "total": 42399.05
+            }
+          ]
+        }
       },
       "C00840702": {
         "committee_id": "C00840702",
         "name": "PRO-CHOICE WOMEN",
+        "pac_type": "PAC",
         "committee_type_full": "PAC - Nonqualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -11075,11 +11564,62 @@
             "total": 39551.0,
             "count": 37
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 2552995.52,
+          "support_total": 0,
+          "oppose_total": 2552995.52,
+          "target_count": 7,
+          "top_targets": [
+            {
+              "candidate_id": "H4OH09169",
+              "candidate_name": "MERRIN, DEREK",
+              "support_oppose": "O",
+              "total": 590702.52
+            },
+            {
+              "candidate_id": "H2WA03100",
+              "candidate_name": "KENT, JOSEPH",
+              "support_oppose": "O",
+              "total": 450000.0
+            },
+            {
+              "candidate_id": "H4CO08034",
+              "candidate_name": "EVANS, TIMOTHY GABRIEL JOSEPH",
+              "support_oppose": "O",
+              "total": 450000.0
+            },
+            {
+              "candidate_id": "H0WI03175",
+              "candidate_name": "VAN ORDEN, DERRICK F. MR.",
+              "support_oppose": "O",
+              "total": 325000.0
+            },
+            {
+              "candidate_id": "H8IA02043",
+              "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
+              "support_oppose": "O",
+              "total": 325000.0
+            },
+            {
+              "candidate_id": "H0MI08141",
+              "candidate_name": "JUNGE, PAUL",
+              "support_oppose": "O",
+              "total": 312293.0
+            },
+            {
+              "candidate_id": "H2CT05222",
+              "candidate_name": "LOGAN, GEORGE S",
+              "support_oppose": "O",
+              "total": 100000.0
+            }
+          ]
+        }
       },
       "C00504530": {
         "committee_id": "C00504530",
         "name": "CLF",
+        "pac_type": "Hybrid PAC",
         "committee_type_full": "Hybrid PAC (with Non-Contribution Account) - Qualified",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -11170,11 +11710,92 @@
             "total": 381825.19,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 207352474.1,
+          "support_total": 16035554.62,
+          "oppose_total": 191316919.48,
+          "target_count": 90,
+          "top_targets": [
+            {
+              "candidate_id": "H4CA45170",
+              "candidate_name": "TRAN, DEREK",
+              "support_oppose": "O",
+              "total": 11363827.49
+            },
+            {
+              "candidate_id": "H0NY17174",
+              "candidate_name": "JONES, MONDAIRE",
+              "support_oppose": "O",
+              "total": 10834872.49
+            },
+            {
+              "candidate_id": "H4MI07210",
+              "candidate_name": "HERTEL, CURTIS JR.",
+              "support_oppose": "O",
+              "total": 9963630.54
+            },
+            {
+              "candidate_id": "H8PA15229",
+              "candidate_name": "WILD, SUSAN",
+              "support_oppose": "O",
+              "total": 9440541.02
+            },
+            {
+              "candidate_id": "H4CA27111",
+              "candidate_name": "WHITESIDES, GEORGE",
+              "support_oppose": "O",
+              "total": 9096574.78
+            },
+            {
+              "candidate_id": "H2CA42205",
+              "candidate_name": "ROLLINS, WILL",
+              "support_oppose": "O",
+              "total": 8234146.88
+            },
+            {
+              "candidate_id": "H8NY22177",
+              "candidate_name": "RILEY, JOSH",
+              "support_oppose": "O",
+              "total": 8009717.08
+            },
+            {
+              "candidate_id": "H4AZ01194",
+              "candidate_name": "SHAH, AMISH DR.",
+              "support_oppose": "O",
+              "total": 7639554.85
+            },
+            {
+              "candidate_id": "H2CA21233",
+              "candidate_name": "SALAS, RUDY",
+              "support_oppose": "O",
+              "total": 7199789.19
+            },
+            {
+              "candidate_id": "H2AZ02311",
+              "candidate_name": "ENGEL, KIRSTEN",
+              "support_oppose": "O",
+              "total": 6981186.49
+            },
+            {
+              "candidate_id": "H2PA17079",
+              "candidate_name": "CARTWRIGHT, MATTHEW A.",
+              "support_oppose": "O",
+              "total": 6970268.64
+            },
+            {
+              "candidate_id": "H4NJ07107",
+              "candidate_name": "ALTMAN, SUSAN COPIUS",
+              "support_oppose": "O",
+              "total": 6799613.45
+            }
+          ]
+        }
       },
       "C00798009": {
         "committee_id": "C00798009",
         "name": "HEALTHCARE FREEDOM SUPER PAC",
+        "pac_type": "Super PAC",
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -11211,11 +11832,50 @@
             "total": 325000.0,
             "count": 13
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 236503.23,
+          "support_total": 135757.12,
+          "oppose_total": 100746.11,
+          "target_count": 5,
+          "top_targets": [
+            {
+              "candidate_id": "H8IA02043",
+              "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
+              "support_oppose": "S",
+              "total": 110757.12
+            },
+            {
+              "candidate_id": "H2IA02111",
+              "candidate_name": "BOHANNAN, CHRISTINA",
+              "support_oppose": "O",
+              "total": 100746.11
+            },
+            {
+              "candidate_id": "H4KS03212",
+              "candidate_name": "REDDY, PRASANTH DR.",
+              "support_oppose": "S",
+              "total": 10000.0
+            },
+            {
+              "candidate_id": "S6WY00068",
+              "candidate_name": "BARRASSO, JOHN A",
+              "support_oppose": "S",
+              "total": 10000.0
+            },
+            {
+              "candidate_id": "H8PA13125",
+              "candidate_name": "JOYCE, JOHN",
+              "support_oppose": "S",
+              "total": 5000.0
+            }
+          ]
+        }
       },
       "C00608943": {
         "committee_id": "C00608943",
         "name": "CLEARPATH ACTION FUND, INC.",
+        "pac_type": "Super PAC",
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -11244,11 +11904,92 @@
             "total": 965000.0,
             "count": 8
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 1323483.26,
+          "support_total": 1306821.06,
+          "oppose_total": 16662.2,
+          "target_count": 12,
+          "top_targets": [
+            {
+              "candidate_id": "S4UT00282",
+              "candidate_name": "CURTIS, JOHN",
+              "support_oppose": "S",
+              "total": 485993.44
+            },
+            {
+              "candidate_id": "H4WA04104",
+              "candidate_name": "NEWHOUSE, DAN",
+              "support_oppose": "S",
+              "total": 320012.93
+            },
+            {
+              "candidate_id": "H8IA02043",
+              "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
+              "support_oppose": "S",
+              "total": 100779.41
+            },
+            {
+              "candidate_id": "H8ID02064",
+              "candidate_name": "SIMPSON, MICHAEL",
+              "support_oppose": "S",
+              "total": 75600.0
+            },
+            {
+              "candidate_id": "H2CA20094",
+              "candidate_name": "VALADAO, DAVID",
+              "support_oppose": "S",
+              "total": 74893.92
+            },
+            {
+              "candidate_id": "H0IA01174",
+              "candidate_name": "ARENHOLZ, ASHLEY HINSON",
+              "support_oppose": "S",
+              "total": 50375.0
+            },
+            {
+              "candidate_id": "H2CA37023",
+              "candidate_name": "CALVERT, KEN",
+              "support_oppose": "S",
+              "total": 50375.0
+            },
+            {
+              "candidate_id": "H4OK06056",
+              "candidate_name": "LUCAS, FRANK D.",
+              "support_oppose": "S",
+              "total": 49853.96
+            },
+            {
+              "candidate_id": "H4AZ06045",
+              "candidate_name": "SCHWEIKERT, DAVID S.",
+              "support_oppose": "S",
+              "total": 48562.4
+            },
+            {
+              "candidate_id": "S6WY00068",
+              "candidate_name": "BARRASSO, JOHN A",
+              "support_oppose": "S",
+              "total": 25187.5
+            },
+            {
+              "candidate_id": "S8ND00120",
+              "candidate_name": "CRAMER, KEVIN MR.",
+              "support_oppose": "S",
+              "total": 25187.5
+            },
+            {
+              "candidate_id": "H2WA04165",
+              "candidate_name": "SESSLER, JERROD",
+              "support_oppose": "O",
+              "total": 16662.2
+            }
+          ]
+        }
       },
       "C00891135": {
         "committee_id": "C00891135",
         "name": "SAVE WESTERN CULTURE",
+        "pac_type": "Super PAC",
         "committee_type_full": "Super PAC (Independent Expenditure-Only)",
         "organization_type_full": null,
         "connected_organization_name": null,
@@ -11270,7 +12011,87 @@
             "total": 1600000.0,
             "count": 1
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 1398194.49,
+          "support_total": 448425.68,
+          "oppose_total": 949768.81,
+          "target_count": 28,
+          "top_targets": [
+            {
+              "candidate_id": "S2TX00312",
+              "candidate_name": "CRUZ, RAFAEL EDWARD  TED",
+              "support_oppose": "O",
+              "total": 150011.42
+            },
+            {
+              "candidate_id": "S4TX00888",
+              "candidate_name": "BROWN, THEODORE E. JR.",
+              "support_oppose": "S",
+              "total": 150011.42
+            },
+            {
+              "candidate_id": "S4MD00483",
+              "candidate_name": "HOGAN, LARRY",
+              "support_oppose": "O",
+              "total": 120666.51
+            },
+            {
+              "candidate_id": "S4MD00590",
+              "candidate_name": "SCOTT, MIKE",
+              "support_oppose": "S",
+              "total": 120666.51
+            },
+            {
+              "candidate_id": "H2MI07123",
+              "candidate_name": "BARRETT, THOMAS MORE",
+              "support_oppose": "O",
+              "total": 97223.65
+            },
+            {
+              "candidate_id": "H2AZ02360",
+              "candidate_name": "CISCOMANI, JUAN",
+              "support_oppose": "O",
+              "total": 67877.11
+            },
+            {
+              "candidate_id": "H2MI07149",
+              "candidate_name": "DAILEY, LEAH R.",
+              "support_oppose": "S",
+              "total": 62788.38
+            },
+            {
+              "candidate_id": "H2OR05209",
+              "candidate_name": "CHAVEZ-DEREMER, LORI",
+              "support_oppose": "O",
+              "total": 54999.65
+            },
+            {
+              "candidate_id": "H2IA03119",
+              "candidate_name": "NUNN, ZACH",
+              "support_oppose": "O",
+              "total": 47827.7
+            },
+            {
+              "candidate_id": "H8IA02043",
+              "candidate_name": "MILLER-MEEKS, MARIANNETTE JANE",
+              "support_oppose": "O",
+              "total": 47203.41
+            },
+            {
+              "candidate_id": "H4NC01137",
+              "candidate_name": "BUCKHOUT, LAURIE",
+              "support_oppose": "O",
+              "total": 46347.87
+            },
+            {
+              "candidate_id": "H8NC13075",
+              "candidate_name": "BAILEY, TOM",
+              "support_oppose": "S",
+              "total": 46347.87
+            }
+          ]
+        }
       }
     }
   }

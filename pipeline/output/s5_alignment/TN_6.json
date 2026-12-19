@@ -53,8 +53,8 @@
   },
   "alignment": {
     "congress": 119,
-    "votes_analyzed": 312,
-    "votes_without_analysis": 99,
+    "votes_analyzed": 321,
+    "votes_without_analysis": 90,
     "truth_score": {
       "score": null,
       "topics_compared": 0,
@@ -69,7 +69,7 @@
         "raw_alignment": 0.8771,
         "numerator": 14.28,
         "denominator": 16.28,
-        "salience": 0.246,
+        "salience": 0.242,
         "contributing_signal_count": 24,
         "confidence": "high",
         "minus_one_desc": "Less military spending",
@@ -345,12 +345,12 @@
       {
         "topic_slug": "budget_deficit",
         "topic_name": "Budget Deficit",
-        "alignment": -0.5176,
-        "raw_alignment": -0.5398,
-        "numerator": -12.62,
-        "denominator": 23.38,
-        "salience": 0.3533,
-        "contributing_signal_count": 30,
+        "alignment": -0.5216,
+        "raw_alignment": -0.5437,
+        "numerator": -12.82,
+        "denominator": 23.58,
+        "salience": 0.3505,
+        "contributing_signal_count": 31,
         "confidence": "high",
         "minus_one_desc": "Accept a larger deficit to fund priorities",
         "plus_one_desc": "Shrink the deficit and balance the budget",
@@ -665,6 +665,17 @@
           },
           {
             "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": -0.2,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
+          },
+          {
+            "bill_type": "HR",
             "bill_number": "7286",
             "role": "cosponsor",
             "weight": 0.4,
@@ -691,12 +702,12 @@
       {
         "topic_slug": "taxation",
         "topic_name": "Taxation",
-        "alignment": 0.4713,
-        "raw_alignment": 0.5325,
-        "numerator": 4.1,
-        "denominator": 7.7,
-        "salience": 0.1163,
-        "contributing_signal_count": 15,
+        "alignment": 0.5208,
+        "raw_alignment": 0.5814,
+        "numerator": 5.0,
+        "denominator": 8.6,
+        "salience": 0.1278,
+        "contributing_signal_count": 16,
         "confidence": "high",
         "minus_one_desc": "Higher taxes",
         "plus_one_desc": "Lower taxes",
@@ -755,6 +766,17 @@
             "bill_topic_score": 0.9,
             "contributed_to_alignment": true,
             "vote_date": "2025-02-25"
+          },
+          {
+            "bill_type": "HR",
+            "bill_number": "33",
+            "role": "vote",
+            "weight": 1.0,
+            "vote_position": "Yea",
+            "vote_class": "passage",
+            "bill_topic_score": 0.9,
+            "contributed_to_alignment": true,
+            "vote_date": "2025-01-15"
           },
           {
             "bill_type": "HJRES",
@@ -876,7 +898,7 @@
         "raw_alignment": -0.3333,
         "numerator": -2.6,
         "denominator": 7.8,
-        "salience": 0.1179,
+        "salience": 0.1159,
         "contributing_signal_count": 11,
         "confidence": "high",
         "minus_one_desc": "More foreign aid spending",
@@ -1013,7 +1035,7 @@
         "raw_alignment": 0.2254,
         "numerator": 1.92,
         "denominator": 8.52,
-        "salience": 0.1287,
+        "salience": 0.1266,
         "contributing_signal_count": 16,
         "confidence": "high",
         "minus_one_desc": "Protectionist policies and tariffs",
@@ -1205,7 +1227,7 @@
         "raw_alignment": -0.12,
         "numerator": -0.3,
         "denominator": 2.5,
-        "salience": 0.0378,
+        "salience": 0.0372,
         "contributing_signal_count": 4,
         "confidence": "medium",
         "minus_one_desc": "Government action to lower costs and expand coverage",
@@ -8645,10 +8667,10 @@
         "party_majority_position": "Yea"
       }
     ],
-    "rank": 271,
-    "percentile": 37,
-    "ranked_against": 431,
-    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 431 scored House members this member's average ranks above.",
+    "rank": 270,
+    "percentile": 38,
+    "ranked_against": 432,
+    "note": "Share of substantive votes cast against the member's own party majority, share of cosponsorships given to the other party's bills, and share of their own bills that drew cross-party cosponsors. Percentile is the share of the other 432 scored House members this member's average ranks above.",
     "caveats": [
       "Cosponsorship reach is measured over the most recent 50 cosponsorships on file (the Congress.gov per-member list is capped), not a member's full record.",
       "Cross-party support counts only sponsored bills whose cosponsor list was fetched.",
@@ -8659,7 +8681,7 @@
     "fec_id": "H8TN06094",
     "name": "John W. Rose",
     "cycle": 2024,
-    "fetched_at": "2026-06-07",
+    "fetched_at": "2026-12-19",
     "data_quality_warnings": [
       "funding breakdown leaves $200,000 unaccounted (10.7% of receipts)"
     ],
@@ -8721,27 +8743,41 @@
       {
         "contributor_id": "C00122101",
         "contributor_name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
-        "total": 35000.0,
+        "total": 12500.0,
         "detail": {
           "committee_id": "C00122101",
           "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Membership Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "SAFARI CLUB INTERNATIONAL",
           "party": null,
           "state": "TX"
         }
       },
       {
+        "contributor_id": "C00030718",
+        "contributor_name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "total": 10000.0,
+        "detail": {
+          "committee_id": "C00030718",
+          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+          "committee_type_full": "PAC - Qualified",
+          "organization_type_full": "Membership Organization",
+          "connected_organization_name": "NATIONAL ASSOCIATION OF REALTORS",
+          "party": "UNK",
+          "state": "IL"
+        }
+      },
+      {
         "contributor_id": "C00012245",
         "contributor_name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
-        "total": 20000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00012245",
           "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Corporation",
-          "connected_organization_name": null,
+          "connected_organization_name": "UBS AMERICAS INC.",
           "party": null,
           "state": "CT"
         }
@@ -8749,13 +8785,13 @@
       {
         "contributor_id": "C00193631",
         "contributor_name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-        "total": 20000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00193631",
           "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "THE FARM CREDIT COUNCIL",
           "party": null,
           "state": "DC"
         }
@@ -8763,13 +8799,13 @@
       {
         "contributor_id": "C00797670",
         "contributor_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION CO",
-        "total": 20000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00797670",
           "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Membership Organization",
-          "connected_organization_name": null,
+          "connected_organization_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
           "party": null,
           "state": "DC"
         }
@@ -8777,13 +8813,13 @@
       {
         "contributor_id": "C00004812",
         "contributor_name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MOR",
-        "total": 20000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00004812",
           "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "MORTGAGE BANKERS ASSOCIATION",
           "party": "UNK",
           "state": "DC"
         }
@@ -8791,13 +8827,13 @@
       {
         "contributor_id": "C00363945",
         "contributor_name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE (SY",
-        "total": 20000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00363945",
           "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Corporation",
-          "connected_organization_name": null,
+          "connected_organization_name": "SYNGENTA CORPORATION",
           "party": null,
           "state": "DC"
         }
@@ -8805,41 +8841,27 @@
       {
         "contributor_id": "C00043463",
         "contributor_name": "MANUFACTURED HOUSING INSTITUTE PAC",
-        "total": 20000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00043463",
           "name": "MANUFACTURED HOUSING INSTITUTE PAC",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "MANUFACTURED HOUSING INSTITUTE",
           "party": null,
           "state": "VA"
         }
       },
       {
-        "contributor_id": "C00030718",
-        "contributor_name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-        "total": 18000.0,
-        "detail": {
-          "committee_id": "C00030718",
-          "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-          "committee_type_full": "PAC - Qualified",
-          "organization_type_full": "Membership Organization",
-          "connected_organization_name": null,
-          "party": "UNK",
-          "state": "IL"
-        }
-      },
-      {
         "contributor_id": "C00004275",
         "contributor_name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
-        "total": 18000.0,
+        "total": 10000.0,
         "detail": {
           "committee_id": "C00004275",
           "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "AMERICAN BANKERS ASSOCIATION (ABA)",
           "party": "NNE",
           "state": "DC"
         }
@@ -8847,13 +8869,13 @@
       {
         "contributor_id": "C00000901",
         "contributor_name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION",
-        "total": 14000.0,
+        "total": 7000.0,
         "detail": {
           "committee_id": "C00000901",
           "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
           "committee_type_full": "PAC - Qualified",
           "organization_type_full": "Trade Association",
-          "connected_organization_name": null,
+          "connected_organization_name": "NATIONAL ASSOCIATION OF HOME BUILDERS",
           "party": "UNK",
           "state": "DC"
         }
@@ -8862,142 +8884,142 @@
     "top_individual_contributions": [
       {
         "contributor_name": "BARNES, SAM T. DR.",
-        "total": 149000.0,
+        "total": 30000.0,
         "occupation": "PHYSICIAN",
         "employer": "SELF-EMPLOYED",
         "state": "TN"
       },
       {
-        "contributor_name": "EVANS, JOHN B.",
-        "total": 116000.0,
-        "occupation": "PRESIDENT",
-        "employer": "NGU RISK MANAGEMENT",
-        "state": "TN"
-      },
-      {
-        "contributor_name": "VADEN, JAMES L.",
-        "total": 66000.0,
-        "occupation": "ORTHODONTIST",
-        "employer": "SELF-EMPLOYED",
-        "state": "TN"
-      },
-      {
-        "contributor_name": "HUDSON, PHILLIP JR.",
-        "total": 66000.0,
-        "occupation": "SHAREHOLDER",
-        "employer": "CUMBERLAND SUPPLY CO. INC.",
-        "state": "TN"
-      },
-      {
         "contributor_name": "GOODALL, ROBERT H. JR.",
-        "total": 66000.0,
+        "total": 13200.0,
         "occupation": "HOME BUILDER",
         "employer": "GOODALL HOMES",
         "state": "TN"
       },
       {
-        "contributor_name": "MCCULLOCH, JAMES",
-        "total": 66000.0,
-        "occupation": "CONTRACTOR",
-        "employer": "JONES BROTHERS INC.",
-        "state": "TN"
-      },
-      {
         "contributor_name": "EVANS, BARBARA A.",
-        "total": 60500.0,
+        "total": 12100.0,
         "occupation": "HOMEMAKER",
         "employer": "HOMEMAKER",
         "state": "TN"
       },
       {
+        "contributor_name": "HUDSON, ALISSA",
+        "total": 12000.0,
+        "occupation": "OWNER",
+        "employer": "MIDDLE TN EYE ASSOC. OF COOKEVILLE",
+        "state": "TN"
+      },
+      {
         "contributor_name": "SLAWEK, MARY V.",
-        "total": 58000.0,
+        "total": 11600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "TN"
       },
       {
         "contributor_name": "SMITH, LAUREN",
-        "total": 58000.0,
+        "total": 11600.0,
         "occupation": "PRESIDENT",
         "employer": "LH SMITH CONSULTING",
         "state": "TN"
       },
       {
         "contributor_name": "SMITH, BRAD",
-        "total": 58000.0,
+        "total": 11600.0,
         "occupation": "CEO",
         "employer": "RUSSELL STREET VENTURES",
         "state": "TN"
       },
       {
+        "contributor_name": "EVANS, JOHN B.",
+        "total": 11100.0,
+        "occupation": "PRESIDENT",
+        "employer": "NGU RISK MANAGEMENT",
+        "state": "TN"
+      },
+      {
         "contributor_name": "SMITH, STEVE B.",
-        "total": 50000.0,
+        "total": 10000.0,
         "occupation": "PARTNER",
         "employer": "HAURY & SMITH CONTRACTORS",
         "state": "TN"
       },
       {
         "contributor_name": "VILLARUZ, VIANNEY",
-        "total": 50000.0,
+        "total": 10000.0,
         "occupation": "PHYSICIAN",
         "employer": "COVENANT HEALTH",
         "state": "TN"
       },
       {
-        "contributor_name": "WETHERINGTON, WILLIAM M.",
-        "total": 33000.0,
+        "contributor_name": "WILLIAMS, ANGELA",
+        "total": 8254.83,
         "occupation": "RETIRED",
         "employer": "RETIRED",
+        "state": "FL"
+      },
+      {
+        "contributor_name": "HUDSON, PHILLIP B. JR.",
+        "total": 7650.0,
+        "occupation": "SHAREHOLDER",
+        "employer": "CUMBERLAND SUPPLY CO. INC.",
+        "state": "TN"
+      },
+      {
+        "contributor_name": "KANE, ANGELIQUE P.",
+        "total": 7600.0,
+        "occupation": "ATTORNEY",
+        "employer": "SELF-EMPLOYED",
+        "state": "TN"
+      },
+      {
+        "contributor_name": "OWEN, DAVID",
+        "total": 7600.0,
+        "occupation": "PRESIDENT",
+        "employer": "NASTC",
+        "state": "TN"
+      },
+      {
+        "contributor_name": "SEWELL, CHRISTOPHER S. DR.",
+        "total": 7600.0,
+        "occupation": "PHYSICIAN",
+        "employer": "SELF-EMPLOYED",
+        "state": "TN"
+      },
+      {
+        "contributor_name": "HUDSON, PHILLIP JR.",
+        "total": 6600.0,
+        "occupation": "SHAREHOLDER",
+        "employer": "CUMBERLAND SUPPLY CO. INC.",
         "state": "TN"
       },
       {
         "contributor_name": "STITES, MARY A.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "TN"
       },
       {
         "contributor_name": "STITES, JACK R.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "CEO",
         "employer": "J&S CONSTRUCTION",
         "state": "TN"
       },
       {
-        "contributor_name": "KANE, ANGELIQUE P.",
-        "total": 33000.0,
-        "occupation": "ATTORNEY",
-        "employer": "SELF-EMPLOYED",
-        "state": "TN"
-      },
-      {
         "contributor_name": "ELLIOTT, BEVERLY B.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "RETIRED",
         "employer": "RETIRED",
         "state": "TN"
       },
       {
         "contributor_name": "CARROLL, GORDON G.",
-        "total": 33000.0,
+        "total": 6600.0,
         "occupation": "REAL ESTATE DEVELOPER",
         "employer": "CARROLL HOMES",
-        "state": "TN"
-      },
-      {
-        "contributor_name": "BURNETT, DAVID",
-        "total": 33000.0,
-        "occupation": "PARTNER",
-        "employer": "UNITY BUILDERS LLC",
-        "state": "TN"
-      },
-      {
-        "contributor_name": "WARD, JAMES T.",
-        "total": 33000.0,
-        "occupation": "NATURAL RESOURCE CONSULTANT",
-        "employer": "MRW ENVIORNMENTAL",
         "state": "TN"
       }
     ],
@@ -9051,16 +9073,25 @@
         "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "SAFARI CLUB INTERNATIONAL",
         "party": null,
         "state": "TX"
+      },
+      "C00030718": {
+        "committee_id": "C00030718",
+        "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Membership Organization",
+        "connected_organization_name": "NATIONAL ASSOCIATION OF REALTORS",
+        "party": "UNK",
+        "state": "IL"
       },
       "C00012245": {
         "committee_id": "C00012245",
         "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "UBS AMERICAS INC.",
         "party": null,
         "state": "CT"
       },
@@ -9069,7 +9100,7 @@
         "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "THE FARM CREDIT COUNCIL",
         "party": null,
         "state": "DC"
       },
@@ -9078,7 +9109,7 @@
         "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
         "party": null,
         "state": "DC"
       },
@@ -9087,7 +9118,7 @@
         "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "MORTGAGE BANKERS ASSOCIATION",
         "party": "UNK",
         "state": "DC"
       },
@@ -9096,7 +9127,7 @@
         "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Corporation",
-        "connected_organization_name": null,
+        "connected_organization_name": "SYNGENTA CORPORATION",
         "party": null,
         "state": "DC"
       },
@@ -9105,25 +9136,16 @@
         "name": "MANUFACTURED HOUSING INSTITUTE PAC",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "MANUFACTURED HOUSING INSTITUTE",
         "party": null,
         "state": "VA"
-      },
-      "C00030718": {
-        "committee_id": "C00030718",
-        "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
-        "party": "UNK",
-        "state": "IL"
       },
       "C00004275": {
         "committee_id": "C00004275",
         "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN BANKERS ASSOCIATION (ABA)",
         "party": "NNE",
         "state": "DC"
       },
@@ -9132,7 +9154,7 @@
         "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF HOME BUILDERS",
         "party": "UNK",
         "state": "DC"
       }
@@ -9141,9 +9163,10 @@
       "C00122101": {
         "committee_id": "C00122101",
         "name": "SAFARI CLUB INTERNATIONAL PAC (SCI-PAC)",
+        "pac_type": "Membership",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "SAFARI CLUB INTERNATIONAL",
         "cycle": 2024,
         "receipts": 481931.46,
         "disbursements": 407304.57,
@@ -9231,584 +9254,16 @@
             "total": 63000.0,
             "count": 16
           }
-        ]
-      },
-      "C00012245": {
-        "committee_id": "C00012245",
-        "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Corporation",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 3087315.3,
-        "disbursements": 2932100.0,
-        "cash_on_hand": 993632.43,
-        "lean": {
-          "label": "Bipartisan",
-          "dem_total": 100000.0,
-          "rep_total": 60000.0,
-          "other_total": 0.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 30000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00042366",
-            "recipient_name": "DSCC",
-            "total": 30000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00000935",
-            "recipient_name": "DCCC",
-            "total": 30000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00027466",
-            "recipient_name": "NRSC",
-            "total": 30000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00575092",
-            "recipient_name": "FRIENDS OF RAJA FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00581074",
-            "recipient_name": "DARREN SOTO FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00503110",
-            "recipient_name": "SCOTT PETERS FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00457556",
-            "recipient_name": "QUIGLEY FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          }
         ],
-        "funding_by_size": [
-          {
-            "label": "$200\u2013$499",
-            "total": 1417351.91,
-            "count": 3921
-          },
-          {
-            "label": "Under $200",
-            "total": 997725.92,
-            "count": 0
-          },
-          {
-            "label": "$2,000+",
-            "total": 50000.0,
-            "count": 11
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 15199.98,
-            "count": 13
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 9643.16,
-            "count": 15
-          }
-        ]
-      },
-      "C00193631": {
-        "committee_id": "C00193631",
-        "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 1448068.76,
-        "disbursements": 1214350.51,
-        "cash_on_hand": 726170.2,
-        "lean": {
-          "label": "Bipartisan",
-          "dem_total": 30000.0,
-          "rep_total": 40000.0,
-          "other_total": 10000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00764381",
-            "recipient_name": "SHONTEL BROWN FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00365536",
-            "recipient_name": "CHC BOLD PAC",
-            "total": 10000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00662650",
-            "recipient_name": "BALDERSON FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00730895",
-            "recipient_name": "KAT FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00433391",
-            "recipient_name": "PINGREE FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00393629",
-            "recipient_name": "MCHENRY FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00559393",
-            "recipient_name": "DAN NEWHOUSE FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00412304",
-            "recipient_name": "MONTANANS FOR TESTER",
-            "total": 10000.0,
-            "party": "DEM"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$2,000+",
-            "total": 177275.0,
-            "count": 56
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 378555.0,
-            "count": 660
-          },
-          {
-            "label": "Under $200",
-            "total": 178298.36,
-            "count": 0
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 476959.0,
-            "count": 394
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 213842.0,
-            "count": 707
-          }
-        ]
-      },
-      "C00797670": {
-        "committee_id": "C00797670",
-        "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 57871196.42,
-        "disbursements": 57417825.13,
-        "cash_on_hand": 1027606.78,
-        "lean": {
-          "label": "Bipartisan",
-          "dem_total": 77550.0,
-          "rep_total": 110000.0,
-          "other_total": 0.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00000935",
-            "recipient_name": "DCCC",
-            "total": 30000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 30000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00027466",
-            "recipient_name": "NRSC",
-            "total": 30000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00042366",
-            "recipient_name": "DSCC",
-            "total": 30000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00730531",
-            "recipient_name": "TEXANS FOR RONNY JACKSON",
-            "total": 20000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00458976",
-            "recipient_name": "TERRI SEWELL FOR CONGRESS",
-            "total": 17550.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00676965",
-            "recipient_name": "RICK SCOTT FOR FLORIDA",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00706614",
-            "recipient_name": "TONY GONZALES FOR CONGRESS",
-            "total": 15000.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$2,000+",
-            "total": 4392308.35,
-            "count": 977
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 850073.71,
-            "count": 775
-          },
-          {
-            "label": "Under $200",
-            "total": 695648.64,
-            "count": 0
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 162591.2,
-            "count": 548
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 351808.0,
-            "count": 679
-          }
-        ]
-      },
-      "C00004812": {
-        "committee_id": "C00004812",
-        "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 2051459.36,
-        "disbursements": 2105329.29,
-        "cash_on_hand": 809542.37,
-        "lean": {
-          "label": "Bipartisan",
-          "dem_total": 120000.0,
-          "rep_total": 120000.0,
-          "other_total": 20000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00027466",
-            "recipient_name": "NRSC",
-            "total": 60000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00042366",
-            "recipient_name": "DSCC",
-            "total": 60000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00000935",
-            "recipient_name": "DCCC",
-            "total": 45000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 45000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00010603",
-            "recipient_name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
-            "total": 15000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00003418",
-            "recipient_name": "REPUBLICAN NATIONAL COMMITTEE",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00365536",
-            "recipient_name": "CHC BOLD PAC",
-            "total": 10000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00678813",
-            "recipient_name": "CONSERVATIVES HARVESTING SUCCESS PAC",
-            "total": 10000.0,
-            "party": null
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$200\u2013$499",
-            "total": 171432.71,
-            "count": 678
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 257378.0,
-            "count": 239
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 91075.0,
-            "count": 167
-          },
-          {
-            "label": "Under $200",
-            "total": 372263.65,
-            "count": 0
-          },
-          {
-            "label": "$2,000+",
-            "total": 972310.0,
-            "count": 251
-          }
-        ]
-      },
-      "C00363945": {
-        "committee_id": "C00363945",
-        "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Corporation",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 561302.81,
-        "disbursements": 597420.0,
-        "cash_on_hand": 312459.79,
-        "lean": {
-          "label": "Leans Republican",
-          "dem_total": 10000.0,
-          "rep_total": 81000.0,
-          "other_total": 0.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00807743",
-            "recipient_name": "FINSTAD FOR CONGRESS",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00287912",
-            "recipient_name": "LUCAS FOR CONGRESS",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00717959",
-            "recipient_name": "FISCHBACH FOR CONGRESS",
-            "total": 11000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00412890",
-            "recipient_name": "ADRIAN SMITH FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00575050",
-            "recipient_name": "LAHOOD FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00648493",
-            "recipient_name": "CASTEN FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00546499",
-            "recipient_name": "MIKE BOST FOR CONGRESS COMMITTEE",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00693663",
-            "recipient_name": "FEENSTRA FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$500\u2013$999",
-            "total": 3230.0,
-            "count": 5
-          },
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 2000.0,
-            "count": 2
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 146304.21,
-            "count": 613
-          },
-          {
-            "label": "$2,000+",
-            "total": 62000.0,
-            "count": 13
-          },
-          {
-            "label": "Under $200",
-            "total": 324068.6,
-            "count": 0
-          }
-        ]
-      },
-      "C00043463": {
-        "committee_id": "C00043463",
-        "name": "MANUFACTURED HOUSING INSTITUTE PAC",
-        "committee_type_full": "PAC - Qualified",
-        "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
-        "cycle": 2024,
-        "receipts": 658969.88,
-        "disbursements": 555060.0,
-        "cash_on_hand": 1054159.58,
-        "lean": {
-          "label": "Leans Republican",
-          "dem_total": 10000.0,
-          "rep_total": 70000.0,
-          "other_total": 15000.0,
-          "basis": "top 8 recipients"
-        },
-        "top_recipients": [
-          {
-            "recipient_id": "C00718627",
-            "recipient_name": "TEAM HAGERTY",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00771246",
-            "recipient_name": "JOHNSON LEADERSHIP FUND",
-            "total": 15000.0,
-            "party": null
-          },
-          {
-            "recipient_id": "C00075820",
-            "recipient_name": "NRCC",
-            "total": 15000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00600718",
-            "recipient_name": "DAVIDSON FOR CONGRESS",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00310532",
-            "recipient_name": "KAY GRANGER CAMPAIGN FUND",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00578302",
-            "recipient_name": "LOU CORREA FOR CONGRESS",
-            "total": 10000.0,
-            "party": "DEM"
-          },
-          {
-            "recipient_id": "C00652743",
-            "recipient_name": "JOHN ROSE FOR TENNESSEE",
-            "total": 10000.0,
-            "party": "REP"
-          },
-          {
-            "recipient_id": "C00461822",
-            "recipient_name": "CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC.",
-            "total": 10000.0,
-            "party": "REP"
-          }
-        ],
-        "funding_by_size": [
-          {
-            "label": "$1,000\u2013$1,999",
-            "total": 113603.28,
-            "count": 110
-          },
-          {
-            "label": "$2,000+",
-            "total": 259875.46,
-            "count": 77
-          },
-          {
-            "label": "$500\u2013$999",
-            "total": 99160.16,
-            "count": 182
-          },
-          {
-            "label": "Under $200",
-            "total": 141255.36,
-            "count": 0
-          },
-          {
-            "label": "$200\u2013$499",
-            "total": 34075.62,
-            "count": 111
-          }
-        ]
+        "outside_spending": null
       },
       "C00030718": {
         "committee_id": "C00030718",
         "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
+        "pac_type": "Membership",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Membership Organization",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF REALTORS",
         "cycle": 2024,
         "receipts": 19775632.67,
         "disbursements": 18162863.24,
@@ -9896,14 +9351,677 @@
             "total": 7519711.36,
             "count": 0
           }
-        ]
+        ],
+        "outside_spending": {
+          "total": 4592689.15,
+          "support_total": 4592689.15,
+          "oppose_total": 0,
+          "target_count": 77,
+          "top_targets": [
+            {
+              "candidate_id": "H0TX35015",
+              "candidate_name": "GONZALES, ERNEST ANTHONY TONY II",
+              "support_oppose": "S",
+              "total": 254890.46
+            },
+            {
+              "candidate_id": "S2TX00312",
+              "candidate_name": "CRUZ, RAFAEL EDWARD  TED",
+              "support_oppose": "S",
+              "total": 229629.0
+            },
+            {
+              "candidate_id": "S6OH00163",
+              "candidate_name": "BROWN, SHERROD",
+              "support_oppose": "S",
+              "total": 222838.3
+            },
+            {
+              "candidate_id": "S6PA00217",
+              "candidate_name": "CASEY, ROBERT P. JR.",
+              "support_oppose": "S",
+              "total": 167125.0
+            },
+            {
+              "candidate_id": "S8FL00273",
+              "candidate_name": "SCOTT, RICK SEN",
+              "support_oppose": "S",
+              "total": 137025.0
+            },
+            {
+              "candidate_id": "S4MI00595",
+              "candidate_name": "ROGERS, MICHAEL J",
+              "support_oppose": "S",
+              "total": 131015.0
+            },
+            {
+              "candidate_id": "H2NY01190",
+              "candidate_name": "NICK, LALOTA",
+              "support_oppose": "S",
+              "total": 127830.0
+            },
+            {
+              "candidate_id": "H2NY04277",
+              "candidate_name": "DESPOSITO, ANTHONY P",
+              "support_oppose": "S",
+              "total": 113810.0
+            },
+            {
+              "candidate_id": "H6NY03247",
+              "candidate_name": "SUOZZI, THOMAS",
+              "support_oppose": "S",
+              "total": 112774.0
+            },
+            {
+              "candidate_id": "H2NY17162",
+              "candidate_name": "LAWLER, MICHAEL VINCENT",
+              "support_oppose": "S",
+              "total": 111945.0
+            },
+            {
+              "candidate_id": "H8NY19223",
+              "candidate_name": "RYAN, PATRICK",
+              "support_oppose": "S",
+              "total": 110458.0
+            },
+            {
+              "candidate_id": "H2NY19127",
+              "candidate_name": "MOLINARO, MARCUS J.",
+              "support_oppose": "S",
+              "total": 107327.0
+            }
+          ]
+        }
+      },
+      "C00012245": {
+        "committee_id": "C00012245",
+        "name": "UBS AMERICAS INC. POLITICAL ACTION COMMITTEE (UBS PAC)",
+        "pac_type": "Corporate",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Corporation",
+        "connected_organization_name": "UBS AMERICAS INC.",
+        "cycle": 2024,
+        "receipts": 3087315.3,
+        "disbursements": 2932100.0,
+        "cash_on_hand": 993632.43,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 100000.0,
+          "rep_total": 60000.0,
+          "other_total": 0.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 30000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00000935",
+            "recipient_name": "DCCC",
+            "total": 30000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00575092",
+            "recipient_name": "FRIENDS OF RAJA FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00581074",
+            "recipient_name": "DARREN SOTO FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00503110",
+            "recipient_name": "SCOTT PETERS FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00457556",
+            "recipient_name": "QUIGLEY FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$200\u2013$499",
+            "total": 1417351.91,
+            "count": 3921
+          },
+          {
+            "label": "Under $200",
+            "total": 997725.92,
+            "count": 0
+          },
+          {
+            "label": "$2,000+",
+            "total": 50000.0,
+            "count": 11
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 15199.98,
+            "count": 13
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 9643.16,
+            "count": 15
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00193631": {
+        "committee_id": "C00193631",
+        "name": "THE FARM CREDIT COUNCIL POLITICAL ACTION COMMITTEE",
+        "pac_type": "Trade",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "THE FARM CREDIT COUNCIL",
+        "cycle": 2024,
+        "receipts": 1448068.76,
+        "disbursements": 1214350.51,
+        "cash_on_hand": 726170.2,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 30000.0,
+          "rep_total": 40000.0,
+          "other_total": 10000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00764381",
+            "recipient_name": "SHONTEL BROWN FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00365536",
+            "recipient_name": "CHC BOLD PAC",
+            "total": 10000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00662650",
+            "recipient_name": "BALDERSON FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00730895",
+            "recipient_name": "KAT FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00433391",
+            "recipient_name": "PINGREE FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00393629",
+            "recipient_name": "MCHENRY FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00559393",
+            "recipient_name": "DAN NEWHOUSE FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00412304",
+            "recipient_name": "MONTANANS FOR TESTER",
+            "total": 10000.0,
+            "party": "DEM"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$2,000+",
+            "total": 177275.0,
+            "count": 56
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 378555.0,
+            "count": 660
+          },
+          {
+            "label": "Under $200",
+            "total": 178298.36,
+            "count": 0
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 476959.0,
+            "count": 394
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 213842.0,
+            "count": 707
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00797670": {
+        "committee_id": "C00797670",
+        "name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE POLITICAL ACTION COMMITTEE",
+        "pac_type": "Membership",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Membership Organization",
+        "connected_organization_name": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+        "cycle": 2024,
+        "receipts": 57871196.42,
+        "disbursements": 57417825.13,
+        "cash_on_hand": 1027606.78,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 77550.0,
+          "rep_total": 110000.0,
+          "other_total": 0.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00000935",
+            "recipient_name": "DCCC",
+            "total": 30000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 30000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 30000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00730531",
+            "recipient_name": "TEXANS FOR RONNY JACKSON",
+            "total": 20000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00458976",
+            "recipient_name": "TERRI SEWELL FOR CONGRESS",
+            "total": 17550.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00676965",
+            "recipient_name": "RICK SCOTT FOR FLORIDA",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00706614",
+            "recipient_name": "TONY GONZALES FOR CONGRESS",
+            "total": 15000.0,
+            "party": "REP"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$2,000+",
+            "total": 4392308.35,
+            "count": 977
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 850073.71,
+            "count": 775
+          },
+          {
+            "label": "Under $200",
+            "total": 695648.64,
+            "count": 0
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 162591.2,
+            "count": 548
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 351808.0,
+            "count": 679
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00004812": {
+        "committee_id": "C00004812",
+        "name": "MORTGAGE BANKERS ASSOCIATION POLITICAL ACTION COMMITTEE (MORPAC)",
+        "pac_type": "Trade",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "MORTGAGE BANKERS ASSOCIATION",
+        "cycle": 2024,
+        "receipts": 2051459.36,
+        "disbursements": 2105329.29,
+        "cash_on_hand": 809542.37,
+        "lean": {
+          "label": "Bipartisan",
+          "dem_total": 120000.0,
+          "rep_total": 120000.0,
+          "other_total": 20000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00027466",
+            "recipient_name": "NRSC",
+            "total": 60000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00042366",
+            "recipient_name": "DSCC",
+            "total": 60000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00000935",
+            "recipient_name": "DCCC",
+            "total": 45000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 45000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00010603",
+            "recipient_name": "DNC SERVICES CORP / DEMOCRATIC NATIONAL COMMITTEE",
+            "total": 15000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00003418",
+            "recipient_name": "REPUBLICAN NATIONAL COMMITTEE",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00365536",
+            "recipient_name": "CHC BOLD PAC",
+            "total": 10000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00678813",
+            "recipient_name": "CONSERVATIVES HARVESTING SUCCESS PAC",
+            "total": 10000.0,
+            "party": null
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$200\u2013$499",
+            "total": 171432.71,
+            "count": 678
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 257378.0,
+            "count": 239
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 91075.0,
+            "count": 167
+          },
+          {
+            "label": "Under $200",
+            "total": 372263.65,
+            "count": 0
+          },
+          {
+            "label": "$2,000+",
+            "total": 972310.0,
+            "count": 251
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00363945": {
+        "committee_id": "C00363945",
+        "name": "SYNGENTA CORPORATION EMPLOYEE POLITICAL ACTION COMMITTEE",
+        "pac_type": "Corporate",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Corporation",
+        "connected_organization_name": "SYNGENTA CORPORATION",
+        "cycle": 2024,
+        "receipts": 561302.81,
+        "disbursements": 597420.0,
+        "cash_on_hand": 312459.79,
+        "lean": {
+          "label": "Leans Republican",
+          "dem_total": 10000.0,
+          "rep_total": 81000.0,
+          "other_total": 0.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00807743",
+            "recipient_name": "FINSTAD FOR CONGRESS",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00287912",
+            "recipient_name": "LUCAS FOR CONGRESS",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00717959",
+            "recipient_name": "FISCHBACH FOR CONGRESS",
+            "total": 11000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00412890",
+            "recipient_name": "ADRIAN SMITH FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00575050",
+            "recipient_name": "LAHOOD FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00648493",
+            "recipient_name": "CASTEN FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00546499",
+            "recipient_name": "MIKE BOST FOR CONGRESS COMMITTEE",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00693663",
+            "recipient_name": "FEENSTRA FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$500\u2013$999",
+            "total": 3230.0,
+            "count": 5
+          },
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 2000.0,
+            "count": 2
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 146304.21,
+            "count": 613
+          },
+          {
+            "label": "$2,000+",
+            "total": 62000.0,
+            "count": 13
+          },
+          {
+            "label": "Under $200",
+            "total": 324068.6,
+            "count": 0
+          }
+        ],
+        "outside_spending": null
+      },
+      "C00043463": {
+        "committee_id": "C00043463",
+        "name": "MANUFACTURED HOUSING INSTITUTE PAC",
+        "pac_type": "Trade",
+        "committee_type_full": "PAC - Qualified",
+        "organization_type_full": "Trade Association",
+        "connected_organization_name": "MANUFACTURED HOUSING INSTITUTE",
+        "cycle": 2024,
+        "receipts": 658969.88,
+        "disbursements": 555060.0,
+        "cash_on_hand": 1054159.58,
+        "lean": {
+          "label": "Leans Republican",
+          "dem_total": 10000.0,
+          "rep_total": 70000.0,
+          "other_total": 15000.0,
+          "basis": "top 8 recipients"
+        },
+        "top_recipients": [
+          {
+            "recipient_id": "C00718627",
+            "recipient_name": "TEAM HAGERTY",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00771246",
+            "recipient_name": "JOHNSON LEADERSHIP FUND",
+            "total": 15000.0,
+            "party": null
+          },
+          {
+            "recipient_id": "C00075820",
+            "recipient_name": "NRCC",
+            "total": 15000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00600718",
+            "recipient_name": "DAVIDSON FOR CONGRESS",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00310532",
+            "recipient_name": "KAY GRANGER CAMPAIGN FUND",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00578302",
+            "recipient_name": "LOU CORREA FOR CONGRESS",
+            "total": 10000.0,
+            "party": "DEM"
+          },
+          {
+            "recipient_id": "C00652743",
+            "recipient_name": "JOHN ROSE FOR TENNESSEE",
+            "total": 10000.0,
+            "party": "REP"
+          },
+          {
+            "recipient_id": "C00461822",
+            "recipient_name": "CHUCK FLEISCHMANN FOR CONGRESS COMMITTEE, INC.",
+            "total": 10000.0,
+            "party": "REP"
+          }
+        ],
+        "funding_by_size": [
+          {
+            "label": "$1,000\u2013$1,999",
+            "total": 113603.28,
+            "count": 110
+          },
+          {
+            "label": "$2,000+",
+            "total": 259875.46,
+            "count": 77
+          },
+          {
+            "label": "$500\u2013$999",
+            "total": 99160.16,
+            "count": 182
+          },
+          {
+            "label": "Under $200",
+            "total": 141255.36,
+            "count": 0
+          },
+          {
+            "label": "$200\u2013$499",
+            "total": 34075.62,
+            "count": 111
+          }
+        ],
+        "outside_spending": null
       },
       "C00004275": {
         "committee_id": "C00004275",
         "name": "AMERICAN BANKERS ASSOCIATION PAC (BANKPAC)",
+        "pac_type": "Trade",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "AMERICAN BANKERS ASSOCIATION (ABA)",
         "cycle": 2024,
         "receipts": 3746941.73,
         "disbursements": 3582900.21,
@@ -9991,14 +10109,16 @@
             "total": 59473.54,
             "count": 241
           }
-        ]
+        ],
+        "outside_spending": null
       },
       "C00000901": {
         "committee_id": "C00000901",
         "name": "BUILD POLITICAL ACTION COMMITTEE OF THE NATIONAL ASSOCIATION OF HOME BUILDERS (BUILDPAC)",
+        "pac_type": "Trade",
         "committee_type_full": "PAC - Qualified",
         "organization_type_full": "Trade Association",
-        "connected_organization_name": null,
+        "connected_organization_name": "NATIONAL ASSOCIATION OF HOME BUILDERS",
         "cycle": 2024,
         "receipts": 3501885.39,
         "disbursements": 3259712.06,
@@ -10086,7 +10206,8 @@
             "total": 1039643.18,
             "count": 286
           }
-        ]
+        ],
+        "outside_spending": null
       }
     }
   }

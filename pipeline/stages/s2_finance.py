@@ -331,6 +331,10 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
                 # Aggregate per contributor since a PAC's cycle total is split across receipts.
                 raw = svc.get_pac_contributions(comm.committee_id, cycle, max_pages=pac_contribution_pages)
                 for c in raw:
+                    # Memo lines repeat money already counted on another line: an earmark
+                    # passed through a conduit PAC is the original donor's gift, not the PAC's.
+                    if c.memo_code == "X":
+                        continue
                     if c.contributor_id and c.contributor_id not in own_ids:
                         pac_totals[c.contributor_id] = pac_totals.get(c.contributor_id, 0) + c.amount
                         pac_names[c.contributor_id] = c.contributor_name or c.contributor_id
@@ -338,7 +342,10 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
                 print(f"  [warning] PAC contributions for {comm.committee_id}: {e}")
 
         # Get detail for top PACs
-        ranked_pacs = sorted(pac_totals.items(), key=lambda x: x[1], reverse=True)[:10]
+        # Drop PACs whose receipts net to nothing (a contribution later refunded in full).
+        ranked_pacs = sorted(
+            ((k, round(v, 2)) for k, v in pac_totals.items() if v > 0), key=lambda x: x[1], reverse=True
+        )[:10]
         for pac_id, _ in ranked_pacs:
             try:
                 detail = svc.get_committee_detail(pac_id)
@@ -488,10 +495,10 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
                 [
                     {
                         "contributor_name": name_key,
-                        "total": total,
+                        "total": round(total, 2),
                         **individual_meta.get(name_key, {}),
                     }
-                    for name_key, total in individual_totals.items()
+                    for name_key, total in individual_totals.items() if total > 0
                 ],
                 key=lambda x: x["total"],
                 reverse=True,
@@ -514,8 +521,10 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
 def run(candidates: list[dict], config: dict, *, force: bool = False):
     cycle = config["cycle"]
     contribution_limit = config.get("contribution_limit", 20)
-    pac_contribution_pages = config.get("pac_contribution_pages", 5)
-    individual_contribution_pages = config.get("individual_contribution_pages", 5)
+    # None reads every page. A page cap understates (or, by cutting off refunds, overstates)
+    # per-contributor totals for any committee with more receipts than the cap covers.
+    pac_contribution_pages = config.get("pac_contribution_pages")
+    individual_contribution_pages = config.get("individual_contribution_pages")
     workers = config.get("finance_parallel", DEFAULT_FINANCE_PARALLEL)
 
     svc = FECService(api_key=config["_fec_api_key"])
