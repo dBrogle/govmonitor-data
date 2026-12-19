@@ -257,6 +257,7 @@ class FECService:
     def get_individual_contributions(
         self, committee_id: str, cycle: int, *, max_pages: int | None = None,
         full_fetch_limit: int = 5000, floor_amount: int = 200,
+        lines: tuple[str, ...] = ("F3-11AI", "F3X-11AI"),
     ) -> list[Contribution]:
         """Itemized individual contributions (line 11AI), server-side filtered + paginated,
         sorted by amount. Aggregating these by donor surfaces a candidate's real top
@@ -267,11 +268,15 @@ class FECService:
         with up to `full_fetch_limit` receipts is read whole. Larger ones (some have 250,000)
         are read down to `floor_amount`, plus every negative entry (refunds and
         reattributions), so a top donor's total can miss only their receipts under the floor.
+
+        `lines` picks the form line. Pass ("F3-12",) for the transfers line, whose memo
+        rows name the donors behind a joint fundraising committee's transfer and the share
+        of each gift that reached this committee.
         """
         params = {
             "committee_id": committee_id,
             "two_year_transaction_period": cycle,
-            "line_number": ["F3-11AI", "F3X-11AI"],
+            "line_number": list(lines),
             "sort": "-contribution_receipt_amount",
         }
         folder = "fundraising/individual_contributions"
@@ -280,7 +285,7 @@ class FECService:
         if count <= full_fetch_limit:
             results = self._get_pages("schedules/schedule_a/", params, folder=folder, max_pages=max_pages).get("results", [])
         else:
-            print(f"  [floor] {committee_id}: {count} individual receipts; reading ${floor_amount}+ and negatives")
+            print(f"  [floor] {committee_id}: {count} receipts on {'+'.join(lines)}; reading ${floor_amount}+ and negatives")
             results = []
             for bound in ({"min_amount": floor_amount}, {"max_amount": 0}):
                 results += self._get_pages(

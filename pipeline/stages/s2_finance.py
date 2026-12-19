@@ -222,6 +222,25 @@ def build_funding_breakdown(ct: CommitteeTotals) -> dict:
     }
 
 
+# Committee entity types, and the processors that forward other people's gifts. Their rows
+# on the individual lines are lump sums of money already itemized under each donor's name.
+_COMMITTEE_ENTITIES = {"PAC", "COM", "CCM", "PTY"}
+_CONDUIT_NAMES = ("WINRED", "ACTBLUE", "DEMOCRACY ENGINE", "ANEDOT")
+
+
+def _is_donor(c) -> bool:
+    """True for a row that is a donor's own gift: a person, or an organization giving under
+    the individual limit (a tribe, an LLC). False for committees and conduit lump sums."""
+    if (c.entity_type or "").upper() in _COMMITTEE_ENTITIES:
+        return False
+    if any(n in (c.contributor_name or "").upper() for n in _CONDUIT_NAMES):
+        return False
+    if not c.is_individual:  # FEC's own flag: false for rows it does not count as a gift
+        return False
+    # A non-person on a memo line is a conduit or partnership total, itemized elsewhere.
+    return c.entity_type == "IND" or c.memo_code != "X"
+
+
 DEFAULT_FINANCE_PARALLEL = 5
 
 
@@ -278,15 +297,15 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
 
         # Committee structure
         committees = svc.get_committees(fec_id, cycle)
-        principal = next((c for c in committees if c.designation == "P"), None)
-        jfcs = [c for c in committees if c.designation == "J"]
-
-        # Fallback: some candidates have no committee flagged "P" (e.g. MTG, whose campaign
-        # money sits in a committee FEC labels designation "D"). Pick the committee with the
-        # most receipts so the funding breakdown and transfer traversal still work.
+        # The campaign committee is the one FEC designates "P". Two cases need a tiebreak by
+        # receipts: no committee flagged "P" (e.g. MTG, whose campaign money sits in a
+        # committee FEC labels "D"), and more than one flagged "P" (FEC sometimes lists a
+        # stale or mis-linked committee alongside the real one).
+        flagged = [c for c in committees if c.designation == "P"]
+        principal = flagged[0] if len(flagged) == 1 else None
         if not principal and committees:
             best_receipts = -1.0
-            for c in committees:
+            for c in flagged or committees:
                 try:
                     t = svc.get_committee_totals(c.committee_id, cycle)
                     if t and t.receipts > best_receipts:
@@ -294,20 +313,7 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
                 except Exception as e:
                     print(f"  [warning] totals for fallback committee {c.committee_id}: {e}")
             if principal:
-                print(f"  [committee] no principal designation; using {principal.committee_id} (most receipts)")
-
-        # Transfer sources (P5): committees that transferred funds into the principal —
-        # joint fundraising committees and leadership funds. Their donors are the
-        # candidate's real large contributors, hidden behind a single "transfer" line on
-        # the principal. We pull individual donors from these too.
-        transfer_sources: list[str] = []
-        if principal:
-            try:
-                transfer_sources = svc.get_transfer_sources(principal.committee_id, cycle)
-                if transfer_sources:
-                    print(f"  [transfers] following {len(transfer_sources)} transfer source(s) into {principal.committee_id}")
-            except Exception as e:
-                print(f"  [warning] transfer sources: {e}")
+                print(f"  [committee] {len(flagged)} principal designations; using {principal.committee_id} (most receipts)")
 
         # Funding breakdown from the principal committee's totals. This endpoint exposes
         # individual_unitemized_contributions (small-dollar donors) and the other receipt
@@ -357,29 +363,29 @@ def _process_one(svc, candidate, *, cycle, contribution_limit,
                 # type/org enrichment.
                 print(f"  [warning] committee detail for {pac_id}: {e}")
 
-        # Source committees for individual donors: the principal (or fallback), plus the
-        # JFC/leadership transfer sources discovered above (P5) — so donors who gave
-        # through a joint committee surface instead of collapsing into a "transfer".
-        base_committees = jfcs or ([principal] if principal else []) or committees
-        individual_source_ids: list[str] = [c.committee_id for c in base_committees]
-        for cid in transfer_sources:
-            if cid not in individual_source_ids:
-                individual_source_ids.append(cid)
+        # Individual donors are read from the candidate's own campaign committee only (the
+        # principal, or the fallback above). A joint fundraising committee's donors are NOT
+        # read from the joint committee: a gift there is split across every participant, so
+        # crediting the whole gift to one candidate overstates it many times over. The share
+        # that reached this candidate is itemized on the campaign committee itself, as memo
+        # rows under the transfers line (12), and that is what we add.
+        individual_source_ids: list[str] = [c.committee_id for c in ([principal] if principal else committees)]
 
-        # Individual contributions — server-side filtered (line 11AI) and paginated, then
-        # aggregated per donor across all source committees. This surfaces the real top
-        # backers; the old top-N-receipts window summed to a tiny, unrepresentative slice
-        # (a maxed-out donor gives repeatedly, so single receipts never reveal the total).
+        # Aggregated per donor: a maxed-out donor gives repeatedly, so single receipts never
+        # reveal the total. Memo rows on line 11AI stay in — they are redesignations and
+        # reattributions, which net out or move money between spouses.
         individual_totals: dict[str, float] = {}
         individual_meta: dict[str, dict] = {}
 
         for cid in individual_source_ids:
             try:
-                raw = svc.get_individual_contributions(cid, cycle, max_pages=individual_contribution_pages)
-                for c in raw:
-                    # Skip conduit/committee aggregates (e.g. WinRed/ActBlue) on the 11AI line.
-                    if not c.is_individual:
-                        continue
+                direct = svc.get_individual_contributions(cid, cycle, max_pages=individual_contribution_pages)
+                via_joint = [
+                    c for c in svc.get_individual_contributions(
+                        cid, cycle, max_pages=individual_contribution_pages, lines=("F3-12",)
+                    ) if c.memo_code == "X" and c.entity_type == "IND"
+                ]
+                for c in [c for c in direct if _is_donor(c)] + via_joint:
                     key = c.contributor_name or "unknown"
                     individual_totals[key] = individual_totals.get(key, 0) + c.amount
                     if key not in individual_meta:
